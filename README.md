@@ -26,7 +26,9 @@ The instructions it follows are in `.claude/skills/dish/SKILL.md`. They're plain
 
 ## Why not just ask an AI for a recipe
 
-You'd get one answer and no sign of what it left out. Here the AI only reads. Code does the counting and works out the amounts, and the build stops if a quote isn't on the page it came from. Click any dot to see what that recipe says. Explanations are marked as coming from the recipes, as something the sources disagree on, or as a guess.
+You'd get something like the average of every recipe, and no sign of what it left out. Here you see where the recipes split and choose for yourself. While it builds the page, the AI only reads. Code does the counting and works out the amounts, and the build stops if a quote isn't on the page it came from. Click any dot to see what that recipe says. Explanations are marked as coming from the recipes, as something the sources disagree on, or as a guess.
+
+After you cook, the AI works through what happened with you. In a chat you'd have to keep explaining what you did last time. Here every version is saved with what you said about it and why it changed, so the next fix starts from there.
 
 ## After you cook
 
