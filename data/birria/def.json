@@ -9,7 +9,7 @@
   "k": "meat",
   "per": 500,
   "default": 1400,
-  "scaled": "your meat",
+  "scaled": "the weight you picked",
   "label": [
    [
     "Beef",
@@ -34,12 +34,28 @@
       "lamb"
      ]
     }
+   ],
+   [
+    "Mushrooms",
+    {
+     "meat": [
+      "mushroom"
+     ]
+    }
+   ],
+   [
+    "Jackfruit, drained",
+    {
+     "meat": [
+      "jackfruit"
+     ]
+    }
    ]
   ]
  },
  "intro": "",
- "amounts_note": "Tomatoes given by the piece are counted as 125 g each.",
- "note": "Fourteen more pages wouldn't load, a few had no recipe text, and one was roasted pork, so none of those are counted.",
+ "amounts_note": "Tomatoes given by the piece are counted as 125 g each. The mushroom and jackfruit recipes get their own amounts.",
+ "note": "Fifteen more pages wouldn't load, a few had no recipe text, and one was roasted pork, so none of those are counted.",
  "kinds": {
   "guajillo": "count",
   "ancho": "count",
@@ -61,7 +77,8 @@
   "stove": "dial",
   "oven": "dial",
   "slow": "dial",
-  "temp": "dial"
+  "temp": "dial",
+  "veg": "dial"
  },
  "weights": {
   "meat": {
@@ -69,7 +86,8 @@
   },
   "tomato": {
    "kg": 1000,
-   "each": 125
+   "each": 125,
+   "cup": 240
   },
   "broth": {
    "l": 203
@@ -199,14 +217,16 @@
   {
    "k": "meat",
    "label": "Meat",
-   "q": "Which animal?",
+   "q": "Which meat, or what instead?",
    "o": {
     "beef": "Beef",
     "lamb": "Lamb",
-    "goat": "Goat"
+    "goat": "Goat",
+    "mushroom": "Mushrooms",
+    "jackfruit": "Jackfruit"
    },
-   "other": "Any of them",
-   "why": "Goat is the original, and several of the beef recipes say so. Grupo Animal uses beef because it's cheaper and easier to find.",
+   "other": "Any of them, or soy curls",
+   "why": "Goat is the original, and several of the beef recipes say so. Grupo Animal uses beef because it's cheaper and easier to find. Mexican Made Meatless uses oyster mushrooms because they come out meaty and tender.",
    "src": "from the recipes"
   },
   {
@@ -297,7 +317,7 @@
   {
    "k": "marinate",
    "label": "Marinate",
-   "q": "Does the meat sit in the sauce first?",
+   "q": "Does it sit in the sauce first?",
    "o": {
     "no": "No",
     "short": "About 30 minutes",
@@ -309,8 +329,8 @@
   },
   {
    "k": "brown",
-   "label": "Brown the meat",
-   "q": "When does the meat get browned?",
+   "label": "Browning",
+   "q": "When does it get browned?",
    "o": {
     "no": "It doesn't",
     "first": "Before it cooks",
@@ -367,6 +387,11 @@
    "when": {
     "where": [
      "stove"
+    ],
+    "meat": [
+     "beef",
+     "lamb",
+     "goat"
     ]
    }
   },
@@ -390,6 +415,11 @@
    "when": {
     "where": [
      "oven"
+    ],
+    "meat": [
+     "beef",
+     "lamb",
+     "goat"
     ]
    }
   },
@@ -412,6 +442,11 @@
    "when": {
     "where": [
      "oven"
+    ],
+    "meat": [
+     "beef",
+     "lamb",
+     "goat"
     ]
    }
   },
@@ -435,6 +470,36 @@
    "when": {
     "where": [
      "slow"
+    ],
+    "meat": [
+     "beef",
+     "lamb",
+     "goat"
+    ]
+   }
+  },
+  {
+   "k": "veg",
+   "label": "Simmering time",
+   "q": "How long do the mushrooms or jackfruit simmer?",
+   "unit": "minutes",
+   "min": 5,
+   "max": 70,
+   "ticks": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60
+   ],
+   "why": "They're tender in minutes. The longer times are for flavor.",
+   "src": "a guess",
+   "round": 5,
+   "when": {
+    "meat": [
+     "mushroom",
+     "jackfruit"
     ]
    }
   }
@@ -612,7 +677,45 @@
    "part": "Pot",
    "k": "broth",
    "name": "beef broth or water",
-   "fmt": "cup"
+   "fmt": "cup",
+   "when": {
+    "meat": [
+     "beef",
+     "lamb",
+     "goat"
+    ],
+    "free": [
+     "beef"
+    ]
+   }
+  },
+  {
+   "part": "Pot",
+   "k": "broth",
+   "name": "water, or broth that isn't beef",
+   "fmt": "cup",
+   "when": {
+    "meat": [
+     "beef",
+     "lamb",
+     "goat"
+    ],
+    "ban": [
+     "beef"
+    ]
+   }
+  },
+  {
+   "part": "Pot",
+   "k": "broth",
+   "name": "vegetable broth",
+   "fmt": "cup",
+   "when": {
+    "meat": [
+     "mushroom",
+     "jackfruit"
+    ]
+   }
   },
   {
    "part": "Pot",
@@ -682,11 +785,72 @@
    "when": {
     "serve": [
      "tacos"
+    ],
+    "meat": [
+     "beef",
+     "lamb",
+     "goat"
+    ],
+    "free": [
+     "dairy"
+    ]
+   }
+  },
+  {
+   "part": "To serve",
+   "name": "vegan melting cheese",
+   "text": "if you like",
+   "when": {
+    "serve": [
+     "tacos"
+    ],
+    "meat": [
+     "mushroom",
+     "jackfruit"
     ]
    }
   }
  ],
- "words": {},
+ "words": {
+  "thing": [
+   [
+    "meat",
+    {
+     "meat": [
+      "beef",
+      "lamb",
+      "goat"
+     ]
+    }
+   ],
+   [
+    "mushrooms",
+    {
+     "meat": [
+      "mushroom"
+     ]
+    }
+   ],
+   [
+    "jackfruit",
+    {
+     "meat": [
+      "jackfruit"
+     ]
+    }
+   ]
+  ],
+  "cheesy": [
+   [
+    "cheese and ",
+    {
+     "free": [
+      "dairy"
+     ]
+    }
+   ]
+  ]
+ },
  "lists": {
   "adobo": [
    [
@@ -861,24 +1025,77 @@
    ]
   },
   {
-   "part": "Meat",
+   "part": "Prep",
    "do": [
     [
      "Cut the meat into big chunks and salt it.",
-     null,
+     {
+      "meat": [
+       "beef",
+       "lamb",
+       "goat"
+      ]
+     },
      "isabeleats | Generously season the meat with salt and pepper on all sides"
+    ],
+    [
+     "Tear the mushrooms into thin strips with your hands.",
+     {
+      "meat": [
+       "mushroom"
+      ]
+     },
+     "v-alecooks | Tear the oyster mushrooms into thin strips with your hands"
+    ],
+    [
+     "Drain and rinse the jackfruit and pull it into shreds with your hands.",
+     {
+      "meat": [
+       "jackfruit"
+      ]
+     },
+     "v-easyhealthy | Use hands or forks to tear and shred remaining chunks of jackfruit"
     ],
     [
      " Brown it on all sides in hot oil, a few pieces at a time.",
      {
       "brown": [
        "first"
+      ],
+      "meat": [
+       "beef",
+       "lamb",
+       "goat"
       ]
      },
      "nopalito | working in batches as needed to avoid crowding the pot"
     ],
     [
-     " Rub the sauce all over it and leave it in the fridge overnight.",
+     " Cook them in hot oil in batches until golden and crisp at the edges, 8 to 10 minutes.",
+     {
+      "brown": [
+       "first"
+      ],
+      "meat": [
+       "mushroom"
+      ]
+     },
+     "v-onegreen | Cook the shredded mushrooms in batches until golden-brown and crispy (about 8-10 minutes per batch)"
+    ],
+    [
+     " Cook it in hot oil until browned, 8 to 10 minutes.",
+     {
+      "brown": [
+       "first"
+      ],
+      "meat": [
+       "jackfruit"
+      ]
+     },
+     "v-bestofvegan | sauté for 8-10 minutes. The jackfruit should be nicely browned"
+    ],
+    [
+     " Rub the sauce all over the {thing} and leave everything in the fridge overnight.",
      {
       "marinate": [
        "long"
@@ -887,7 +1104,7 @@
      "honestfood | Coat the meat with this sauce, put it all into a covered container and let it sit overnight"
     ],
     [
-     " Rub the sauce all over it and leave it for 30 minutes.",
+     " Rub the sauce all over the {thing} and leave everything for 30 minutes.",
      {
       "marinate": [
        "short"
@@ -918,6 +1135,11 @@
      {
       "where": [
        "stove"
+      ],
+      "meat": [
+       "beef",
+       "lamb",
+       "goat"
       ]
      },
      "isabeleats | Reduce the heat to low, cover, and simmer for 3 to 3 ½ hours until the meat is fall-apart tender"
@@ -927,6 +1149,11 @@
      {
       "where": [
        "oven"
+      ],
+      "meat": [
+       "beef",
+       "lamb",
+       "goat"
       ]
      },
      "foodrepublic | Bring to a boil, then cover the Dutch oven with a lid. Transfer to the oven"
@@ -936,6 +1163,11 @@
      {
       "where": [
        "slow"
+      ],
+      "meat": [
+       "beef",
+       "lamb",
+       "goat"
       ]
      },
      "downshiftology | Place the beef chunks in the slow cooker. Pour the birria sauce on top"
@@ -945,9 +1177,39 @@
      {
       "where": [
        "steam"
+      ],
+      "meat": [
+       "beef",
+       "lamb",
+       "goat"
       ]
      },
      "sbsgoat | Cook for 18–20 hours without removing the lid"
+    ],
+    [
+     " Put the {thing} in a pot with the sauce, {liq}. Bring it to a boil, then simmer gently for about {veg} minutes.",
+     {
+      "meat": [
+       "mushroom",
+       "jackfruit"
+      ]
+     },
+     "v-alecooks | Bring to a gentle boil, then lower the heat and simmer"
+    ],
+    [
+     " Do this on the stove. None of these recipes give a time for doing it another way.",
+     {
+      "meat": [
+       "mushroom",
+       "jackfruit"
+      ],
+      "where": [
+       "oven",
+       "slow",
+       "steam"
+      ]
+     },
+     "guess"
     ]
    ]
   },
@@ -962,6 +1224,11 @@
       ],
       "where": [
        "oven"
+      ],
+      "meat": [
+       "beef",
+       "lamb",
+       "goat"
       ]
      },
      "saveurlamb | Uncover and continue baking until a dark crust forms on the meat, 20–30 minutes more"
@@ -976,9 +1243,27 @@
        "stove",
        "slow",
        "steam"
+      ],
+      "meat": [
+       "beef",
+       "lamb",
+       "goat"
       ]
      },
      "mexdesconocido | Precalienta el horno a 200°C. Retira la carne del adobo y métela en una charola al horno durante 10 minutos"
+    ],
+    [
+     "Lift the {thing} out and crisp it up in a hot oiled pan, about 10 minutes.",
+     {
+      "brown": [
+       "last"
+      ],
+      "meat": [
+       "mushroom",
+       "jackfruit"
+      ]
+     },
+     "v-figs | cook, without touching until the edges begin to crisp"
     ]
    ]
   },
@@ -987,8 +1272,24 @@
    "do": [
     [
      "Take out the bones and bay leaves and pull the meat apart.",
-     null,
+     {
+      "meat": [
+       "beef",
+       "lamb",
+       "goat"
+      ]
+     },
      "tastesbetter | Discard bones and bay leaves"
+    ],
+    [
+     "Take out the bay leaves.",
+     {
+      "meat": [
+       "mushroom",
+       "jackfruit"
+      ]
+     },
+     "v-vegmamma | Discard the bay leaves."
     ],
     [
      " Taste the broth and salt it.",
@@ -1001,7 +1302,7 @@
    "part": "Serving",
    "do": [
     [
-     "Put the meat in bowls and ladle the broth over. Top with onion, cilantro and lime, with warm tortillas on the side.",
+     "Put the {thing} in bowls and ladle the broth over. Top with onion, cilantro and lime, with warm tortillas on the side.",
      {
       "serve": [
        "stew"
@@ -1010,13 +1311,31 @@
      "tastesbetter | Add some shredded meat to bowls and pour broth on top"
     ],
     [
-     "Skim the red fat off the broth. Drag a tortilla through it and lay it in a hot pan. Add cheese and meat, fold it, and crisp it 1 to 2 minutes a side.",
+     "Skim the red fat off the broth. Drag a tortilla through it and lay it in a hot pan. Add {cheesy}meat, fold it, and crisp it 1 to 2 minutes a side.",
      {
       "serve": [
        "tacos"
+      ],
+      "meat": [
+       "beef",
+       "lamb",
+       "goat"
       ]
      },
      "cookscountry | Cook tacos until crisp on both sides, 1 to 2 minutes per side"
+    ],
+    [
+     "Dip a tortilla in the broth and lay it in a hot oiled pan. Add the {thing}, and vegan cheese if you want it. Fold it and crisp it 2 to 3 minutes a side.",
+     {
+      "serve": [
+       "tacos"
+      ],
+      "meat": [
+       "mushroom",
+       "jackfruit"
+      ]
+     },
+     "v-sweetsimple | cook until crispy and golden brown on each side, for about 2-3 minutes"
     ],
     [
      " Serve with onion, cilantro, lime and a cup of the broth for dipping.",
@@ -1038,5 +1357,46 @@
     ]
    ]
   }
- ]
+ ],
+ "diets": [
+  "vegan",
+  "vegetarian",
+  "dairy",
+  "gluten",
+  "beef"
+ ],
+ "pool": {
+  "k": "meat",
+  "apart": [
+   "mushroom",
+   "jackfruit"
+  ],
+  "dials": [
+   "veg"
+  ],
+  "grams": 800,
+  "start": "the most common choices with meat"
+ },
+ "has": {
+  "meat": {
+   "beef": [
+    "beef",
+    "meat"
+   ],
+   "lamb": [
+    "meat"
+   ],
+   "goat": [
+    "meat"
+   ]
+  },
+  "x": {
+   "beer": [
+    "gluten"
+   ],
+   "bouillon": [
+    "meat"
+   ]
+  }
+ }
 }

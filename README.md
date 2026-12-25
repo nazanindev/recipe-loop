@@ -12,6 +12,14 @@ You need Python 3 and [Claude Code](https://claude.com/claude-code). Clone this 
 
 It finds the recipes, reads them, writes the questions, builds the page and opens it. In a test with that dish it took about 10 minutes and used 43 recipes, 14 of them in Persian.
 
+## If you don't eat something
+
+Tell Claude once, like "I'm vegan" or "no dairy". It saves that in `restrictions.txt`, which stays on your computer, and every dish follows it from then on. It searches for recipes that already fit and builds the page from only those. It doesn't swap ingredients.
+
+It knows vegan, vegetarian, no dairy, no eggs, no gluten, no beef and no pork. It goes by each recipe's ingredient list and isn't meant for allergies.
+
+## How it works
+
 The instructions it follows are in `.claude/skills/dish/SKILL.md`. They're plain text, so another AI that can search the web, write files and run Python should be able to follow them too. I've only tried Claude. `data/birria/` is a finished example.
 
 ## Why not just ask an AI for a recipe

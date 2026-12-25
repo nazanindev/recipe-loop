@@ -130,6 +130,16 @@
    },
    "x": {
     "ginger": "1 teaspoon ground ginger"
+   },
+   "h": {
+    "meat": {
+     "w": "has",
+     "quote": "3.5 pound lamb shoulder"
+    },
+    "beef": {
+     "w": "has",
+     "quote": "4 cups beef stock"
+    }
    }
   },
   {
@@ -235,7 +245,17 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "4 pounds boneless beef chuck roast or beef shank"
+    },
+    "dairy": {
+     "w": "side",
+     "quote": "shredded (optional for quesatacos)"
+    }
+   }
   },
   {
    "id": "houseofyumm",
@@ -347,6 +367,16 @@
    },
    "x": {
     "bouillon": "2 teaspoons chicken bouillon"
+   },
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "2 cups beef broth"
+    },
+    "meat": {
+     "w": "has",
+     "quote": "2 teaspoons chicken bouillon"
+    }
    }
   },
   {
@@ -439,6 +469,12 @@
    },
    "x": {
     "ginger": "1 teaspoon fresh minced ginger root"
+   },
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "3 lb beef chuck roast"
+    }
    }
   },
   {
@@ -553,6 +589,12 @@
    },
    "x": {
     "ginger": "1 (2\") piece ginger"
+   },
+   "h": {
+    "meat": {
+     "w": "has",
+     "quote": "chicken stock"
+    }
    }
   },
   {
@@ -679,6 +721,12 @@
    },
    "x": {
     "ginger": "One 2-in. piece fresh ginger"
+   },
+   "h": {
+    "meat": {
+     "w": "has",
+     "quote": "lamb shoulder roast"
+    }
    }
   },
   {
@@ -773,6 +821,12 @@
    },
    "x": {
     "ginger": "1 Ginger Root"
+   },
+   "h": {
+    "meat": {
+     "w": "has",
+     "quote": "4½ pounds Goat Leg"
+    }
    }
   },
   {
@@ -873,7 +927,13 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "1 kg de carne de res"
+    }
+   }
   },
   {
    "id": "animalcruda",
@@ -988,7 +1048,13 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "1 kilo de carne de res"
+    }
+   }
   },
   {
    "id": "excelsior",
@@ -1108,7 +1174,13 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "carne de res (chambarete o espaldilla)"
+    }
+   }
   },
   {
    "id": "luznoticias",
@@ -1226,6 +1298,20 @@
     "beer": "1 cerveza clara de 355 ml",
     "bouillon": "4 unidades de cubos de consomé de pollo",
     "avocado leaves": "Agrega hojas de aguacate"
+   },
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "2 kg de carne de res sin grasa"
+    },
+    "meat": {
+     "w": "has",
+     "quote": "cubos de consomé de pollo"
+    },
+    "gluten": {
+     "w": "has",
+     "quote": "1 cerveza clara de 355 ml"
+    }
    }
   },
   {
@@ -1316,7 +1402,17 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "2 Ossobuco 400 Aguja de ternera"
+    },
+    "dairy": {
+     "w": "has",
+     "quote": "300g Queso Mozzarella"
+    }
+   }
   },
   {
    "id": "meteored",
@@ -1416,7 +1512,13 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "meat": {
+     "w": "has",
+     "quote": "1 kilo de pierna o espaldilla de chivo"
+    }
+   }
   },
   {
    "id": "mexdesconocido",
@@ -1525,6 +1627,12 @@
    "x": {
     "ginger": "Jengibre",
     "orange juice": "2 naranjas agrias"
+   },
+   "h": {
+    "meat": {
+     "w": "has",
+     "quote": "carne maciza de chivo o ternera"
+    }
    }
   },
   {
@@ -1635,7 +1743,13 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "2 kilos de carne de res para birria"
+    }
+   }
   },
   {
    "id": "vice",
@@ -1755,7 +1869,13 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "meat": {
+     "w": "has",
+     "quote": "2 kg de lobo de cordero"
+    }
+   }
   },
   {
    "id": "downshiftology",
@@ -1892,6 +2012,12 @@
    },
    "x": {
     "ginger": "¼ teaspoon ground ginger"
+   },
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "4 pounds beef chuck roast"
+    }
    }
   },
   {
@@ -2018,7 +2144,13 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "meat": {
+     "w": "has",
+     "quote": "bone-in lamb shoulder"
+    }
+   }
   },
   {
    "id": "sbsgoat",
@@ -2129,7 +2261,13 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "meat": {
+     "w": "has",
+     "quote": "6 kg goat pieces, bone in"
+    }
+   }
   },
   {
    "id": "honestfood",
@@ -2246,6 +2384,16 @@
    "x": {
     "beer": "1 cup Mexican beer",
     "banana leaf": "Banana leaves"
+   },
+   "h": {
+    "meat": {
+     "w": "has",
+     "quote": "4 pounds shoulder or neck roast"
+    },
+    "gluten": {
+     "w": "has",
+     "quote": "1 cup Mexican beer"
+    }
    }
   },
   {
@@ -2369,6 +2517,16 @@
     "ginger": "1½ teaspoons ground ginger",
     "beer": "1 cup dark Mexican beer",
     "banana leaf": "1 large banana leaf (optional)"
+   },
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "8 pounds beef short ribs"
+    },
+    "gluten": {
+     "w": "has",
+     "quote": "1 cup dark Mexican beer"
+    }
    }
   },
   {
@@ -2479,7 +2637,17 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "3½ pounds boneless beef chuck roast or short ribs"
+    },
+    "dairy": {
+     "w": "has",
+     "quote": "12 ounces block mozzarella cheese"
+    }
+   }
   },
   {
    "id": "foodrepublic",
@@ -2598,7 +2766,13 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "1 ½ pounds beef chuck roast"
+    }
+   }
   },
   {
    "id": "wellseasoned",
@@ -2723,7 +2897,17 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "3 lbs boneless beef chuck roast"
+    },
+    "dairy": {
+     "w": "has",
+     "quote": "1 lb mozzarella cheese"
+    }
+   }
   },
   {
    "id": "cookierookie",
@@ -2840,6 +3024,16 @@
    },
    "x": {
     "orange juice": "½ cup orange juice"
+   },
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "4 cups low-sodium beef broth"
+    },
+    "dairy": {
+     "w": "has",
+     "quote": "2 cups shredded Monterey Jack cheese"
+    }
    }
   },
   {
@@ -2947,6 +3141,20 @@
    },
    "x": {
     "bouillon": "1 1/2 Tablespoons chicken bouillon"
+   },
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "2 pounds chuck roast"
+    },
+    "meat": {
+     "w": "has",
+     "quote": "1 1/2 Tablespoons chicken bouillon"
+    },
+    "dairy": {
+     "w": "has",
+     "quote": "1 1/2 cups shredded mozzarella"
+    }
    }
   },
   {
@@ -3052,7 +3260,17 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "2 pounds bone-in beef short ribs"
+    },
+    "dairy": {
+     "w": "has",
+     "quote": "2-3 cups Monterey Jack, Mozzarella, or Oaxaca cheese"
+    }
+   }
   },
   {
    "id": "platings",
@@ -3144,6 +3362,24 @@
    },
    "x": {
     "beer": "12 ounces light beer"
+   },
+   "h": {
+    "meat": {
+     "w": "has",
+     "quote": "2 pounds leg of lamb"
+    },
+    "beef": {
+     "w": "has",
+     "quote": "2 cups beef stock"
+    },
+    "gluten": {
+     "w": "has",
+     "quote": "12 ounces light beer"
+    },
+    "dairy": {
+     "w": "side",
+     "quote": "¾ cup sour cream"
+    }
    }
   },
   {
@@ -3273,7 +3509,17 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "3 lb beef chuck roast"
+    },
+    "dairy": {
+     "w": "has",
+     "quote": "shredded Oaxaca or Monterey Jack cheese"
+    }
+   }
   },
   {
    "id": "isabeleats",
@@ -3398,7 +3644,1720 @@
      "quote": ""
     }
    },
-   "x": {}
+   "x": {},
+   "h": {
+    "beef": {
+     "w": "has",
+     "quote": "2 cups beef broth"
+    },
+    "dairy": {
+     "w": "has",
+     "quote": "2 cups shredded cheese"
+    }
+   }
+  },
+  {
+   "id": "v-alecooks",
+   "page": "v-alecooks",
+   "url": "https://www.alecooks.com/vegan-birria-tacos/",
+   "title": "Vegan Birria Tacos with Oyster Mushrooms",
+   "by": "Ale Cooks",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 907.2,
+     "quote": "2 pounds oyster mushrooms"
+    },
+    "guajillo": {
+     "v": 2.0,
+     "quote": "2 guajillo chiles",
+     "per": 1.1
+    },
+    "ancho": {
+     "v": 2.0,
+     "quote": "2 ancho chiles",
+     "per": 1.1
+    },
+    "arbol": {
+     "v": 2.0,
+     "quote": "2 chiles de árbol",
+     "per": 1.1
+    },
+    "tomato": {
+     "v": 437.5,
+     "quote": "3 to 4 medium tomatoes",
+     "per": 241.13
+    },
+    "onion": {
+     "v": 0.5,
+     "quote": "½ large white onion",
+     "per": 0.28
+    },
+    "garlic": {
+     "v": 6.0,
+     "quote": "6 garlic cloves",
+     "per": 3.31
+    },
+    "cumin": {
+     "v": 0.5,
+     "quote": "½ teaspoon ground cumin",
+     "per": 0.28
+    },
+    "oregano": {
+     "v": 1.0,
+     "quote": "1 teaspoon Mexican oregano",
+     "per": 0.55
+    },
+    "bay": {
+     "v": 1.0,
+     "quote": "1 bay leaf",
+     "per": 0.55
+    },
+    "salt": {
+     "v": 1.0,
+     "quote": "1 teaspoon salt",
+     "per": 0.55
+    },
+    "broth": {
+     "v": 192.0,
+     "quote": "4 cups water",
+     "per": 105.82
+    },
+    "veg": {
+     "v": 20.0,
+     "quote": "simmer for 20 minutes until the mushrooms are tender"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "mushroom",
+     "quote": "2 pounds oyster mushrooms"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "1 cinnamon stick … ⅛ teaspoon ground cloves"
+    },
+    "toast": {
+     "o": "either",
+     "quote": "For deeper flavor, toast them briefly"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Bring to a gentle boil, then lower the heat and simmer"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "Dip each corn tortilla lightly in the consomé"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "2 guajillo chiles · 2 ancho chiles"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "2 chiles de árbol"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "3 to 4 medium tomatoes"
+    },
+    "vin": {
+     "o": "no",
+     "quote": ""
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {},
+   "h": {}
+  },
+  {
+   "id": "v-bestofvegan",
+   "page": "v-bestofvegan",
+   "url": "https://bestofvegan.com/?p=61174",
+   "title": "Vegan Birria (Made with Jackfruit)",
+   "by": "Best of Vegan",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 453.6,
+     "quote": "16 oz Young Jackfruit Pieces ((drained weight))"
+    },
+    "guajillo": {
+     "v": 5.0,
+     "quote": "5 Guajillo Peppers",
+     "per": 5.51
+    },
+    "ancho": {
+     "v": 5.0,
+     "quote": "5 Ancho Peppers",
+     "per": 5.51
+    },
+    "arbol": {
+     "v": 3.5,
+     "quote": "3-4 Chile de Arbol",
+     "per": 3.86
+    },
+    "tomato": {
+     "v": 375.0,
+     "quote": "3 Roma Tomatoes",
+     "per": 413.36
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 Small Onion",
+     "per": 1.1
+    },
+    "garlic": {
+     "v": 6.0,
+     "quote": "6 cloves Garlic",
+     "per": 6.61
+    },
+    "vinegar": {
+     "v": 6.0,
+     "quote": "2 Tbsp Apple Cider Vinegar",
+     "per": 6.61
+    },
+    "cumin": {
+     "v": 2.0,
+     "quote": "2 tsp Cumin powder",
+     "per": 2.2
+    },
+    "oregano": {
+     "v": 1.0,
+     "quote": "1 tsp Mexican Oregano",
+     "per": 1.1
+    },
+    "bay": {
+     "v": 3.0,
+     "quote": "3 Bay Leaves",
+     "per": 3.31
+    },
+    "broth": {
+     "v": 288.0,
+     "quote": "3 cups Vegan Beef Broth (or Vegetable Broth) … 3 cups Water (or more as needed)",
+     "per": 317.46
+    },
+    "veg": {
+     "v": 22.5,
+     "quote": "simmer for 20- 25 minutes uncovered"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "jackfruit",
+     "quote": "16 oz Young Jackfruit Pieces"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "1 Cinnamon Stick … 1/2 tsp ground Cloves"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "The jackfruit should be nicely browned"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Pour the mixture through a fine strainer"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Return the pot to the stove on medium heat"
+    },
+    "serve": {
+     "o": "either",
+     "quote": "You can also enjoy the birria with toasted tortillas."
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "5 Guajillo Peppers · 5 Ancho Peppers"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "3-4 Chile de Arbol"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "3 Roma Tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "2 Tbsp Apple Cider Vinegar"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "ginger": "1/2 tsp ground Ginger"
+   },
+   "h": {}
+  },
+  {
+   "id": "v-connoisseurus",
+   "page": "v-connoisseurus",
+   "url": "https://www.connoisseurusveg.com/vegan-birria-tacos/",
+   "title": "Vegan Birria Tacos",
+   "by": "Connoisseurus Veg",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 680.4000000000001,
+     "quote": "1 1/2 pounds pearl oyster mushrooms"
+    },
+    "guajillo": {
+     "v": 4.0,
+     "quote": "4 dried guajillo peppers",
+     "per": 2.94
+    },
+    "garlic": {
+     "v": 4.0,
+     "quote": "4 garlic cloves",
+     "per": 2.94
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 medium onion",
+     "per": 0.73
+    },
+    "tomato": {
+     "v": 240.0,
+     "quote": "1 cup fire roasted tomatoes",
+     "per": 176.37
+    },
+    "vinegar": {
+     "v": 6.0,
+     "quote": "2 tablespoons red wine vinegar",
+     "per": 4.41
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cumin",
+     "per": 0.73
+    },
+    "oregano": {
+     "v": 1.0,
+     "quote": "1 teaspoon dried oregano",
+     "per": 0.73
+    },
+    "cinnamon": {
+     "v": 0.5,
+     "quote": "1/2 teaspoon ground cinnamon",
+     "per": 0.37
+    },
+    "bay": {
+     "v": 2.0,
+     "quote": "2 bay leaves",
+     "per": 1.47
+    },
+    "broth": {
+     "v": 192.0,
+     "quote": "4 cups vegetable broth",
+     "per": 141.09
+    },
+    "veg": {
+     "v": 37.5,
+     "quote": "simmer for about 30 to 45 minutes"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "mushroom",
+     "quote": "1 1/2 pounds pearl oyster mushrooms"
+    },
+    "hot": {
+     "o": "chip",
+     "quote": "3.5 ounces chipotle peppers in adobo sauce"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "1/2 teaspoon ground cinnamon … 1/4 teaspoon ground cloves"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "Cook the mushrooms for about 5 minutes"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Lower the heat to medium and let the mixture simmer"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "dip one side of a tortilla into the consommé"
+    },
+    "chiles": {
+     "o": "g",
+     "quote": "4 dried guajillo peppers"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "1 cup fire roasted tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "2 tablespoons red wine vinegar"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {},
+   "h": {}
+  },
+  {
+   "id": "v-dora",
+   "page": "v-dora",
+   "url": "https://dorastable.com/vegan-birria-tacos/",
+   "title": "Vegan Birria Tacos and Quesabirrias",
+   "by": "Dora's Table",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "guajillo": {
+     "v": 5.0,
+     "quote": "5 Guajillo chiles"
+    },
+    "ancho": {
+     "v": 2.0,
+     "quote": "2 Chile ancho"
+    },
+    "pasilla": {
+     "v": 1.0,
+     "quote": "1 Pasilla chile"
+    },
+    "garlic": {
+     "v": 5.0,
+     "quote": "5 cloves Garlic"
+    },
+    "tomato": {
+     "v": 500.0,
+     "quote": "4 Roma tomatoes"
+    },
+    "vinegar": {
+     "v": 12.0,
+     "quote": "1/4 cup Apple cider vinegar"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "mushroom",
+     "quote": "2 lb. Oyster mushrooms"
+    },
+    "hot": {
+     "o": "chip",
+     "quote": "2-3 Morita"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "2 Cloves … 1 stick Ceylon cinnamon"
+    },
+    "toast": {
+     "o": "yes",
+     "quote": "Toast the chiles for a couple of seconds on each side"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "Sauté mushrooms in batches until they are golden brown"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Strain and set aside."
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Set a large pot to medium-high heat"
+    },
+    "serve": {
+     "o": "either",
+     "quote": "To serve in tacos … To serve in quesabirrias"
+    },
+    "chiles": {
+     "o": "gp",
+     "quote": "5 Guajillo chiles · 1 Pasilla chile"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "4 Roma tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "1/4 cup Apple cider vinegar"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "ginger": "1/4 tsp. Ground ginger"
+   },
+   "h": {}
+  },
+  {
+   "id": "v-easyhealthy",
+   "page": "v-easyhealthy",
+   "url": "https://easyhealthyrecipes.com/vegan-birria-tacos/",
+   "title": "Magic Vegan Birria Tacos",
+   "by": "Easy Healthy Recipes",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "guajillo": {
+     "v": 12.0,
+     "quote": "12 guajillo chile peppers"
+    },
+    "ancho": {
+     "v": 6.0,
+     "quote": "6 ancho chile peppers"
+    },
+    "tomato": {
+     "v": 250.0,
+     "quote": "2 large Roma tomatoes"
+    },
+    "garlic": {
+     "v": 5.0,
+     "quote": "5 large cloves garlic"
+    },
+    "vinegar": {
+     "v": 6.0,
+     "quote": "2 tablespoons distilled white vinegar"
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cumin"
+    },
+    "veg": {
+     "v": 15.0,
+     "quote": "simmer mixture 15 minutes"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "jackfruit",
+     "quote": "3 14-ounce cans young jackfruit in brine"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "1 4-inch stick Mexican cinnamon … ¼ teaspoon ground cloves"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "pour blended sauce through fine mesh sieve"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Cover pot with lid and simmer mixture 15 minutes."
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "dip 1 corn tortilla in reserved chile liquid"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "12 guajillo chile peppers · 6 ancho chile peppers"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "2 large Roma tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "2 tablespoons distilled white vinegar"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {},
+   "h": {}
+  },
+  {
+   "id": "v-figs",
+   "page": "v-figs",
+   "url": "https://www.eatfigsnotpigs.com/?p=7374",
+   "title": "Vegan Birria Ramen",
+   "by": "Eat Figs, Not Pigs",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 907.2,
+     "quote": "2 pounds king trumpet or oyster mushrooms"
+    },
+    "guajillo": {
+     "v": 2.0,
+     "quote": "2 dried guajillo chiles",
+     "per": 1.1
+    },
+    "pasilla": {
+     "v": 1.0,
+     "quote": "1 dried pasilla chile",
+     "per": 0.55
+    },
+    "arbol": {
+     "v": 4.0,
+     "quote": "4 dried chile de arbol (optional)",
+     "per": 2.2
+    },
+    "garlic": {
+     "v": 6.0,
+     "quote": "6 cloves garlic",
+     "per": 3.31
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 large white onion",
+     "per": 0.55
+    },
+    "vinegar": {
+     "v": 6.0,
+     "quote": "2 TBS apple cider vinegar",
+     "per": 3.31
+    },
+    "clove": {
+     "v": 3.0,
+     "quote": "3 whole cloves",
+     "per": 1.65
+    },
+    "cinnamon": {
+     "v": 0.5,
+     "quote": "½ tsp ground cinnamon",
+     "per": 0.28
+    },
+    "oregano": {
+     "v": 3.0,
+     "quote": "1 tablespoon dried Mexican oregano",
+     "per": 1.65
+    },
+    "bay": {
+     "v": 2.0,
+     "quote": "2 bay leaves",
+     "per": 1.1
+    },
+    "salt": {
+     "v": 1.0,
+     "quote": "1 tsp Kosher salt",
+     "per": 0.55
+    },
+    "broth": {
+     "v": 384.0,
+     "quote": "8 cups prepared vegan beef or vegetable broth",
+     "per": 211.64
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "mushroom",
+     "quote": "2 pounds king trumpet or oyster mushrooms"
+    },
+    "brown": {
+     "o": "last",
+     "quote": "add the mushrooms in an even layer and cook, without touching until the edges begin to crisp"
+    },
+    "marinate": {
+     "o": "unclear",
+     "quote": "Cover and marinate"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "large skillet over medium-high heat"
+    },
+    "serve": {
+     "o": "open",
+     "quote": "place a portion of noodles into a bowl"
+    },
+    "chiles": {
+     "o": "gp",
+     "quote": "2 dried guajillo chiles · 1 dried pasilla chile"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "4 dried chile de arbol (optional)"
+    },
+    "tom": {
+     "o": "none",
+     "quote": ""
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "2 TBS apple cider vinegar"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "½ tsp ground cinnamon · 3 whole cloves"
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {},
+   "h": {
+    "gluten": {
+     "w": "has",
+     "quote": "6 portions ramen noodles"
+    }
+   }
+  },
+  {
+   "id": "v-jessica",
+   "page": "v-jessica",
+   "url": "https://jessicainthekitchen.com/vegan-birria-tacos/",
+   "title": "Vegan Birria Tacos",
+   "by": "Jessica in the Kitchen",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 340.20000000000005,
+     "quote": "12 ounces king oyster mushrooms"
+    },
+    "guajillo": {
+     "v": 3.0,
+     "quote": "3 dried guajillo peppers",
+     "per": 4.41
+    },
+    "garlic": {
+     "v": 4.0,
+     "quote": "4 garlic cloves",
+     "per": 5.88
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 medium onion",
+     "per": 1.47
+    },
+    "tomato": {
+     "v": 439.425,
+     "quote": "15.5- ounce can crushed tomatoes",
+     "per": 645.83
+    },
+    "vinegar": {
+     "v": 6.0,
+     "quote": "2 tablespoons apple cider vinegar",
+     "per": 8.82
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon cumin",
+     "per": 1.47
+    },
+    "oregano": {
+     "v": 1.0,
+     "quote": "1 teaspoon dried oregano",
+     "per": 1.47
+    },
+    "cinnamon": {
+     "v": 0.25,
+     "quote": "¼ teaspoon cinnamon",
+     "per": 0.37
+    },
+    "salt": {
+     "v": 1.0,
+     "quote": "1 teaspoon kosher salt",
+     "per": 1.47
+    },
+    "broth": {
+     "v": 60.0,
+     "quote": "1¼ cups low-sodium vegetable broth",
+     "per": 88.18
+    },
+    "veg": {
+     "v": 7.5,
+     "quote": "cook for 5-10 minutes, until the mushrooms are tender"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "mushroom",
+     "quote": "12 ounces king oyster mushrooms"
+    },
+    "hot": {
+     "o": "chip",
+     "quote": "3 canned chipotle peppers"
+    },
+    "toast": {
+     "o": "yes",
+     "quote": "heat the guajillo peppers for 1 to 2 minutes per side, until fragrant"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "Add the shredded mushrooms and cook until crispy"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Cover, reduce the heat to low"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "dip a tortilla into the birria"
+    },
+    "chiles": {
+     "o": "g",
+     "quote": "3 dried guajillo peppers"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "15.5- ounce can crushed tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "2 tablespoons apple cider vinegar"
+    },
+    "warm": {
+     "o": "cinnamon",
+     "quote": "¼ teaspoon cinnamon"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {},
+   "h": {}
+  },
+  {
+   "id": "v-mexmeatless",
+   "page": "v-mexmeatless",
+   "url": "https://mexicanmademeatless.com/vegan-birria/",
+   "title": "Vegan Birria Tacos",
+   "by": "Mexican Made Meatless",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 453.6,
+     "quote": "1 lb oyster mushrooms shredded"
+    },
+    "guajillo": {
+     "v": 4.0,
+     "quote": "4 large guajillos",
+     "per": 4.41
+    },
+    "arbol": {
+     "v": 2.0,
+     "quote": "2 whole chiles de arbol",
+     "per": 2.2
+    },
+    "tomato": {
+     "v": 250.0,
+     "quote": "2 small roma tomatoes",
+     "per": 275.57
+    },
+    "garlic": {
+     "v": 4.0,
+     "quote": "4 large garlic cloves",
+     "per": 4.41
+    },
+    "bay": {
+     "v": 1.0,
+     "quote": "1 whole bayleaf crushed",
+     "per": 1.1
+    },
+    "veg": {
+     "v": 15.0,
+     "quote": "allow to simmer for at least another 15 minutes"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "mushroom",
+     "quote": "1 lb oyster mushrooms shredded"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "Apple Cider Vinegar(or substitute with white vinegar)."
+    },
+    "warm": {
+     "o": "both",
+     "quote": "All spice, cloves, canela or Ceylon cinnamon"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "sauté until soft and a little bit crispy"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Place a strainer over a large pot and strain the blended chile mixture into it."
+    },
+    "where": {
+     "o": "stove",
+     "quote": "leave to simmer over medium heat"
+    },
+    "serve": {
+     "o": "either",
+     "quote": "The birria is ready to serve, in any way you’d like."
+    },
+    "chiles": {
+     "o": "g",
+     "quote": "4 large guajillos"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "2 whole chiles de arbol"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "2 small roma tomatoes"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {},
+   "h": {
+    "gluten": {
+     "w": "side",
+     "quote": "some Maggi seasoning"
+    }
+   }
+  },
+  {
+   "id": "v-onegreen",
+   "page": "v-onegreen",
+   "url": "https://www.onegreenplanet.org/vegan-recipe/quesabirria-tacos-vegan/",
+   "title": "Quesabirria Tacos [Vegan]",
+   "by": "One Green Planet",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 907.2,
+     "quote": "2 pounds oyster mushrooms"
+    },
+    "guajillo": {
+     "v": 4.0,
+     "quote": "4 dried Guajillo chiles",
+     "per": 2.2
+    },
+    "ancho": {
+     "v": 2.0,
+     "quote": "2 dried Ancho chiles",
+     "per": 1.1
+    },
+    "pasilla": {
+     "v": 2.0,
+     "quote": "2 dried Pasilla chiles",
+     "per": 1.1
+    },
+    "tomato": {
+     "v": 625.0,
+     "quote": "5 Roma tomatoes",
+     "per": 344.47
+    },
+    "onion": {
+     "v": 0.5,
+     "quote": "1/2 large white onion",
+     "per": 0.28
+    },
+    "garlic": {
+     "v": 6.0,
+     "quote": "6 cloves garlic",
+     "per": 3.31
+    },
+    "vinegar": {
+     "v": 9.0,
+     "quote": "3 tablespoons apple cider vinegar",
+     "per": 4.96
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon cumin",
+     "per": 0.55
+    },
+    "oregano": {
+     "v": 2.0,
+     "quote": "2 teaspoons Mexican oregano",
+     "per": 1.1
+    },
+    "clove": {
+     "v": 2.0,
+     "quote": "2 whole cloves",
+     "per": 1.1
+    },
+    "bay": {
+     "v": 2.0,
+     "quote": "2 Mexican bay leaves",
+     "per": 1.1
+    },
+    "broth": {
+     "v": 192.0,
+     "quote": "4 cups vegetable broth",
+     "per": 105.82
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "mushroom",
+     "quote": "2 pounds oyster mushrooms"
+    },
+    "hot": {
+     "o": "chip",
+     "quote": "4 dried Morita chiles"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "2 whole cloves … 1/4 cinnamon stick"
+    },
+    "toast": {
+     "o": "yes",
+     "quote": "Toast them in a skillet over medium-low for 3-5 minutes"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "Cook the shredded mushrooms in batches until golden-brown and crispy"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Pour the sauce through a mesh strainer"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "heat a little oil in another skillet over medium"
+    },
+    "serve": {
+     "o": "either",
+     "quote": "For a stew, serve the mushrooms directly in the birria"
+    },
+    "chiles": {
+     "o": "gp",
+     "quote": "4 dried Guajillo chiles · 2 dried Pasilla chiles"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "5 Roma tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "3 tablespoons apple cider vinegar"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "ginger": "1/2 teaspoon ginger"
+   },
+   "h": {}
+  },
+  {
+   "id": "v-pickyeater",
+   "page": "v-pickyeater",
+   "url": "https://pickyeaterblog.com/vegan-birria-tacos/",
+   "title": "Vegan Birria Tacos",
+   "by": "The Picky Eater",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "ancho": {
+     "v": 3.0,
+     "quote": "3 dried ancho peppers"
+    },
+    "garlic": {
+     "v": 4.0,
+     "quote": "4 cloves garlic"
+    },
+    "vinegar": {
+     "v": 3.0,
+     "quote": "1 tablespoons apple cider vinegar"
+    },
+    "cumin": {
+     "v": 2.0,
+     "quote": "2 teaspoons cumin"
+    },
+    "oregano": {
+     "v": 3.0,
+     "quote": "1 tablespoon dried oregano"
+    },
+    "cinnamon": {
+     "v": 0.125,
+     "quote": "1/8 teaspoon cinnamon"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "jackfruit",
+     "quote": "2 cans jackfruit"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "¾ cup tomato sauce"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "1/8 teaspoon cinnamon … 1/8 teaspoon cloves"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "sauté over medium high heat until browned and crisp on the edges"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "depending on your stove"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "dip into the birria sauce"
+    },
+    "chiles": {
+     "o": "open",
+     "quote": ""
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "1 tablespoons apple cider vinegar"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {},
+   "h": {
+    "dairy": {
+     "w": "side",
+     "quote": "Cotija or feta"
+    }
+   }
+  },
+  {
+   "id": "v-sweetsimple",
+   "page": "v-sweetsimple",
+   "url": "https://sweetsimplevegan.com/vegan-birria-tacos/",
+   "title": "Vegan Birria Tacos",
+   "by": "Sweet Simple Vegan",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 680.4000000000001,
+     "quote": "1.5 pounds oyster mushrooms"
+    },
+    "guajillo": {
+     "v": 5.0,
+     "quote": "5 dried guajillo chiles",
+     "per": 3.67
+    },
+    "ancho": {
+     "v": 4.0,
+     "quote": "4 dried ancho chiles",
+     "per": 2.94
+    },
+    "arbol": {
+     "v": 2.0,
+     "quote": "2 dried chiles de arbol",
+     "per": 1.47
+    },
+    "tomato": {
+     "v": 375.0,
+     "quote": "3 roma tomatoes",
+     "per": 275.57
+    },
+    "onion": {
+     "v": 0.5,
+     "quote": "½ white onion",
+     "per": 0.37
+    },
+    "garlic": {
+     "v": 6.0,
+     "quote": "6 cloves garlic",
+     "per": 4.41
+    },
+    "vinegar": {
+     "v": 3.0,
+     "quote": "1 tablespoon apple cider vinegar",
+     "per": 2.2
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon cumin seeds",
+     "per": 0.73
+    },
+    "oregano": {
+     "v": 1.0,
+     "quote": "1 teaspoon Mexican oregano",
+     "per": 0.73
+    },
+    "cinnamon": {
+     "v": 0.25,
+     "quote": "¼ teaspoon cinnamon",
+     "per": 0.18
+    },
+    "salt": {
+     "v": 1.0,
+     "quote": "1 teaspoon salt",
+     "per": 0.73
+    },
+    "bay": {
+     "v": 2.0,
+     "quote": "2 bay leaves",
+     "per": 1.47
+    },
+    "broth": {
+     "v": 144.0,
+     "quote": "3 cups vegan beef broth",
+     "per": 105.82
+    },
+    "veg": {
+     "v": 9.0,
+     "quote": "about 8-10 minutes"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "mushroom",
+     "quote": "1.5 pounds oyster mushrooms"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "until the mushrooms lightly brown"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Strain the blended birria sauce"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Heat vegetable oil in a large skillet over medium heat."
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "Dip one corn tortilla into the hearty sauce."
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "5 dried guajillo chiles · 4 dried ancho chiles"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "2 dried chiles de arbol"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "3 roma tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "1 tablespoon apple cider vinegar"
+    },
+    "warm": {
+     "o": "cinnamon",
+     "quote": "¼ teaspoon cinnamon"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {},
+   "h": {}
+  },
+  {
+   "id": "v-vegmamma",
+   "page": "v-vegmamma",
+   "url": "https://vegetarianmamma.com/?p=46243",
+   "title": "Vegan Birria Tacos",
+   "by": "Vegetarian Mamma",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 680.4000000000001,
+     "quote": "1.5 pounds oyster mushrooms"
+    },
+    "guajillo": {
+     "v": 5.0,
+     "quote": "5 Guajillo chiles",
+     "per": 3.67
+    },
+    "ancho": {
+     "v": 2.0,
+     "quote": "2 Pasila Ancho Chiles",
+     "per": 1.47
+    },
+    "tomato": {
+     "v": 226.8,
+     "quote": "8 oz tomato sauce",
+     "per": 166.67
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 onion",
+     "per": 0.73
+    },
+    "garlic": {
+     "v": 6.0,
+     "quote": "6 garlic cloves",
+     "per": 4.41
+    },
+    "vinegar": {
+     "v": 6.0,
+     "quote": "1 tbsp apple cider vinegar … 1 tbsp apple cider vinegar",
+     "per": 4.41
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 tsp cumin",
+     "per": 0.73
+    },
+    "oregano": {
+     "v": 2.0,
+     "quote": "2 tsp oregano",
+     "per": 1.47
+    },
+    "cinnamon": {
+     "v": 0.25,
+     "quote": "1/4 tsp ground cinnamon",
+     "per": 0.18
+    },
+    "salt": {
+     "v": 1.0,
+     "quote": "1/2 tsp salt … 1/2 tsp salt",
+     "per": 0.73
+    },
+    "bay": {
+     "v": 2.0,
+     "quote": "2 bay leaves",
+     "per": 1.47
+    },
+    "broth": {
+     "v": 240.0,
+     "quote": "2 cups water … 3 cups vegetable broth",
+     "per": 176.37
+    },
+    "veg": {
+     "v": 10.0,
+     "quote": "Cook for an additional 10 minutes"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "mushroom",
+     "quote": "1.5 pounds oyster mushrooms"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "1/4 tsp ground cinnamon … 1/8 tsp ground cloves"
+    },
+    "marinate": {
+     "o": "unclear",
+     "quote": "let marinate until ready to use"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "until the mushrooms are lightly browned"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Strain the mixture through a fine-mesh sieve"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "set another large skillet over medium heat"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "dip the tortillas in the reserved sauce"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "5 Guajillo chiles · 2 Pasila Ancho Chiles"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "8 oz tomato sauce"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "1 tbsp apple cider vinegar … 1 tbsp apple cider vinegar"
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {},
+   "h": {}
+  },
+  {
+   "id": "v-edgyveg",
+   "page": "v-edgyveg",
+   "url": "https://www.theedgyveg.com/?p=33772",
+   "title": "Vegan Birria Tacos",
+   "by": "The Edgy Veg",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 907.2,
+     "quote": "2 lbs king oyster mushrooms"
+    },
+    "guajillo": {
+     "v": 3.0,
+     "quote": "3 dried guajillo chiles",
+     "per": 1.65
+    },
+    "pasilla": {
+     "v": 2.0,
+     "quote": "2 pastilla chiles",
+     "per": 1.1
+    },
+    "arbol": {
+     "v": 1.0,
+     "quote": "1 dried arbol chile (optional for heat)",
+     "per": 0.55
+    },
+    "tomato": {
+     "v": 250.0,
+     "quote": "2 tomatoes",
+     "per": 137.79
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 small white or yellow onion",
+     "per": 0.55
+    },
+    "garlic": {
+     "v": 4.0,
+     "quote": "4 garlic cloves",
+     "per": 2.2
+    },
+    "vinegar": {
+     "v": 6.0,
+     "quote": "2 tbsp apple cider vinegar",
+     "per": 3.31
+    },
+    "cumin": {
+     "v": 0.5,
+     "quote": "1/2 Tsp ground cumin",
+     "per": 0.28
+    },
+    "oregano": {
+     "v": 0.5,
+     "quote": "1/2 Tsp dried oregano",
+     "per": 0.28
+    },
+    "cinnamon": {
+     "v": 0.25,
+     "quote": "1/4 tsp ground cinnamon",
+     "per": 0.14
+    },
+    "salt": {
+     "v": 2.0,
+     "quote": "2 tsp salt",
+     "per": 1.1
+    },
+    "bay": {
+     "v": 1.0,
+     "quote": "1 Bay Leaf",
+     "per": 0.55
+    },
+    "broth": {
+     "v": 144.0,
+     "quote": "3 cup water",
+     "per": 79.37
+    },
+    "veg": {
+     "v": 60.0,
+     "quote": "simmer for at least 1 hour"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "mushroom",
+     "quote": "2 lbs king oyster mushrooms"
+    },
+    "toast": {
+     "o": "yes",
+     "quote": "add chilies and fry, moving constantly for 1-2 mins"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "cook the mushrooms until they have browned"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Transfer the consumé to a medium saucepan and bring to a boil."
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "dip the tortillas into the consume"
+    },
+    "chiles": {
+     "o": "gp",
+     "quote": "3 dried guajillo chiles · 2 pastilla chiles"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "1 dried arbol chile (optional for heat)"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "2 tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "2 tbsp apple cider vinegar"
+    },
+    "warm": {
+     "o": "cinnamon",
+     "quote": "1/4 tsp ground cinnamon"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "ginger": "1/2 Tsp ground ginger"
+   },
+   "h": {
+    "gluten": {
+     "w": "side",
+     "quote": "corn or flour tortillas"
+    }
+   }
+  },
+  {
+   "id": "v-rituals",
+   "page": "v-rituals",
+   "url": "https://www.rituals.com/es-es/mag-food-vegan-birria-tacos-recipe.html",
+   "title": "Tacos de birria veganos",
+   "by": "Rituals",
+   "lang": "es",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1500.0,
+     "quote": "500 g de setas shiitake … 500 g de champiñón … 500 g de setas de ostra"
+    },
+    "tomato": {
+     "v": 500.0,
+     "quote": "4 tomates pera",
+     "per": 166.67
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 cebolla blanca",
+     "per": 0.33
+    },
+    "garlic": {
+     "v": 2.0,
+     "quote": "2 dientes de ajo",
+     "per": 0.67
+    },
+    "cumin": {
+     "v": 1.5,
+     "quote": "½ cucharada de semillas de comino",
+     "per": 0.5
+    },
+    "veg": {
+     "v": 30.0,
+     "quote": "déjalo guisar durante 30 minutos"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "mushroom",
+     "quote": "500 g de setas shiitake"
+    },
+    "chiles": {
+     "o": "open",
+     "quote": "200 g de pasta de achiote"
+    },
+    "warm": {
+     "o": "cinnamon",
+     "quote": "1 rama de canela"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "fríelos a fuego fuerte hasta que empiecen a adquirir un color bonito"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Echa el puré a la sartén"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "Fríe los tacos en un poco de aceite hasta que estén crujientes"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "4 tomates pera"
+    },
+    "vin": {
+     "o": "no",
+     "quote": ""
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {},
+   "h": {}
+  },
+  {
+   "id": "v-brandnew",
+   "page": "v-brandnew",
+   "url": "https://brandnewvegan.substack.com/p/vegan-birria-tacos",
+   "title": "Vegan Birria Tacos",
+   "by": "Brand New Vegan",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "veg": {
+     "v": 30.0,
+     "quote": "simmer over low heat for at least 30 minutes"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "open",
+     "quote": "Butler Soy Curls come in an 8oz bag"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "Guajillo Chiles can be found in many grocery stores … Ancho Chiles can also be found in the same aisle"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "Chile de Arbols are small"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "Fire roasted tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "Apple cider & balsamic vinegar"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "whole cloves, Mexican oregano, and whole Mexican cinnamon sticks"
+    },
+    "toast": {
+     "o": "yes",
+     "quote": "Toast in a 250° F oven for 10 minutes"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Cover the pot and simmer over low heat"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "Birria tacos are typically dipped into that consommé"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {},
+   "h": {
+    "gluten": {
+     "w": "side",
+     "quote": "Tamari or soy sauce"
+    }
+   }
   }
  ],
  "typical": {
@@ -3521,6 +5480,12 @@
    "mid": 0.93,
    "high": 2.0,
    "n": 6
+  },
+  "veg": {
+   "low": 10.0,
+   "mid": 20.0,
+   "high": 30.0,
+   "n": 11
   },
   "guajillo@casc": {
    "low": 0.98,

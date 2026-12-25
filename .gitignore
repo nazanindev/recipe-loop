@@ -4,3 +4,4 @@ data/*/proposal.json
 __pycache__/
 data/*/history.json
 data/*/mine.html
+restrictions.txt

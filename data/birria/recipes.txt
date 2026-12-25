@@ -21,6 +21,8 @@ c toast yes | Dry toast them in the hot pan 1-2 minutes per side
 c strain either | You can strain if you’d like for a smoother sauce
 c serve either | into bowls as a soup, or shred the meat and serve it up onto tortillas
 x ginger | 1 teaspoon ground ginger
+has meat | 3.5 pound lamb shoulder
+has beef | 4 cups beef stock
 @ muybueno | muybueno | Birria de Res | Muy Bueno | en |
 q meat 4 lb | 4 pounds boneless beef chuck roast or beef shank
 q guajillo 8 each | 8 guajillo chiles
@@ -35,6 +37,8 @@ c meat beef | 4 pounds boneless beef chuck roast or beef shank
 c where slow | Cook on low for 8 to 10 hours
 c strain yes | Strain the red chile sauce through a fine-mesh sieve
 c serve either | Serve birria (shredded beef) in a bowl with consommé as a stew … for crispy birria tacos
+has beef | 4 pounds boneless beef chuck roast or beef shank
+side dairy | shredded (optional for quesatacos)
 @ houseofyumm | houseofyumm | Authentic Mexican Birria | House of Yumm | en |
 q meat 5 lb | 3 pounds chuck roast … 2 pounds short ribs
 q guajillo 8 each | 8 guajillo chiles
@@ -52,6 +56,8 @@ c where stove | continue to simmer for about 3 hours
 c strain either | Strain the peppers if needed to remove bits of skin
 c serve stew | Serve in bowls as a stew
 x bouillon | 2 teaspoons chicken bouillon
+has beef | 2 cups beef broth
+has meat | 2 teaspoons chicken bouillon
 @ tastesbetter | tastesbetter | Beef Birria | Tastes Better From Scratch | en |
 q guajillo 8 each | 8 dried guajillo chile peppers
 q pasilla 3 each | 3 dried pasilla chile peppers
@@ -66,6 +72,7 @@ c where stove | reduce heat to a simmer and cook for 2 ½ hours
 c strain yes | Pour mixture through a fine mesh strainer
 c serve stew | Add some shredded meat to bowls and pour broth on top
 x ginger | 1 teaspoon fresh minced ginger root
+has beef | 3 lb beef chuck roast
 @ saveurgoat | saveur-goat | Goat Birria (Jalisco-Style Goat Stew) | Saveur | en | rouses
 q meat 3 lb | 3 lb. bone-in goat shoulder
 q guajillo 1 each | 1 dried guajillo chile
@@ -84,6 +91,7 @@ c toast yes | cook, flipping once, until lightly toasted, 3–4 minutes
 c tom tomatillo | 8 tomatillos, husked and cored
 c serve stew | return to pan. Stir in cilantro; serve with tortillas and lime wedges
 x ginger | 1 (2") piece ginger
+has meat | chicken stock
 @ saveurlamb | saveur-lamb | Lamb Birria Tatemada | Paola Briseño González, Saveur | en |
 q meat 2.5 lb | One 2½-lb. lamb shoulder roast
 q guajillo 4 each | 4 dried guajillo chiles
@@ -104,6 +112,7 @@ c where oven | Cover and bake
 c toast yes | toast the guajillo, cascabel, and ancho chiles until fragrant
 c serve plain | trades the usual consommé for a rich adobo sauce
 x ginger | One 2-in. piece fresh ginger
+has meat | lamb shoulder roast
 @ foodxp | foodxp | Birria de Chivo Estilo Jalisco | The Food XP | en |
 q meat 4.5 lb | 4½ pounds Goat Leg
 q ancho 3 each | 3 Ancho Chile Peppers
@@ -116,6 +125,7 @@ c meat goat | 4½ pounds Goat Leg
 c marinate unclear | Now marinate your goat leg
 c where oven | Once done, bake it in the oven
 x ginger | 1 Ginger Root
+has meat | 4½ pounds Goat Leg
 @ grupoanimal | grupoanimal | Birria de res estilo Jalisco | Grupo Animal | es |
 q meat 1 kg | 1 kg de carne de res
 q guajillo 5 each | 5 chiles guajillo
@@ -130,6 +140,7 @@ c marinate short | Deja reposar durante 30 minutos
 c where stove | calienta a fuego bajo
 c tom tomato | 2 tazas de caldillo de tomate
 c serve either | servir la birria con su caldo caliente o escurrir la carne y hacer taquitos
+has beef | 1 kg de carne de res
 @ animalcruda | grupoanimal-cruda | Birria de res | Azucena Pacheco, Animal Gourmet | es |
 q meat 1 kg | 1 kilo de carne de res
 q guajillo 2 each | 2 chiles guajillo
@@ -146,6 +157,7 @@ c meat beef | 1 kilo de carne de res
 c marinate short | Dejar reposar media hora
 c where stove | cocinar durante 4 horas a fuego bajo
 c serve stew | Servir la birria de res con su caldo caliente
+has beef | 1 kilo de carne de res
 @ excelsior | excelsior | Birria de res estilo Jalisco | Excélsior | es |
 q meat 1.75 kg | 1.5–2 kg de carne de res
 q guajillo 5 each | 5 chiles guajillo secos
@@ -165,6 +177,7 @@ c warm both | ½ cucharadita de canela molida ½ cucharadita de clavo de olor mo
 c where stove | cocina a fuego lento durante 3–4 horas
 c strain either | cuela la salsa si prefieres una textura más fina
 c serve stew | Sirve la birria de res caliente con tortillas
+has beef | carne de res (chambarete o espaldilla)
 @ luznoticias | luznoticias | Birria de res estilo Jalisco | Eduardo Osuna, Luz Noticias | es |
 q meat 3 kg | 2 kg de carne de res sin grasa … 1 kg de costilla de res
 q guajillo 4 each | 4 unidades de chile guajillo
@@ -184,6 +197,9 @@ c serve stew | Sirve la birria caliente acompañada de cebolla, cilantro, limón
 x beer | 1 cerveza clara de 355 ml
 x bouillon | 4 unidades de cubos de consomé de pollo
 x avocado leaves | Agrega hojas de aguacate
+has beef | 2 kg de carne de res sin grasa
+has meat | cubos de consomé de pollo
+has gluten | 1 cerveza clara de 355 ml
 @ directo | directo | Tacos de birria de res | Directo al Paladar | es |
 q garlic 4 each | 4 Dientes de ajo
 q tomato 2 each | 2 Tomate
@@ -199,6 +215,8 @@ c chiles open | 1g Chile ancho 2g Chile mulato 2g Chile pasilla
 c toast yes | después tostarlos ligeramente en una sartén
 c strain yes | Yo recomiendo colarla después
 c serve tacos | se usa para dorar las tortillas
+has beef | 2 Ossobuco 400 Aguja de ternera
+has dairy | 300g Queso Mozzarella
 @ meteored | meteored | Birria jalisciense | Meteored México | es |
 q meat 1 kg | 1 kilo de pierna o espaldilla de chivo
 q guajillo 3 each | 3 chiles guajillos
@@ -213,6 +231,7 @@ c marinate long | Una noche antes … Untar todo el adobo en la carne
 c where either | En olla express … Para olla de cocción lenta … En olla tradicional
 c hot chip | 1 chile morita
 c serve either | formar los tacos; decorar con cebolla y cilantro
+has meat | 1 kilo de pierna o espaldilla de chivo
 @ mexdesconocido | mexdesconocido | Birria | México Desconocido | es |
 q meat 1.25 kg | 1/2 kilo de carne maciza de chivo o ternera … 1/4 kilo de chamorro … 1/2 kilo de costilla
 q guajillo 5 each | 5 chiles de árbol, 5 juajillo, 5 pasilla y 3 chiles anchos
@@ -232,6 +251,7 @@ c strain yes | Se cuela y se añade sal al gusto
 c serve either | La presentación es a gusto del comensal
 x ginger | Jengibre
 x orange juice | 2 naranjas agrias
+has meat | carne maciza de chivo o ternera
 @ ecured | ecured | Birria casera | EcuRed | es |
 q meat 2 kg | 2 kilos de carne de res para birria
 q guajillo 8 each | 8 chiles guajillo
@@ -247,6 +267,7 @@ c meat beef | 2 kilos de carne de res para birria
 c marinate long | Marinar la carne en la salsa durante mínimo, cuatro horas
 c where stove | Cocinar a fuego medio durante tres horas
 c serve stew | Sirve con un poco de cebolla picada
+has beef | 2 kilos de carne de res para birria
 @ vice | vice | Birria | Munchies, VICE | es |
 q meat 2 kg | 2 kg de lobo de cordero
 q ancho 2 each | 2 chiles anchos
@@ -265,6 +286,7 @@ c marinate long | colócala en el refrigerador para marinar
 c where oven | Coloca la olla en el horno
 c toast yes | Voltea los chiles hasta que estén fragantes
 c serve stew | Sirve un montón de la carne con el caldo de birria en platos hondos
+has meat | 2 kg de lobo de cordero
 @ downshiftology | downshiftology | Birria (Slow Cooker) | Downshiftology | en |
 q meat 4 lb | 4 pounds beef chuck roast
 q guajillo 10 each | 10 guajillo chiles
@@ -286,6 +308,7 @@ c warm both | ½ teaspoon ground cloves ½ teaspoon ground cinnamon
 c where slow | Cook on low for 8 to 9 hours
 c serve stew | transfer to bowls with the consommé for a traditional birria stew
 x ginger | ¼ teaspoon ground ginger
+has beef | 4 pounds beef chuck roast
 @ patijinich | patijinich | Jalisco-style Birria | Pati Jinich | en | sbs-lamb
 q meat 4.5 lb | 4 to 5 pounds bone-in lamb shoulder
 q ancho 4 each | 4 dried ancho chiles
@@ -307,6 +330,7 @@ c where oven | roast in the oven for 2½ to 3 hours
 c hot chip | 3 dried morita chipotle chiles
 c toast yes | Toast the dried chiles for a minute per side
 c serve either | you have many choices
+has meat | bone-in lamb shoulder
 @ sbsgoat | sbs-goat | Slow-cooked goat (birria) | SBS Food | en |
 q meat 6 kg | 6 kg goat pieces, bone in
 q guajillo 10 each | 10 guajillo chillies
@@ -323,6 +347,7 @@ c brown last | Bake the goat, uncovered, for 1–2 hours or until coloured
 c where steam | Cook for 18–20 hours without removing the lid
 c strain yes | Pass the mixture through a fine sieve
 c serve stew | Ladle the broth over the meat
+has meat | 6 kg goat pieces, bone in
 @ honestfood | honestfood | Jalisco Style Birria | Hank Shaw, Hunter Angler Gardener Cook | en |
 q meat 4 lb | 4 pounds shoulder or neck roast
 q onion 1 each | 1 white onion
@@ -342,6 +367,8 @@ c chiles either | 12 guajillo or ancho chiles
 c serve either | Let them make their own tacos as they wish
 x beer | 1 cup Mexican beer
 x banana leaf | Banana leaves
+has meat | 4 pounds shoulder or neck roast
+has gluten | 1 cup Mexican beer
 @ nopalito | nopalito | Nopalito's Birria al Res | Gonzalo Guzmán, San Francisco Chronicle | en |
 q meat 8 lb | 8 pounds beef short ribs
 q ancho 22 each | 22 dried ancho chiles
@@ -364,6 +391,8 @@ c serve stew | add the meat to the sauce
 x ginger | 1½ teaspoons ground ginger
 x beer | 1 cup dark Mexican beer
 x banana leaf | 1 large banana leaf (optional)
+has beef | 8 pounds beef short ribs
+has gluten | 1 cup dark Mexican beer
 @ cookscountry | cookscountry | Quesabirria Tacos | Cook's Country | en |
 q meat 3.5 lb | 3½ pounds boneless beef chuck roast or short ribs
 q guajillo 6 each | About 6 dried guajillo chiles
@@ -379,6 +408,8 @@ c meat beef | 3½ pounds boneless beef chuck roast or short ribs
 c where stove | simmer until meat is tender
 c strain yes | Strain processed broth through fine-mesh strainer
 c serve tacos | Drag 1 side of 3 tortillas through reserved birria fat
+has beef | 3½ pounds boneless beef chuck roast or short ribs
+has dairy | 12 ounces block mozzarella cheese
 @ foodrepublic | foodrepublic | Saucy Birria Tacos | Food Republic | en |
 q meat 3.5 lb | 1 ½ pounds beef chuck roast … 2 pounds beef short ribs
 q guajillo 4 each | 4 dried guajillo chiles
@@ -399,6 +430,7 @@ c where oven | Transfer to the oven
 c hot chip | chipotle peppers in adobo sauce
 c tom tomato | ½ cup crushed tomatoes
 c serve tacos | Dip a tortilla into the broth and add to the skillet
+has beef | 1 ½ pounds beef chuck roast
 @ wellseasoned | wellseasoned | Crispy & Cheesy Quesabirria Tacos | Well Seasoned Studio | en |
 q meat 5.5 lb | 3 lbs boneless beef chuck roast … 2-3 lbs bone-in beef short ribs
 q guajillo 8 each | 8 dried guajillo chili peppers
@@ -419,6 +451,8 @@ c warm cinnamon | 1 cinnamon stick
 c where stove | simmer for 4 hours
 c strain yes | strain through a fine mesh sieve
 c serve tacos | Dip a corn tortilla into the braising liquid
+has beef | 3 lbs boneless beef chuck roast
+has dairy | 1 lb mozzarella cheese
 @ cookierookie | cookierookie | Birria Tacos | The Cookie Rookie | en |
 q meat 4.5 lb | 3 lbs. chuck roast … 1 ½ lbs. bone-in short ribs
 q guajillo 6 each | 6 dried guajillo chiles
@@ -437,6 +471,8 @@ c warm cinnamon | 1 cinnamon stick
 c where stove | reduce heat to medium-low, and cook for at least 3-4 hours
 c serve tacos | dip the tortilla in the reserved liquid
 x orange juice | ½ cup orange juice
+has beef | 4 cups low-sodium beef broth
+has dairy | 2 cups shredded Monterey Jack cheese
 @ iheartnaptime | iheartnaptime | Birria Tacos | I Heart Naptime | en |
 q meat 3 lb | 2 pounds chuck roast … 1 pounds bone-in short ribs
 q guajillo 4 each | 4 dried guajillo chiles
@@ -452,6 +488,9 @@ c where stove | Cover and simmer
 c strain either | Strain the pepper mixture if any peel remains
 c serve tacos | Dip 1 tortilla into the skimmed broth
 x bouillon | 1 1/2 Tablespoons chicken bouillon
+has beef | 2 pounds chuck roast
+has meat | 1 1/2 Tablespoons chicken bouillon
+has dairy | 1 1/2 cups shredded mozzarella
 @ nasheats | nasheats | Beef Birria Tacos | House of Nash Eats | en |
 q meat 6.5 lb | 4-5 pounds chuck roast … 2 pounds bone-in beef short ribs
 q guajillo 8 each | 8 dried guajillo chilis
@@ -467,6 +506,8 @@ c brown first | sear the meat in the hot oil on all sides
 c where stove | Cover and simmer for 3 hours
 c strain yes | Strain and press through a fine mesh sieve
 c serve tacos | Dip each corn tortilla into the reserved grease
+has beef | 2 pounds bone-in beef short ribs
+has dairy | 2-3 cups Monterey Jack, Mozzarella, or Oaxaca cheese
 @ platings | platings | Birria de Borrego | Platings & Pairings | en |
 q meat 2 lb | 2 pounds leg of lamb
 q onion 1 each | 1 large onion
@@ -482,6 +523,10 @@ c hot chip | 2 chipotles in adobo sauce
 c tom tomato | 2 Tablespoons tomato paste
 c serve stew | Serve with rice, red onions, cilantro
 x beer | 12 ounces light beer
+has meat | 2 pounds leg of lamb
+has beef | 2 cups beef stock
+has gluten | 12 ounces light beer
+side dairy | ¾ cup sour cream
 @ cozymeal | cozymeal | Quesabirria Tacos | Cozymeal | en |
 q meat 4 lb | 3 lb beef chuck roast … 1 lb short ribs
 q guajillo 4 each | 4 dried guajillo chiles
@@ -502,6 +547,8 @@ c brown first | searing all sides until golden brown
 c where oven | transfer the pot into the oven
 c strain yes | Use a large fine-mesh strainer
 c serve tacos | Dip a corn tortilla
+has beef | 3 lb beef chuck roast
+has dairy | shredded Oaxaca or Monterey Jack cheese
 @ isabeleats | isabeleats | Beef Birria Tacos | Isabel Eats | en |
 q meat 4.5 lb | 4 to 5 pounds chuck roast
 q guajillo 12 each | 12 guajillo chiles
@@ -522,3 +569,286 @@ c warm both | 1 4-inch Mexican cinnamon stick … ½ teaspoon ground cloves
 c where stove | cover, and simmer for 3 to 3 ½ hours
 c strain yes | Strain the blended sauce through a fine mesh strainer
 c serve tacos | This is the oil you'll use to fry the tortillas
+has beef | 2 cups beef broth
+has dairy | 2 cups shredded cheese
+@ v-alecooks | v-alecooks | Vegan Birria Tacos with Oyster Mushrooms | Ale Cooks | en |
+q meat 2 lb | 2 pounds oyster mushrooms
+q guajillo 2 each | 2 guajillo chiles
+q ancho 2 each | 2 ancho chiles
+q arbol 2 each | 2 chiles de árbol
+q tomato 3.5 each | 3 to 4 medium tomatoes
+q onion 0.5 each | ½ large white onion
+q garlic 6 each | 6 garlic cloves
+q cumin 0.5 tsp | ½ teaspoon ground cumin
+q oregano 1 tsp | 1 teaspoon Mexican oregano
+q bay 1 each | 1 bay leaf
+q salt 1 tsp | 1 teaspoon salt
+q broth 4 cup | 4 cups water
+q veg 20 min | simmer for 20 minutes until the mushrooms are tender
+c meat mushroom | 2 pounds oyster mushrooms
+c warm both | 1 cinnamon stick … ⅛ teaspoon ground cloves
+c toast either | For deeper flavor, toast them briefly
+c where stove | Bring to a gentle boil, then lower the heat and simmer
+c serve tacos | Dip each corn tortilla lightly in the consomé
+has nothing |
+@ v-bestofvegan | v-bestofvegan | Vegan Birria (Made with Jackfruit) | Best of Vegan | en |
+q meat 16 oz | 16 oz Young Jackfruit Pieces ((drained weight))
+q guajillo 5 each | 5 Guajillo Peppers
+q ancho 5 each | 5 Ancho Peppers
+q arbol 3.5 each | 3-4 Chile de Arbol
+q tomato 3 each | 3 Roma Tomatoes
+q onion 1 each | 1 Small Onion
+q garlic 6 each | 6 cloves Garlic
+q vinegar 2 tbsp | 2 Tbsp Apple Cider Vinegar
+q cumin 2 tsp | 2 tsp Cumin powder
+q oregano 1 tsp | 1 tsp Mexican Oregano
+q bay 3 each | 3 Bay Leaves
+q broth 6 cup | 3 cups Vegan Beef Broth (or Vegetable Broth) … 3 cups Water (or more as needed)
+q veg 22.5 min | simmer for 20- 25 minutes uncovered
+c meat jackfruit | 16 oz Young Jackfruit Pieces
+c warm both | 1 Cinnamon Stick … 1/2 tsp ground Cloves
+c brown first | The jackfruit should be nicely browned
+c strain yes | Pour the mixture through a fine strainer
+c where stove | Return the pot to the stove on medium heat
+c serve either | You can also enjoy the birria with toasted tortillas.
+x ginger | 1/2 tsp ground Ginger
+has nothing |
+@ v-connoisseurus | v-connoisseurus | Vegan Birria Tacos | Connoisseurus Veg | en |
+q meat 1.5 lb | 1 1/2 pounds pearl oyster mushrooms
+q guajillo 4 each | 4 dried guajillo peppers
+q garlic 4 each | 4 garlic cloves
+q onion 1 each | 1 medium onion
+q tomato 1 cup | 1 cup fire roasted tomatoes
+q vinegar 2 tbsp | 2 tablespoons red wine vinegar
+q cumin 1 tsp | 1 teaspoon ground cumin
+q oregano 1 tsp | 1 teaspoon dried oregano
+q cinnamon 0.5 tsp | 1/2 teaspoon ground cinnamon
+q bay 2 each | 2 bay leaves
+q broth 4 cup | 4 cups vegetable broth
+q veg 37.5 min | simmer for about 30 to 45 minutes
+c meat mushroom | 1 1/2 pounds pearl oyster mushrooms
+c hot chip | 3.5 ounces chipotle peppers in adobo sauce
+c warm both | 1/2 teaspoon ground cinnamon … 1/4 teaspoon ground cloves
+c brown first | Cook the mushrooms for about 5 minutes
+c where stove | Lower the heat to medium and let the mixture simmer
+c serve tacos | dip one side of a tortilla into the consommé
+has nothing |
+@ v-dora | v-dora | Vegan Birria Tacos and Quesabirrias | Dora's Table | en |
+q guajillo 5 each | 5 Guajillo chiles
+q ancho 2 each | 2 Chile ancho
+q pasilla 1 each | 1 Pasilla chile
+q garlic 5 each | 5 cloves Garlic
+q tomato 4 each | 4 Roma tomatoes
+q vinegar 4 tbsp | 1/4 cup Apple cider vinegar
+c meat mushroom | 2 lb. Oyster mushrooms
+c hot chip | 2-3 Morita
+c warm both | 2 Cloves … 1 stick Ceylon cinnamon
+c toast yes | Toast the chiles for a couple of seconds on each side
+c brown first | Sauté mushrooms in batches until they are golden brown
+c strain yes | Strain and set aside.
+c where stove | Set a large pot to medium-high heat
+c serve either | To serve in tacos … To serve in quesabirrias
+x ginger | 1/4 tsp. Ground ginger
+has nothing |
+@ v-easyhealthy | v-easyhealthy | Magic Vegan Birria Tacos | Easy Healthy Recipes | en |
+q guajillo 12 each | 12 guajillo chile peppers
+q ancho 6 each | 6 ancho chile peppers
+q tomato 2 each | 2 large Roma tomatoes
+q garlic 5 each | 5 large cloves garlic
+q vinegar 2 tbsp | 2 tablespoons distilled white vinegar
+q cumin 1 tsp | 1 teaspoon ground cumin
+q veg 15 min | simmer mixture 15 minutes
+c meat jackfruit | 3 14-ounce cans young jackfruit in brine
+c warm both | 1 4-inch stick Mexican cinnamon … ¼ teaspoon ground cloves
+c strain yes | pour blended sauce through fine mesh sieve
+c where stove | Cover pot with lid and simmer mixture 15 minutes.
+c serve tacos | dip 1 corn tortilla in reserved chile liquid
+has nothing |
+@ v-figs | v-figs | Vegan Birria Ramen | Eat Figs, Not Pigs | en |
+q meat 2 lb | 2 pounds king trumpet or oyster mushrooms
+q guajillo 2 each | 2 dried guajillo chiles
+q pasilla 1 each | 1 dried pasilla chile
+q arbol 4 each | 4 dried chile de arbol (optional)
+q garlic 6 each | 6 cloves garlic
+q onion 1 each | 1 large white onion
+q vinegar 2 tbsp | 2 TBS apple cider vinegar
+q clove 3 each | 3 whole cloves
+q cinnamon 0.5 tsp | ½ tsp ground cinnamon
+q oregano 1 tbsp | 1 tablespoon dried Mexican oregano
+q bay 2 each | 2 bay leaves
+q salt 1 tsp | 1 tsp Kosher salt
+q broth 8 cup | 8 cups prepared vegan beef or vegetable broth
+c meat mushroom | 2 pounds king trumpet or oyster mushrooms
+c brown last | add the mushrooms in an even layer and cook, without touching until the edges begin to crisp
+c marinate unclear | Cover and marinate
+c where stove | large skillet over medium-high heat
+c serve open | place a portion of noodles into a bowl
+has gluten | 6 portions ramen noodles
+@ v-jessica | v-jessica | Vegan Birria Tacos | Jessica in the Kitchen | en |
+q meat 12 oz | 12 ounces king oyster mushrooms
+q guajillo 3 each | 3 dried guajillo peppers
+q garlic 4 each | 4 garlic cloves
+q onion 1 each | 1 medium onion
+q tomato 15.5 oz | 15.5- ounce can crushed tomatoes
+q vinegar 2 tbsp | 2 tablespoons apple cider vinegar
+q cumin 1 tsp | 1 teaspoon cumin
+q oregano 1 tsp | 1 teaspoon dried oregano
+q cinnamon 0.25 tsp | ¼ teaspoon cinnamon
+q salt 1 tsp | 1 teaspoon kosher salt
+q broth 1.25 cup | 1¼ cups low-sodium vegetable broth
+q veg 7.5 min | cook for 5-10 minutes, until the mushrooms are tender
+c meat mushroom | 12 ounces king oyster mushrooms
+c hot chip | 3 canned chipotle peppers
+c toast yes | heat the guajillo peppers for 1 to 2 minutes per side, until fragrant
+c brown first | Add the shredded mushrooms and cook until crispy
+c where stove | Cover, reduce the heat to low
+c serve tacos | dip a tortilla into the birria
+has nothing |
+@ v-mexmeatless | v-mexmeatless | Vegan Birria Tacos | Mexican Made Meatless | en |
+q meat 1 lb | 1 lb oyster mushrooms shredded
+q guajillo 4 each | 4 large guajillos
+q arbol 2 each | 2 whole chiles de arbol
+q tomato 2 each | 2 small roma tomatoes
+q garlic 4 each | 4 large garlic cloves
+q bay 1 each | 1 whole bayleaf crushed
+q veg 15 min | allow to simmer for at least another 15 minutes
+c meat mushroom | 1 lb oyster mushrooms shredded
+c vin yes | Apple Cider Vinegar(or substitute with white vinegar).
+c warm both | All spice, cloves, canela or Ceylon cinnamon
+c brown first | sauté until soft and a little bit crispy
+c strain yes | Place a strainer over a large pot and strain the blended chile mixture into it.
+c where stove | leave to simmer over medium heat
+c serve either | The birria is ready to serve, in any way you’d like.
+side gluten | some Maggi seasoning
+@ v-onegreen | v-onegreen | Quesabirria Tacos [Vegan] | One Green Planet | en |
+q meat 2 lb | 2 pounds oyster mushrooms
+q guajillo 4 each | 4 dried Guajillo chiles
+q ancho 2 each | 2 dried Ancho chiles
+q pasilla 2 each | 2 dried Pasilla chiles
+q tomato 5 each | 5 Roma tomatoes
+q onion 0.5 each | 1/2 large white onion
+q garlic 6 each | 6 cloves garlic
+q vinegar 3 tbsp | 3 tablespoons apple cider vinegar
+q cumin 1 tsp | 1 teaspoon cumin
+q oregano 2 tsp | 2 teaspoons Mexican oregano
+q clove 2 each | 2 whole cloves
+q bay 2 each | 2 Mexican bay leaves
+q broth 4 cup | 4 cups vegetable broth
+c meat mushroom | 2 pounds oyster mushrooms
+c hot chip | 4 dried Morita chiles
+c warm both | 2 whole cloves … 1/4 cinnamon stick
+c toast yes | Toast them in a skillet over medium-low for 3-5 minutes
+c brown first | Cook the shredded mushrooms in batches until golden-brown and crispy
+c strain yes | Pour the sauce through a mesh strainer
+c where stove | heat a little oil in another skillet over medium
+c serve either | For a stew, serve the mushrooms directly in the birria
+x ginger | 1/2 teaspoon ginger
+has nothing |
+@ v-pickyeater | v-pickyeater | Vegan Birria Tacos | The Picky Eater | en |
+q ancho 3 each | 3 dried ancho peppers
+q garlic 4 each | 4 cloves garlic
+q vinegar 1 tbsp | 1 tablespoons apple cider vinegar
+q cumin 2 tsp | 2 teaspoons cumin
+q oregano 1 tbsp | 1 tablespoon dried oregano
+q cinnamon 0.125 tsp | 1/8 teaspoon cinnamon
+c meat jackfruit | 2 cans jackfruit
+c tom tomato | ¾ cup tomato sauce
+c warm both | 1/8 teaspoon cinnamon … 1/8 teaspoon cloves
+c brown first | sauté over medium high heat until browned and crisp on the edges
+c where stove | depending on your stove
+c serve tacos | dip into the birria sauce
+side dairy | Cotija or feta
+@ v-sweetsimple | v-sweetsimple | Vegan Birria Tacos | Sweet Simple Vegan | en |
+q meat 1.5 lb | 1.5 pounds oyster mushrooms
+q guajillo 5 each | 5 dried guajillo chiles
+q ancho 4 each | 4 dried ancho chiles
+q arbol 2 each | 2 dried chiles de arbol
+q tomato 3 each | 3 roma tomatoes
+q onion 0.5 each | ½ white onion
+q garlic 6 each | 6 cloves garlic
+q vinegar 1 tbsp | 1 tablespoon apple cider vinegar
+q cumin 1 tsp | 1 teaspoon cumin seeds
+q oregano 1 tsp | 1 teaspoon Mexican oregano
+q cinnamon 0.25 tsp | ¼ teaspoon cinnamon
+q salt 1 tsp | 1 teaspoon salt
+q bay 2 each | 2 bay leaves
+q broth 3 cup | 3 cups vegan beef broth
+q veg 9 min | about 8-10 minutes
+c meat mushroom | 1.5 pounds oyster mushrooms
+c brown first | until the mushrooms lightly brown
+c strain yes | Strain the blended birria sauce
+c where stove | Heat vegetable oil in a large skillet over medium heat.
+c serve tacos | Dip one corn tortilla into the hearty sauce.
+has nothing |
+@ v-vegmamma | v-vegmamma | Vegan Birria Tacos | Vegetarian Mamma | en |
+q meat 1.5 lb | 1.5 pounds oyster mushrooms
+q guajillo 5 each | 5 Guajillo chiles
+q ancho 2 each | 2 Pasila Ancho Chiles
+q tomato 8 oz | 8 oz tomato sauce
+q onion 1 each | 1 onion
+q garlic 6 each | 6 garlic cloves
+q vinegar 2 tbsp | 1 tbsp apple cider vinegar … 1 tbsp apple cider vinegar
+q cumin 1 tsp | 1 tsp cumin
+q oregano 2 tsp | 2 tsp oregano
+q cinnamon 0.25 tsp | 1/4 tsp ground cinnamon
+q salt 1 tsp | 1/2 tsp salt … 1/2 tsp salt
+q bay 2 each | 2 bay leaves
+q broth 5 cup | 2 cups water … 3 cups vegetable broth
+q veg 10 min | Cook for an additional 10 minutes
+c meat mushroom | 1.5 pounds oyster mushrooms
+c warm both | 1/4 tsp ground cinnamon … 1/8 tsp ground cloves
+c marinate unclear | let marinate until ready to use
+c brown first | until the mushrooms are lightly browned
+c strain yes | Strain the mixture through a fine-mesh sieve
+c where stove | set another large skillet over medium heat
+c serve tacos | dip the tortillas in the reserved sauce
+has nothing |
+@ v-edgyveg | v-edgyveg | Vegan Birria Tacos | The Edgy Veg | en |
+q meat 2 lb | 2 lbs king oyster mushrooms
+q guajillo 3 each | 3 dried guajillo chiles
+q pasilla 2 each | 2 pastilla chiles
+q arbol 1 each | 1 dried arbol chile (optional for heat)
+q tomato 2 each | 2 tomatoes
+q onion 1 each | 1 small white or yellow onion
+q garlic 4 each | 4 garlic cloves
+q vinegar 2 tbsp | 2 tbsp apple cider vinegar
+q cumin 0.5 tsp | 1/2 Tsp ground cumin
+q oregano 0.5 tsp | 1/2 Tsp dried oregano
+q cinnamon 0.25 tsp | 1/4 tsp ground cinnamon
+q salt 2 tsp | 2 tsp salt
+q bay 1 each | 1 Bay Leaf
+q broth 3 cup | 3 cup water
+q veg 60 min | simmer for at least 1 hour
+c meat mushroom | 2 lbs king oyster mushrooms
+c toast yes | add chilies and fry, moving constantly for 1-2 mins
+c brown first | cook the mushrooms until they have browned
+c where stove | Transfer the consumé to a medium saucepan and bring to a boil.
+c serve tacos | dip the tortillas into the consume
+x ginger | 1/2 Tsp ground ginger
+side gluten | corn or flour tortillas
+@ v-rituals | v-rituals | Tacos de birria veganos | Rituals | es |
+q meat 1500 g | 500 g de setas shiitake … 500 g de champiñón … 500 g de setas de ostra
+q tomato 4 each | 4 tomates pera
+q onion 1 each | 1 cebolla blanca
+q garlic 2 each | 2 dientes de ajo
+q cumin 0.5 tbsp | ½ cucharada de semillas de comino
+q veg 30 min | déjalo guisar durante 30 minutos
+c meat mushroom | 500 g de setas shiitake
+c chiles open | 200 g de pasta de achiote
+c warm cinnamon | 1 rama de canela
+c brown first | fríelos a fuego fuerte hasta que empiecen a adquirir un color bonito
+c where stove | Echa el puré a la sartén
+c serve tacos | Fríe los tacos en un poco de aceite hasta que estén crujientes
+has nothing |
+@ v-brandnew | v-brandnew | Vegan Birria Tacos | Brand New Vegan | en |
+q veg 30 min | simmer over low heat for at least 30 minutes
+c meat open | Butler Soy Curls come in an 8oz bag
+c chiles ga | Guajillo Chiles can be found in many grocery stores … Ancho Chiles can also be found in the same aisle
+c hot arbol | Chile de Arbols are small
+c tom tomato | Fire roasted tomatoes
+c vin yes | Apple cider & balsamic vinegar
+c warm both | whole cloves, Mexican oregano, and whole Mexican cinnamon sticks
+c toast yes | Toast in a 250° F oven for 10 minutes
+c where stove | Cover the pot and simmer over low heat
+c serve tacos | Birria tacos are typically dipped into that consommé
+side gluten | Tamari or soy sauce

@@ -5,11 +5,43 @@ description: Line up 20 to 30 real recipes for one dish, show where they disagre
 
 # Make a dish page
 
-The user names a dish. Take it from a web search to a finished page without stopping to ask, unless the name could mean two different dishes. Work from the repo root. `data/birria/` is a finished example: read its `def.json` and the first 60 lines of its `recipes.txt` before you write yours.
+The user names a dish. Take it from a web search to a finished page without stopping to ask, unless you can't tell what they mean. If the dish has several names, or none, read "When there's no agreed name" first. Work from the repo root. `data/birria/` is a finished example: read its `def.json` and the first 60 lines of its `recipes.txt` before you write yours.
 
 You read and write things down. The scripts count. Never type a count of recipes or a median into a file, or work one out yourself. The one exception is `note`, where you say how many pages you left out.
 
+Look for `restrictions.txt` first. It's the list of what the user doesn't eat, and every dish follows it. If it exists, read "When the user has restrictions" too. If they tell you about a restriction, write it there.
+
 If `data/<dish>/history.json` exists and the user is telling you how it came out, go to "After they cook".
+
+## When there's no agreed name
+
+Some dishes have five names, some names cover two dishes, and some dishes are only a description, like "chocolate cake made with oil". Define the dish by what's in it and what's done to it, and treat the name as something to count.
+
+1. Before you read any recipe, write `data/<dish>/rule.md`: what has to be true for a recipe to count, and what rules it out. Keep to it. If you later have to settle something it didn't cover, say so in `rule`.
+2. Search by description as well as by name. Collect every name the pages mention ("also known as") and search those too.
+3. In each recipe's header, put a group of names where the language code goes, five groups at most. Add a line for the name itself: `c name crazy | Chocolate Crazy Cake`.
+4. In `def.json`, `langs` holds the groups (`{"wacky":"wacky cake and its other names"}`). `names` holds the names (`{"crazy":"Crazy cake"}`), and the page opens on the first one. `predict` lists the questions to compare names on, and each of those needs `short` labels: `"short":{"no":"no eggs","yes":"eggs"}`.
+5. `rule` is your rule in plain words, and `near` lists the closest misses: `[["Whose recipe","link","what ruled it out"]]`. Both go at the bottom of the page.
+
+Picking a name on the page uses that group's own amounts, from its recipes that agree on the first question in `predict`, so put the biggest split first. Once the user changes one of those questions, the amounts come from all the recipes. If the names turn out to be very different recipes, give those amounts a `by` on the question that separates them, so the middle value isn't a blend of two dishes. Pick each name on the finished page and read its recipe against two or three real ones. In step 6, say whether the name predicts the recipe.
+
+## When the user has restrictions
+
+`restrictions.txt` has one per line, from this list: `vegan`, `vegetarian`, `no dairy`, `no eggs`, `no gluten`, `no beef`, `no pork`. It stays in force until they change it, so don't ask about it for each dish. If they want one that isn't on the list, or mention an allergy, say this can't do that. Never say a recipe is safe for an allergy.
+
+The page then uses only recipes that already fit. Never swap ingredients in one that doesn't.
+
+1. Search for recipes that fit, in English and in the dish's own language: "vegan birria", "birria vegana", and the usual stand-ins, like "birria de setas". The 20 to 30 recipes you're after should all fit. If there aren't that many, keep what you find and say so. Include a few of the best-known ordinary versions too, so you know what the dish is, and tag them the same way.
+2. Read ingredient lists, not titles. Some "vegan" recipes list cheese, and plenty of recipes fit without saying so.
+3. Tag every recipe in `recipes.txt` with what it contains: `has dairy | 2 cups shredded cheese`. The tags are `meat` (any meat or poultry except beef and pork, or its broth), `beef`, `pork`, `fish`, `dairy`, `eggs`, `gluten` and `honey`. Use `side dairy | ¾ cup sour cream` if it's only in a part you can leave off, or the recipe offers a version without it. If it has none of them, write `has nothing |`. Beef broth in a lamb recipe is beef. Beer, soy sauce and Worcestershire sauce count too.
+4. In `def.json`, `diets` lists the restrictions you tagged for, without the "no": `["vegan","dairy"]`. It has to cover everything in `restrictions.txt`, or the build stops.
+5. `has` says which options and extras break one: `{"meat":{"beef":["beef"]},"x":{"beer":["gluten"]}}`. The page leaves those out.
+6. Check every `show` line and step for ingredients that break one. `"when":{"free":["dairy"]}` shows a piece only if dairy is allowed, and `"ban":["dairy"]` only if it isn't.
+7. If some recipes are made differently, like mushrooms in place of meat, make that an option on the main question and keep its amounts apart: `"pool":{"k":"meat","apart":["mushroom","jackfruit"],"dials":["veg"],"grams":800,"start":"the most common choices with meat"}`. `dials` are the ones only those recipes use, and `grams` is the weight they usually start from.
+
+If the user names a dish that's already here, or their restrictions changed, `build.py` may stop and say the dish hasn't been checked for one, or that nothing fits. Then tag its recipes, search for more that fit, and build again.
+
+With restrictions set, the user's page is `mine.html`, not `index.html`. `analyze.py` prints `CHECK` when an ingredient list mentions something you didn't tag, and names the pages it couldn't scan. Look at each one. In step 6, say how many recipes fit. If it's fewer than five, say the amounts are rough.
 
 ## 1. Find the recipes
 
@@ -49,7 +81,7 @@ One block per recipe, starting with a header:
 
 - `name`, `langs` (`{"en":"written in English"}`, and the main language goes first), `"traced": true`. `native` is the dish's name in its own script, if it has one. `intro` is one optional sentence shown after the recipe count, such as what they all have in common. `note` goes under the list of recipes, and `amounts_note` under the ingredients. Names you make up (`k`, options, lists) use only letters, numbers and `_`, and a question, dial and list can't share one.
 - `base`: what everything scales from. By weight: `{"k":"meat","per":500,"default":1400,"scaled":"your meat","label":[["Beef",{"meat":["beef"]}],["Lamb",{"meat":["lamb"]}]]}`, where `per` and `default` are grams and `k` is a `q` name. The label is a list of pieces, as in the steps. If there's no main ingredient to weigh, use the one that decides how many people it feeds.
-  For something baked in a pan, use `{"k":"pie","per":1,"scaled":"your pan","label":"Pan","default":"s9","pans":{"s9":{"name":"9 inch","crust":1,"filling":1}}}` and give every recipe `q pie 1 each`. Ingredients in the part called `Filling` use `filling`, and all others use `crust`.
+  For something baked in a pan, use `{"k":"pie","per":1,"scaled":"your pan","label":"Pan","default":"s9","pans":{"s9":{"name":"9 inch","crust":1,"filling":1}}}` and give every recipe `q pie 1 each`. If recipes use different pans, give each pan a `size` instead of `crust` and `filling`, put the same sizes under `weights`, and write `q pan 1 s9`. A `when` can also name a pan: `{"pan":["s9"]}`. Ingredients in the part called `Filling` use `filling`, and all others use `crust`.
 - `kinds`: how each `q` is measured. `mass` takes g, oz, lb. `vol` takes l, qt, cup. `spoon` takes tsp, tbsp, cup, and is the one for cups of anything you show in cups. `count` is for things you count. `dial` is for times and temperatures: write `h`, `min` or `F`, matching the dial's `unit` of `hours`, `minutes` or `°F`. Convert everything else yourself, such as °C to °F. You can measure something without showing it.
 - `weights`: extra units for one ingredient, in that kind's base unit (grams, ml or tsp): `{"tomato":{"each":125,"kg":1000}}`. `kg` and `ml` need adding here too. So do bunches, cans and chopped cups: look for a page that gives both and use its weight, and if you have to estimate, say so in `amounts_note`.
 - `derive`: rules that pick a side from what a recipe contains: `["vin","yes",["vinegar"]]`, then `["vin","no",[]]`. The first one that fits wins, and a `c` line beats them all. An empty list always fits, so put it last, and only use it when not mentioning something really means not doing it.
@@ -77,7 +109,7 @@ Write for someone at the stove: short sentences, plain words. If something needs
 
 ## 6. Tell the user
 
-Open the page for them (`open` on a Mac, `xdg-open` on Linux), or give them its path. Say how many recipes there are, the most interesting place they split, and what you'd pick and why. Give counts from the output of `analyze.py`. Mention that the default takes the most common answer to each question, so it may be a mix nobody has cooked.
+Open the page for them, `mine.html` if there is one and `index.html` if not (`open` on a Mac, `xdg-open` on Linux), or give them its path. Say how many recipes there are, the most interesting place they split, and what you'd pick and why. Give counts from the output of `analyze.py`. Mention that the default takes the most common answer to each question, so it may be a mix nobody has cooked.
 
 ## After they cook
 
