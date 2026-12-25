@@ -1,6 +1,6 @@
 # recipe-loop
 
-Look up any dish and you get 30 recipes that disagree. This lines them up, shows how many take each side of every question, and builds a recipe from the sides you pick.
+Look up any dish and you get dozens of recipes that disagree. This lines them up, shows how many take each side of every question, and builds a recipe from the sides you pick. If there's something you don't eat, it only uses recipes that already leave it out.
 
 ![A dish page: each question shows how many recipes take each side, with the resulting recipe on the right](screenshot.png)
 
@@ -12,6 +12,8 @@ You need Python 3 and [Claude Code](https://claude.com/claude-code). Clone this 
 
 It finds the recipes, reads them, writes the questions, builds the page and opens it. In a test with that dish it took about 10 minutes and used 43 recipes, 14 of them in Persian.
 
+The dish doesn't need a proper name. You can type something like `/dish from scratch oil based chocolate cake`. It decides what counts before it reads any recipes, and the page shows that rule, the recipes that just missed, and what people call the dish.
+
 ## If you don't eat something
 
 Tell Claude once, like "I'm vegan" or "no dairy". It saves that in `restrictions.txt`, which stays on your computer, and every dish follows it from then on. It searches for recipes that already fit and builds the page from only those. It doesn't swap ingredients.
@@ -20,7 +22,7 @@ It knows vegan, vegetarian, no dairy, no eggs, no gluten, no beef and no pork. I
 
 ## How it works
 
-The instructions it follows are in `.claude/skills/dish/SKILL.md`. They're plain text, so another AI that can search the web, write files and run Python should be able to follow them too. I've only tried Claude. `data/birria/` is a finished example.
+The instructions it follows are in `.claude/skills/dish/SKILL.md`. They're plain text, so another AI that can search the web, write files and run Python should be able to follow them too. I've only tried Claude. `data/birria/` is a finished example with 45 recipes, 15 of them vegan.
 
 ## Why not just ask an AI for a recipe
 
