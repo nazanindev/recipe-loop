@@ -2,3 +2,5 @@ data/*/raw/
 data/*/proposal.json
 .DS_Store
 __pycache__/
+data/*/history.json
+data/*/mine.html

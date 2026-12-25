@@ -9,7 +9,7 @@ There are four dishes so far. Clone the repo and open one in a browser. The page
 - `data/birria/index.html`: 30 recipes, 9 of them in Spanish
 - `data/abgoosht/index.html`: 30 recipes, 11 of them in Farsi
 - `data/apple-pie/index.html`: 26 recipes
-- `data/ribeye/index.html`: 22 recipes, and four versions with the cooking notes behind them
+- `data/ribeye/index.html`: 22 recipes
 
 ## How it works
 
@@ -26,7 +26,6 @@ It needs Python 3 and nothing else.
     python3 -I fetch.py data/birria      # download the pages in urls.txt
     python3 -I analyze.py data/birria    # check quotes, count, write dish.json
     python3 -I build.py data/birria      # write index.html
-    python3 -I loop.py log data/ribeye   # list the versions so far
 
 `analyze.py` needs the downloaded pages, so run `fetch.py` first. The pages aren't in this repo because they belong to other people. If a site has changed or blocks the download, its quotes will fail the check.
 
@@ -42,7 +41,7 @@ The scripts and `page.html` are the same for every dish. The four here are the b
 
 ## After you cook
 
-Press "Copy for Claude" on the page to copy your choices, and save them as version 1 with `loop.py save`. After that, `loop.py propose` takes your feedback and at most two changes, each with a reason, and counts how many recipes back each one. Nothing is saved until you run `loop.py accept`. The comment at the top of `loop.py` shows the exact commands.
+Press "Copy for Claude" on the page to copy your choices, and save them as version 1 with `loop.py save`. After that, `loop.py propose` takes your feedback and at most two changes, each with a reason, and counts how many recipes back each one. Nothing is saved until you run `loop.py accept`. Your versions and notes go in `history.json`, and `mine.html` is the page that shows them. Git ignores both, so they stay on your computer. The comment at the top of `loop.py` shows the exact commands.
 
 ## Limits
 
