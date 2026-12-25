@@ -1,0 +1,1042 @@
+{
+ "name": "Birria",
+ "langs": {
+  "en": "written in English",
+  "es": "written in Spanish"
+ },
+ "traced": true,
+ "base": {
+  "k": "meat",
+  "per": 500,
+  "default": 1400,
+  "scaled": "your meat",
+  "label": [
+   [
+    "Beef",
+    {
+     "meat": [
+      "beef"
+     ]
+    }
+   ],
+   [
+    "Goat, bone-in",
+    {
+     "meat": [
+      "goat"
+     ]
+    }
+   ],
+   [
+    "Lamb",
+    {
+     "meat": [
+      "lamb"
+     ]
+    }
+   ]
+  ]
+ },
+ "intro": "",
+ "amounts_note": "Tomatoes given by the piece are counted as 125 g each.",
+ "note": "Fourteen more pages wouldn't load, a few had no recipe text, and one was roasted pork, so none of those are counted.",
+ "kinds": {
+  "guajillo": "count",
+  "ancho": "count",
+  "pasilla": "count",
+  "cascabel": "count",
+  "arbol": "count",
+  "garlic": "count",
+  "onion": "count",
+  "clove": "count",
+  "bay": "count",
+  "vinegar": "spoon",
+  "cumin": "spoon",
+  "oregano": "spoon",
+  "cinnamon": "spoon",
+  "salt": "spoon",
+  "broth": "spoon",
+  "meat": "mass",
+  "tomato": "mass",
+  "stove": "dial",
+  "oven": "dial",
+  "slow": "dial",
+  "temp": "dial"
+ },
+ "weights": {
+  "meat": {
+   "kg": 1000
+  },
+  "tomato": {
+   "kg": 1000,
+   "each": 125
+  },
+  "broth": {
+   "l": 203
+  }
+ },
+ "derive": [
+  [
+   "chiles",
+   "casc",
+   [
+    "cascabel"
+   ]
+  ],
+  [
+   "chiles",
+   "gp",
+   [
+    "guajillo",
+    "pasilla"
+   ]
+  ],
+  [
+   "chiles",
+   "ga",
+   [
+    "guajillo",
+    "ancho"
+   ]
+  ],
+  [
+   "chiles",
+   "g",
+   [
+    "guajillo"
+   ]
+  ],
+  [
+   "chiles",
+   "open",
+   []
+  ],
+  [
+   "hot",
+   "arbol",
+   [
+    "arbol"
+   ]
+  ],
+  [
+   "hot",
+   "no",
+   []
+  ],
+  [
+   "tom",
+   "tomato",
+   [
+    "tomato"
+   ]
+  ],
+  [
+   "tom",
+   "none",
+   []
+  ],
+  [
+   "vin",
+   "yes",
+   [
+    "vinegar"
+   ]
+  ],
+  [
+   "vin",
+   "no",
+   []
+  ],
+  [
+   "warm",
+   "both",
+   [
+    "cinnamon",
+    "clove"
+   ]
+  ],
+  [
+   "warm",
+   "cinnamon",
+   [
+    "cinnamon"
+   ]
+  ],
+  [
+   "warm",
+   "clove",
+   [
+    "clove"
+   ]
+  ],
+  [
+   "warm",
+   "none",
+   []
+  ],
+  [
+   "marinate",
+   "no",
+   []
+  ],
+  [
+   "brown",
+   "no",
+   []
+  ],
+  [
+   "toast",
+   "no",
+   []
+  ],
+  [
+   "strain",
+   "no",
+   []
+  ]
+ ],
+ "forks": [
+  {
+   "k": "meat",
+   "label": "Meat",
+   "q": "Which animal?",
+   "o": {
+    "beef": "Beef",
+    "lamb": "Lamb",
+    "goat": "Goat"
+   },
+   "other": "Any of them",
+   "why": "Goat is the original, and several of the beef recipes say so. Grupo Animal uses beef because it's cheaper and easier to find.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "chiles",
+   "label": "Chiles",
+   "q": "Which dried chiles?",
+   "o": {
+    "ga": "Guajillo and ancho",
+    "g": "Just guajillo",
+    "gp": "Guajillo and pasilla, often with ancho",
+    "casc": "A mix with cascabel"
+   },
+   "other": "Something else",
+   "why": "Muy Bueno calls ancho optional and adds it for depth. Excélsior says the same about pasilla.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "hot",
+   "label": "Extra heat",
+   "q": "Anything for heat?",
+   "o": {
+    "no": "No",
+    "arbol": "Chile de árbol",
+    "chip": "Chipotle or morita"
+   },
+   "why": "Tastes Better From Scratch says árbol is the hottest, so leave it out for less heat.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "toast",
+   "label": "Toast the chiles",
+   "q": "Toast the chiles first?",
+   "o": {
+    "no": "No, just soften them",
+    "yes": "Yes, in a dry pan"
+   },
+   "why": "Directo al Paladar says to keep it to seconds, because burnt chiles turn very bitter.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "tom",
+   "label": "Tomato",
+   "q": "Tomato in the sauce?",
+   "o": {
+    "tomato": "Tomato",
+    "none": "None",
+    "tomatillo": "Tomatillo"
+   },
+   "why": "Tomato makes the broth thicker and sweeter. Without it, the chiles are more up front.",
+   "src": "a guess"
+  },
+  {
+   "k": "vin",
+   "label": "Vinegar",
+   "q": "Vinegar?",
+   "o": {
+    "yes": "Yes",
+    "no": "No"
+   },
+   "why": "It should cut through the fat.",
+   "src": "a guess"
+  },
+  {
+   "k": "warm",
+   "label": "Cinnamon and cloves",
+   "q": "Cinnamon or cloves?",
+   "o": {
+    "none": "Neither",
+    "cinnamon": "Cinnamon",
+    "clove": "Cloves",
+    "both": "Both"
+   },
+   "why": "Nobody argues for one over the other.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "strain",
+   "label": "Strain the sauce",
+   "q": "Strain the sauce?",
+   "o": {
+    "no": "Not mentioned",
+    "yes": "Yes"
+   },
+   "other": "If you want to",
+   "why": "Directo al Paladar strains so the broth comes out finer. House of Yumm says a strong blender makes it unnecessary.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "marinate",
+   "label": "Marinate",
+   "q": "Does the meat sit in the sauce first?",
+   "o": {
+    "no": "No",
+    "short": "About 30 minutes",
+    "long": "Hours, or overnight"
+   },
+   "other": "Yes, but doesn't say how long",
+   "why": "Excélsior says a few hours makes the flavor richer and deeper.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "brown",
+   "label": "Brown the meat",
+   "q": "When does the meat get browned?",
+   "o": {
+    "no": "It doesn't",
+    "first": "Before it cooks",
+    "last": "At the end"
+   },
+   "why": "Browning at the end is the tatemada style. Saveur's lamb is roasted uncovered until a dark crust forms.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "where",
+   "label": "Cooked",
+   "q": "Where does it cook?",
+   "o": {
+    "stove": "On the stove",
+    "oven": "In the oven",
+    "slow": "In a slow cooker",
+    "steam": "Steamed very slowly"
+   },
+   "other": "Any of them",
+   "why": "México Desconocido says it was first wrapped in maguey leaves and cooked in a pit in the ground.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "serve",
+   "label": "Served as",
+   "q": "How do you eat it?",
+   "o": {
+    "stew": "In a bowl with its broth",
+    "tacos": "Crisp tacos, dipped in the broth",
+    "plain": "Pulled, in its sauce"
+   },
+   "other": "Your choice",
+   "why": "Food Republic calls it a quesabirria taco once there's cheese.",
+   "src": "from the recipes"
+  }
+ ],
+ "dials": [
+  {
+   "k": "stove",
+   "label": "Time on the stove",
+   "q": "How long on the stove?",
+   "unit": "hours",
+   "min": 1,
+   "max": 8,
+   "ticks": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "why": "All of them also say to go by the meat: it's done when it falls apart.",
+   "src": "from the recipes",
+   "round": 0.5,
+   "when": {
+    "where": [
+     "stove"
+    ]
+   }
+  },
+  {
+   "k": "oven",
+   "label": "Time in the oven",
+   "q": "How long in the oven?",
+   "unit": "hours",
+   "min": 1,
+   "max": 10,
+   "ticks": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "why": "Hank Shaw gives 4 hours as a minimum and doesn't look until 8.",
+   "src": "from the recipes",
+   "round": 0.5,
+   "when": {
+    "where": [
+     "oven"
+    ]
+   }
+  },
+  {
+   "k": "temp",
+   "label": "Oven heat",
+   "q": "How hot is the oven?",
+   "unit": "°F",
+   "min": 250,
+   "max": 425,
+   "ticks": [
+    250,
+    300,
+    350,
+    400
+   ],
+   "why": "VICE prints 350°C, which has to be a mistake, so it isn't counted.",
+   "src": "from the recipes",
+   "round": 25,
+   "when": {
+    "where": [
+     "oven"
+    ]
+   }
+  },
+  {
+   "k": "slow",
+   "label": "Time in the slow cooker",
+   "q": "How long on low?",
+   "unit": "hours",
+   "min": 4,
+   "max": 12,
+   "ticks": [
+    4,
+    6,
+    8,
+    10,
+    12
+   ],
+   "why": "Only two recipes use one.",
+   "src": "from the recipes",
+   "round": 0.5,
+   "when": {
+    "where": [
+     "slow"
+    ]
+   }
+  }
+ ],
+ "show": [
+  {
+   "part": "Sauce",
+   "k": "guajillo",
+   "name": "guajillo chiles",
+   "fmt": "each",
+   "when": {
+    "chiles": [
+     "ga",
+     "g",
+     "gp"
+    ]
+   },
+   "by": "chiles"
+  },
+  {
+   "part": "Sauce",
+   "k": "ancho",
+   "name": "ancho chiles",
+   "fmt": "each",
+   "when": {
+    "chiles": [
+     "ga",
+     "gp",
+     "casc"
+    ]
+   },
+   "by": "chiles"
+  },
+  {
+   "part": "Sauce",
+   "k": "pasilla",
+   "name": "pasilla chiles",
+   "fmt": "each",
+   "when": {
+    "chiles": [
+     "gp"
+    ]
+   },
+   "by": "chiles"
+  },
+  {
+   "part": "Sauce",
+   "k": "cascabel",
+   "name": "cascabel chiles",
+   "fmt": "each",
+   "when": {
+    "chiles": [
+     "casc"
+    ]
+   }
+  },
+  {
+   "part": "Sauce",
+   "k": "arbol",
+   "name": "chiles de árbol",
+   "fmt": "each",
+   "when": {
+    "hot": [
+     "arbol"
+    ]
+   }
+  },
+  {
+   "part": "Sauce",
+   "name": "morita or chipotle chiles",
+   "text": "1 to 3",
+   "when": {
+    "hot": [
+     "chip"
+    ]
+   }
+  },
+  {
+   "part": "Sauce",
+   "k": "tomato",
+   "name": "tomatoes",
+   "fmt": "g50",
+   "when": {
+    "tom": [
+     "tomato"
+    ]
+   }
+  },
+  {
+   "part": "Sauce",
+   "name": "tomatillos",
+   "text": "8",
+   "when": {
+    "tom": [
+     "tomatillo"
+    ]
+   }
+  },
+  {
+   "part": "Sauce",
+   "k": "onion",
+   "name": "onion",
+   "fmt": "half"
+  },
+  {
+   "part": "Sauce",
+   "k": "garlic",
+   "name": "garlic cloves",
+   "fmt": "each"
+  },
+  {
+   "part": "Sauce",
+   "k": "vinegar",
+   "name": "vinegar",
+   "fmt": "cup",
+   "when": {
+    "vin": [
+     "yes"
+    ]
+   }
+  },
+  {
+   "part": "Sauce",
+   "k": "cumin",
+   "name": "cumin",
+   "fmt": "spoon"
+  },
+  {
+   "part": "Sauce",
+   "k": "oregano",
+   "name": "Mexican oregano, dried",
+   "fmt": "spoon"
+  },
+  {
+   "part": "Sauce",
+   "k": "cinnamon",
+   "name": "ground cinnamon",
+   "fmt": "tsp8",
+   "when": {
+    "warm": [
+     "cinnamon",
+     "both"
+    ]
+   }
+  },
+  {
+   "part": "Sauce",
+   "k": "clove",
+   "name": "whole cloves",
+   "fmt": "each",
+   "when": {
+    "warm": [
+     "clove",
+     "both"
+    ]
+   }
+  },
+  {
+   "part": "Sauce",
+   "name": "fresh ginger",
+   "text": "1 to 2 inches",
+   "when": {
+    "x": [
+     "ginger"
+    ]
+   }
+  },
+  {
+   "part": "Pot",
+   "k": "salt",
+   "name": "salt",
+   "fmt": "spoon"
+  },
+  {
+   "part": "Pot",
+   "k": "broth",
+   "name": "beef broth or water",
+   "fmt": "cup"
+  },
+  {
+   "part": "Pot",
+   "k": "bay",
+   "name": "bay leaves",
+   "fmt": "each"
+  },
+  {
+   "part": "Pot",
+   "name": "beer",
+   "text": "1 bottle",
+   "when": {
+    "x": [
+     "beer"
+    ]
+   }
+  },
+  {
+   "part": "Pot",
+   "name": "orange juice",
+   "text": "½ cup",
+   "when": {
+    "x": [
+     "orange juice"
+    ]
+   }
+  },
+  {
+   "part": "Pot",
+   "name": "avocado leaves",
+   "text": "a few",
+   "when": {
+    "x": [
+     "avocado leaves"
+    ]
+   }
+  },
+  {
+   "part": "Pot",
+   "name": "banana leaf",
+   "text": "1",
+   "when": {
+    "x": [
+     "banana leaf"
+    ]
+   }
+  },
+  {
+   "part": "Pot",
+   "name": "chicken bouillon",
+   "text": "2 tsp",
+   "when": {
+    "x": [
+     "bouillon"
+    ]
+   }
+  },
+  {
+   "part": "To serve",
+   "name": "corn tortillas, white onion, cilantro, limes",
+   "text": "plenty"
+  },
+  {
+   "part": "To serve",
+   "name": "Oaxaca cheese or mozzarella",
+   "text": "3 cups",
+   "when": {
+    "serve": [
+     "tacos"
+    ]
+   }
+  }
+ ],
+ "words": {},
+ "lists": {
+  "adobo": [
+   [
+    "tomatoes",
+    {
+     "tom": [
+      "tomato"
+     ]
+    }
+   ],
+   [
+    "tomatillos",
+    {
+     "tom": [
+      "tomatillo"
+     ]
+    }
+   ],
+   [
+    "onion"
+   ],
+   [
+    "garlic"
+   ],
+   [
+    "vinegar",
+    {
+     "vin": [
+      "yes"
+     ]
+    }
+   ],
+   [
+    "cumin"
+   ],
+   [
+    "oregano"
+   ],
+   [
+    "cinnamon",
+    {
+     "warm": [
+      "cinnamon",
+      "both"
+     ]
+    }
+   ],
+   [
+    "cloves",
+    {
+     "warm": [
+      "clove",
+      "both"
+     ]
+    }
+   ],
+   [
+    "ginger",
+    {
+     "x": [
+      "ginger"
+     ]
+    }
+   ]
+  ],
+  "liq": [
+   [
+    "the broth"
+   ],
+   [
+    "bay leaves"
+   ],
+   [
+    "beer",
+    {
+     "x": [
+      "beer"
+     ]
+    }
+   ],
+   [
+    "orange juice",
+    {
+     "x": [
+      "orange juice"
+     ]
+    }
+   ],
+   [
+    "avocado leaves",
+    {
+     "x": [
+      "avocado leaves"
+     ]
+    }
+   ],
+   [
+    "bouillon",
+    {
+     "x": [
+      "bouillon"
+     ]
+    }
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "part": "Sauce",
+   "do": [
+    [
+     "Pull the stems and seeds out of the chiles.",
+     null,
+     "downshiftology | Slice the stems off the chilies and shake out the seeds"
+    ],
+    [
+     " Toast them in a dry pan for a minute a side. Stop before they burn, or they turn bitter.",
+     {
+      "toast": [
+       "yes"
+      ]
+     },
+     "patijinich | Toast the dried chiles for a minute per side"
+    ],
+    [
+     " Soak them in hot water for 20 minutes, until soft.",
+     null,
+     "chilipepper | Cover with hot water and steep 20 minutes, or until softened"
+    ]
+   ]
+  },
+  {
+   "part": "Sauce",
+   "do": [
+    [
+     "Char the tomatoes, onion and garlic under the broiler, about 5 minutes.",
+     {
+      "tom": [
+       "tomato"
+      ]
+     },
+     "downshiftology | Broil them for 4 to 6 minutes, until lightly charred"
+    ],
+    [
+     "Blacken the tomatillos, onion and garlic in a dry pot, 12 to 15 minutes.",
+     {
+      "tom": [
+       "tomatillo"
+      ]
+     },
+     "saveurgoat | until blackened all over, 12–15 minutes"
+    ]
+   ]
+  },
+  {
+   "part": "Sauce",
+   "do": [
+    [
+     "Blend the chiles with the {adobo}, and enough of the soaking water to get it smooth.",
+     null,
+     "excelsior | Licúa con un poco del agua de remojo hasta obtener una mezcla homogénea y sin grumos"
+    ],
+    [
+     " Strain it.",
+     {
+      "strain": [
+       "yes"
+      ]
+     },
+     "isabeleats | Strain the blended sauce through a fine mesh strainer"
+    ]
+   ]
+  },
+  {
+   "part": "Meat",
+   "do": [
+    [
+     "Cut the meat into big chunks and salt it.",
+     null,
+     "isabeleats | Generously season the meat with salt and pepper on all sides"
+    ],
+    [
+     " Brown it on all sides in hot oil, a few pieces at a time.",
+     {
+      "brown": [
+       "first"
+      ]
+     },
+     "nopalito | working in batches as needed to avoid crowding the pot"
+    ],
+    [
+     " Rub the sauce all over it and leave it in the fridge overnight.",
+     {
+      "marinate": [
+       "long"
+      ]
+     },
+     "honestfood | Coat the meat with this sauce, put it all into a covered container and let it sit overnight"
+    ],
+    [
+     " Rub the sauce all over it and leave it for 30 minutes.",
+     {
+      "marinate": [
+       "short"
+      ]
+     },
+     "grupoanimal | Deja reposar durante 30 minutos"
+    ]
+   ]
+  },
+  {
+   "part": "Cooking",
+   "do": [
+    [
+     "Line a heavy pot with the banana leaf.",
+     {
+      "x": [
+       "banana leaf"
+      ],
+      "where": [
+       "stove",
+       "oven"
+      ]
+     },
+     "honestfood | Line a heavy, lidded pot like a Dutch oven with banana leaves"
+    ],
+    [
+     " Put the meat in a heavy pot with the sauce, {liq}. Bring it to a boil, cover, and simmer gently for about {stove} hours, until it falls apart.",
+     {
+      "where": [
+       "stove"
+      ]
+     },
+     "isabeleats | Reduce the heat to low, cover, and simmer for 3 to 3 ½ hours until the meat is fall-apart tender"
+    ],
+    [
+     " Put the meat in a heavy pot with the sauce, {liq}. Bring it to a boil, cover, and cook in a {temp}°F oven for about {oven} hours, until it falls apart.",
+     {
+      "where": [
+       "oven"
+      ]
+     },
+     "foodrepublic | Bring to a boil, then cover the Dutch oven with a lid. Transfer to the oven"
+    ],
+    [
+     "Put the meat in the slow cooker with the sauce, {liq}. Cook on low for about {slow} hours, until it falls apart.",
+     {
+      "where": [
+       "slow"
+      ]
+     },
+     "downshiftology | Place the beef chunks in the slow cooker. Pour the birria sauce on top"
+    ],
+    [
+     "Set the meat and sauce in a steamer over a little water. Put the lid on tight and keep it on very low heat for 18 to 20 hours without opening it. Stir the broth into what's left in the pot.",
+     {
+      "where": [
+       "steam"
+      ]
+     },
+     "sbsgoat | Cook for 18–20 hours without removing the lid"
+    ]
+   ]
+  },
+  {
+   "part": "Cooking",
+   "do": [
+    [
+     "Uncover it for the last 20 to 30 minutes so the meat gets a dark crust.",
+     {
+      "brown": [
+       "last"
+      ],
+      "where": [
+       "oven"
+      ]
+     },
+     "saveurlamb | Uncover and continue baking until a dark crust forms on the meat, 20–30 minutes more"
+    ],
+    [
+     "Lift the meat onto a tray and brown it in a 400°F oven for 10 minutes.",
+     {
+      "brown": [
+       "last"
+      ],
+      "where": [
+       "stove",
+       "slow",
+       "steam"
+      ]
+     },
+     "mexdesconocido | Precalienta el horno a 200°C. Retira la carne del adobo y métela en una charola al horno durante 10 minutos"
+    ]
+   ]
+  },
+  {
+   "part": "Serving",
+   "do": [
+    [
+     "Take out the bones and bay leaves and pull the meat apart.",
+     null,
+     "tastesbetter | Discard bones and bay leaves"
+    ],
+    [
+     " Taste the broth and salt it.",
+     null,
+     "isabeleats | Taste the consomé and season with more salt as needed"
+    ]
+   ]
+  },
+  {
+   "part": "Serving",
+   "do": [
+    [
+     "Put the meat in bowls and ladle the broth over. Top with onion, cilantro and lime, with warm tortillas on the side.",
+     {
+      "serve": [
+       "stew"
+      ]
+     },
+     "tastesbetter | Add some shredded meat to bowls and pour broth on top"
+    ],
+    [
+     "Skim the red fat off the broth. Drag a tortilla through it and lay it in a hot pan. Add cheese and meat, fold it, and crisp it 1 to 2 minutes a side.",
+     {
+      "serve": [
+       "tacos"
+      ]
+     },
+     "cookscountry | Cook tacos until crisp on both sides, 1 to 2 minutes per side"
+    ],
+    [
+     " Serve with onion, cilantro, lime and a cup of the broth for dipping.",
+     {
+      "serve": [
+       "tacos"
+      ]
+     },
+     "nasheats | small bowls of the warm broth on the side for dipping"
+    ],
+    [
+     "Serve it in its sauce with warm tortillas, onion, cilantro and lime.",
+     {
+      "serve": [
+       "plain"
+      ]
+     },
+     "saveurlamb | Pull the birria into pieces and serve hot"
+    ]
+   ]
+  }
+ ]
+}

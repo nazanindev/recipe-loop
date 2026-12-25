@@ -1,0 +1,2000 @@
+{
+ "recipes": [
+  {
+   "id": "atk",
+   "page": "atk-basted",
+   "url": "https://www.americastestkitchen.com/recipes/9440-butter-basted-rib-eye-steak",
+   "title": "Butter-Basted Rib-Eye Steak",
+   "by": "America's Test Kitchen",
+   "lang": "en",
+   "copies": [
+    "https://www.pbssocal.org/food/weekend-recipe-butter-basted-rib-eye-steak"
+   ],
+   "q": {
+    "steak": {
+     "v": 453.6,
+     "quote": "1 (1-pound) rib-eye steak, about 1½ inches thick"
+    },
+    "butter": {
+     "v": 12.0,
+     "quote": "4 tablespoons unsalted butter",
+     "per": 13.23
+    },
+    "oil": {
+     "v": 9.0,
+     "quote": "3 tablespoons vegetable oil",
+     "per": 9.92
+    },
+    "salt": {
+     "v": 2.0,
+     "quote": "2 teaspoons kosher salt",
+     "per": 2.2
+    },
+    "garlic": {
+     "v": 2.0,
+     "quote": "2 garlic cloves, peeled",
+     "per": 2.2
+    },
+    "thyme": {
+     "v": 5.0,
+     "quote": "5 sprigs fresh thyme",
+     "per": 5.51
+    },
+    "shallot": {
+     "v": 1.0,
+     "quote": "1 large shallot",
+     "per": 1.1
+    },
+    "pull": {
+     "v": 120.0,
+     "quote": "until steak registers 120 degrees F"
+    },
+    "rest": {
+     "v": 10.0,
+     "quote": "let steak rest for 10 minutes"
+    },
+    "cook": {
+     "v": 3.667,
+     "quote": "cook for 30 seconds. Flip steak and continue to cook for 30 seconds longer. Continue flipping steak every 30 seconds for 3 more minutes … registers 120 degrees F/49 degrees C, 1 to 2 minutes · 1 (1-pound) rib-eye steak, about 1½ inches thick"
+    },
+    "thick": {
+     "v": 1.5,
+     "quote": "1 (1-pound) rib-eye steak, about 1½ inches thick"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Heat oil in 10-inch skillet over high heat until just smoking"
+    },
+    "salt": {
+     "o": "ahead",
+     "quote": "Let sit for at least 45 minutes or up to 3 hours"
+    },
+    "flip": {
+     "o": "often",
+     "quote": "Continue flipping steak every 30 seconds for 3 more minutes"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "Continue flipping steak every 30 seconds for 3 more minutes. Slide steak to back of skillet, opposite handle, and add butter"
+    },
+    "searheat": {
+     "o": "high",
+     "quote": "Heat oil in 10-inch skillet over high heat"
+    },
+    "herbs": {
+     "o": "thyme",
+     "quote": "5 sprigs fresh thyme"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "2 garlic cloves, peeled"
+    },
+    "shallot": {
+     "o": "yes",
+     "quote": "1 large shallot"
+    },
+    "edge": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "kenji",
+   "page": "kenji-splendid",
+   "url": "https://splendidtable.org/recipes/butter-basted-pan-seared-thick-cut-steaks",
+   "title": "Butter-basted Pan-seared Thick-cut Steaks",
+   "by": "J. Kenji López-Alt, The Food Lab",
+   "lang": "en",
+   "copies": [
+    "https://cooking.ito.com/recipes/butter-basted-pan-seared-thick-cut-steaks"
+   ],
+   "q": {
+    "steak": {
+     "v": 793.8000000000001,
+     "quote": "One 1 1/2- to 2-pound bone-in T-bone, porterhouse, strip, or rib-eye steak"
+    },
+    "butter": {
+     "v": 9.0,
+     "quote": "3 tablespoons unsalted butter",
+     "per": 5.67
+    },
+    "oil": {
+     "v": 12.0,
+     "quote": "1/4 cup vegetable or canola oil",
+     "per": 7.56
+    },
+    "shallot": {
+     "v": 2.0,
+     "quote": "2 large shallots, finely sliced (about 1/2 cup; optional)",
+     "per": 1.26
+    },
+    "pull": {
+     "v": 120.0,
+     "quote": "registers 120°F for medium-rare"
+    },
+    "rest": {
+     "v": 7.5,
+     "quote": "Let rest for 5 to 10 minutes"
+    },
+    "cook": {
+     "v": 5.0,
+     "quote": "starts to develop, about 4 minutes … 4 to 8 minutes longer · rib-eye steak, 1 1/2 to 2 1/2 inches thick"
+    },
+    "thick": {
+     "v": 2.0,
+     "quote": "rib-eye steak, 1 1/2 to 2 1/2 inches thick"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Heat the oil in a 12-inch cast-iron skillet over high heat"
+    },
+    "salt": {
+     "o": "ahead",
+     "quote": "let the steak rest for at least 45 minutes at room temperature or up to 3 days, uncovered"
+    },
+    "flip": {
+     "o": "often",
+     "quote": "flipping the meat frequently, until a pale golden brown crust starts to develop"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "until a pale golden brown crust starts to develop, about 4 minutes"
+    },
+    "heat": {
+     "o": "same",
+     "quote": "Add the butter and herbs and shallots, if using, to the skillet and continue to cook"
+    },
+    "herbs": {
+     "o": "either",
+     "quote": "6 sprigs fresh thyme or rosemary (optional)"
+    },
+    "searheat": {
+     "o": "medhigh",
+     "quote": "reduce the heat to medium-high, and cook"
+    },
+    "garlic": {
+     "o": "no",
+     "quote": ""
+    },
+    "shallot": {
+     "o": "yes",
+     "quote": "2 large shallots, finely sliced (about 1/2 cup; optional)"
+    },
+    "edge": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "pan fat reheated and poured over": "Reheat pan drippings until smoking, and pour over steak to re-crisp"
+   }
+  },
+  {
+   "id": "ducasse",
+   "page": "aol-ducasse",
+   "url": "https://www.aol.com/food/recipes/butter-basted-rib-eye-steaks/",
+   "title": "Butter-Basted Rib Eye Steaks",
+   "by": "Christopher Coombs after Alain Ducasse, Food & Wine",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 1134.0,
+     "quote": "2 bone-in rib eye steaks, 1 1/4-pound each"
+    },
+    "butter": {
+     "v": 12.0,
+     "quote": "4 tbsp unsalted butter",
+     "per": 5.29
+    },
+    "oil": {
+     "v": 6.0,
+     "quote": "2 tbsp canola oil",
+     "per": 2.65
+    },
+    "garlic": {
+     "v": 3.0,
+     "quote": "3 garlic cloves",
+     "per": 1.32
+    },
+    "thyme": {
+     "v": 4.0,
+     "quote": "4 thyme sprigs",
+     "per": 1.76
+    },
+    "rosemary": {
+     "v": 1.0,
+     "quote": "1 rosemary sprig",
+     "per": 0.44
+    },
+    "rest": {
+     "v": 10.0,
+     "quote": "let rest for 10 minutes"
+    },
+    "cook": {
+     "v": null,
+     "quote": "crusty on the bottom, about 5 minutes … 5 to 7 minutes longer"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Add the steaks and cook over high heat until crusty on the bottom, about 5 minutes"
+    },
+    "salt": {
+     "o": "half",
+     "quote": "Let the meat stand at room temperature for 30 minutes"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "cook over high heat until crusty on the bottom, about 5 minutes. Turn the steaks"
+    },
+    "butter": {
+     "o": "early",
+     "quote": "Turn the steaks and add the butter, thyme, garlic and rosemary"
+    },
+    "heat": {
+     "o": "same",
+     "quote": "Cook over high heat, basting the steaks with the melted butter"
+    },
+    "searheat": {
+     "o": "high",
+     "quote": "Add the steaks and cook over high heat"
+    },
+    "herbs": {
+     "o": "both",
+     "quote": "4 thyme sprigs · 1 rosemary sprig"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "3 garlic cloves"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    },
+    "edge": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "cookierookie",
+   "page": "cookierookie",
+   "url": "https://www.thecookierookie.com/wprm_print/cast-iron-steak-recipe",
+   "title": "Cast Iron Steak",
+   "by": "The Cookie Rookie",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 453.6,
+     "quote": "1 thick-cut boneless ribeye steak* about 1 pound"
+    },
+    "butter": {
+     "v": 9.0,
+     "quote": "3 tablespoons unsalted butter",
+     "per": 9.92
+    },
+    "oil": {
+     "v": 9.0,
+     "quote": "3 tablespoons vegetable oil",
+     "per": 9.92
+    },
+    "garlic": {
+     "v": 4.0,
+     "quote": "4 cloves garlic smashed",
+     "per": 4.41
+    },
+    "thyme": {
+     "v": 3.0,
+     "quote": "3 sprigs fresh thyme",
+     "per": 3.31
+    },
+    "rest": {
+     "v": 5.0,
+     "quote": "let it rest for about 5 minutes"
+    },
+    "cook": {
+     "v": null,
+     "quote": "Cook for 2 minutes on one side … another 2 minutes on the other side … each edge of the steak for about 1 minute … Cook for about 3-4 minutes"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Place your cast iron pan on the stovetop and add the oil"
+    },
+    "salt": {
+     "o": "before",
+     "quote": "generously season the steak on all sides with salt"
+    },
+    "flip": {
+     "o": "often",
+     "quote": "Flip the steak every 20 seconds during this process"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "After searing both sides, sear each edge of the steak"
+    },
+    "edge": {
+     "o": "yes",
+     "quote": "sear each edge of the steak for about 1 minute"
+    },
+    "heat": {
+     "o": "lower",
+     "quote": "Reduce the heat to medium-low and add the unsalted butter"
+    },
+    "searheat": {
+     "o": "high",
+     "quote": "Heat it over high heat until it starts to smoke"
+    },
+    "herbs": {
+     "o": "thyme",
+     "quote": "3 sprigs fresh thyme"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "4 cloves garlic smashed"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "dashofjazz",
+   "page": "dashofjazz",
+   "url": "https://www.dashofjazz.com/cast-iron-ribeye/",
+   "title": "Butter-Basted Cast Iron Ribeye",
+   "by": "Dash of Jazz",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 340.20000000000005,
+     "quote": "1 boneless ribeye steak (about 12 ounces)"
+    },
+    "butter": {
+     "v": 6.0,
+     "quote": "2 tablespoons unsalted butter",
+     "per": 8.82
+    },
+    "oil": {
+     "v": 3.0,
+     "quote": "1 tablespoon avocado oil",
+     "per": 4.41
+    },
+    "salt": {
+     "v": 1.0,
+     "quote": "1 teaspoon sea salt",
+     "per": 1.47
+    },
+    "garlic": {
+     "v": 3.5,
+     "quote": "3-4 cloves garlic",
+     "per": 5.14
+    },
+    "thyme": {
+     "v": 2.0,
+     "quote": "2 sprigs fresh thyme",
+     "per": 2.94
+    },
+    "rosemary": {
+     "v": 2.0,
+     "quote": "2 sprigs fresh rosemary",
+     "per": 2.94
+    },
+    "rest": {
+     "v": 10.0,
+     "quote": "place on wire rack to rest for 10 minutes"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Add avocado oil to cast iron skillet over medium-high flame"
+    },
+    "salt": {
+     "o": "half",
+     "quote": "set aside to rest for 30 minutes at room temperature"
+    },
+    "flip": {
+     "o": "often",
+     "quote": "Continue flipping the steak every 30 seconds until it reaches 100 degrees"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "Continue flipping the steak every 30 seconds until it reaches 100 degrees. Add butter to pan"
+    },
+    "searheat": {
+     "o": "medhigh",
+     "quote": "cast iron skillet over medium-high flame"
+    },
+    "herbs": {
+     "o": "both",
+     "quote": "2 sprigs fresh thyme · 2 sprigs fresh rosemary"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "3-4 cloves garlic"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    },
+    "edge": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "woodenskillet",
+   "page": "woodenskillet",
+   "url": "https://thewoodenskillet.com/ribeye-steak-garlic-herb-butter/",
+   "title": "Cast Iron Ribeye Steak with Garlic Herb Butter",
+   "by": "The Wooden Skillet",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "thyme": {
+     "v": 2.5,
+     "quote": "2-3 sprigs fresh thyme"
+    },
+    "pull": {
+     "v": 127.0,
+     "quote": "until steak reaches an internal temperature of 127℉"
+    },
+    "rest": {
+     "v": 10.0,
+     "quote": "Let steak rest 10 minutes before serving"
+    },
+    "thick": {
+     "v": 1.0,
+     "quote": "2 ribeye steaks (1-inch thick)"
+    },
+    "cook": {
+     "v": 8.0,
+     "quote": "we tested this recipe with 1 inch thick steak and the total cook time was approx. 8 minutes · 2 ribeye steaks (1-inch thick)"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Bring a large (12 inch) cast iron skillet to medium high heat"
+    },
+    "salt": {
+     "o": "before",
+     "quote": "to let them come to room temperature. Season with kosher salt"
+    },
+    "flip": {
+     "o": "often",
+     "quote": "flip steak every 1-2 minutes"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "Reduce to medium/medium-low heat, add 1 tablespoons butter, and 2-3 sprigs fresh thyme"
+    },
+    "edge": {
+     "o": "yes",
+     "quote": "sear any fat that may be on the sides of the steak for 1 minute"
+    },
+    "heat": {
+     "o": "lower",
+     "quote": "Reduce to medium/medium-low heat"
+    },
+    "searheat": {
+     "o": "medhigh",
+     "quote": "cast iron skillet to medium high heat"
+    },
+    "herbs": {
+     "o": "thyme",
+     "quote": "2-3 sprigs fresh thyme"
+    },
+    "garlic": {
+     "o": "no",
+     "quote": ""
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "downshiftology",
+   "page": "downshiftology",
+   "url": "https://downshiftology.com/recipes/pan-seared-ribeye-steak/",
+   "title": "Ribeye Steak (Pan Seared)",
+   "by": "Downshiftology",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 623.7,
+     "quote": "2 (10 to 12 ounce) boneless ribeye steaks"
+    },
+    "butter": {
+     "v": 12.0,
+     "quote": "4 tablespoons butter",
+     "per": 9.62
+    },
+    "oil": {
+     "v": 6.0,
+     "quote": "2 tablespoons avocado oil",
+     "per": 4.81
+    },
+    "salt": {
+     "v": 1.5,
+     "quote": "1 ½ teaspoon kosher salt",
+     "per": 1.2
+    },
+    "garlic": {
+     "v": 4.0,
+     "quote": "4 garlic cloves",
+     "per": 3.21
+    },
+    "rest": {
+     "v": 5.0,
+     "quote": "let them rest for 5 minutes"
+    },
+    "cook": {
+     "v": 6.5,
+     "quote": "sear for 3 to 4 minutes on one side, then flip and cook another 3 minutes · boneless ribeye steaks (about 1-inch thick)"
+    },
+    "thick": {
+     "v": 1.0,
+     "quote": "boneless ribeye steaks (about 1-inch thick)"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Heat an empty cast iron pan on the stove over high heat"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "sear for 3 to 4 minutes on one side, then flip and cook another 3 minutes"
+    },
+    "butter": {
+     "o": "early",
+     "quote": "After the steak has cooked for about 2 minutes on the second side, add the butter"
+    },
+    "herbs": {
+     "o": "either",
+     "quote": "2 sprigs fresh herbs (rosemary, thyme, oregano, etc)"
+    },
+    "searheat": {
+     "o": "high",
+     "quote": "on the stove over high heat"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "4 garlic cloves"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    },
+    "edge": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "yellowbliss",
+   "page": "yellowbliss",
+   "url": "https://www.yellowblissroad.com/ribeye-steak/",
+   "title": "Ribeye Steak",
+   "by": "Yellow Bliss Road",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 453.6,
+     "quote": "1 Ribeye steak (about 1 pound)"
+    },
+    "butter": {
+     "v": 12.0,
+     "quote": "4 tablespoons Salted butter",
+     "per": 13.23
+    },
+    "oil": {
+     "v": 3.0,
+     "quote": "1 tablespoon Oil",
+     "per": 3.31
+    },
+    "salt": {
+     "v": 0.5,
+     "quote": "½ teaspoon Kosher salt",
+     "per": 0.55
+    },
+    "garlic": {
+     "v": 4.0,
+     "quote": "4 Fresh garlic cloves",
+     "per": 4.41
+    },
+    "thyme": {
+     "v": 2.0,
+     "quote": "2 sprigs Fresh thyme",
+     "per": 2.2
+    },
+    "rosemary": {
+     "v": 2.0,
+     "quote": "2 sprigs Fresh rosemary",
+     "per": 2.2
+    },
+    "pull": {
+     "v": 125.0,
+     "quote": "3-5 minutes for a medium rare steak, about 125 degrees internal temperature"
+    },
+    "rest": {
+     "v": 10.0,
+     "quote": "let it rest for at least 10 minutes"
+    },
+    "cook": {
+     "v": 7.111,
+     "quote": "After 2 minutes, turn the steak over and cook for an additional 2 minutes … 3-5 minutes for a medium rare steak · 1 to 1¼ inches thick cooks best using this pan-seared metho"
+    },
+    "thick": {
+     "v": 1.125,
+     "quote": "1 to 1¼ inches thick cooks best using this pan-seared metho"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Heat a large 12 inch cast iron skillet over medium heat for about 5 minutes"
+    },
+    "salt": {
+     "o": "before",
+     "quote": "Once you see whisps of smoke coming up from the pan, season both sides of the steak"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "After 2 minutes, turn the steak over and cook for an additional 2 minutes"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "cook for an additional 2 minutes. Moving the steak to one side of the skillet, add the butter"
+    },
+    "searheat": {
+     "o": "medium",
+     "quote": "cast iron skillet over medium heat for about 5 minutes"
+    },
+    "herbs": {
+     "o": "both",
+     "quote": "2 sprigs Fresh thyme · 2 sprigs Fresh rosemary"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "4 Fresh garlic cloves"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    },
+    "edge": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "recipetineats",
+   "page": "recipetineats",
+   "url": "https://www.recipetineats.com/how-to-cook-steak/",
+   "title": "How to cook steak - like a chef!",
+   "by": "Nagi Maehashi, RecipeTin Eats",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "butter": {
+     "v": 15.0,
+     "quote": "75g / 5 tbsp unsalted butter"
+    },
+    "oil": {
+     "v": 3.0,
+     "quote": "1 tbsp vegetable oil"
+    },
+    "garlic": {
+     "v": 5.0,
+     "quote": "5 garlic cloves"
+    },
+    "pull": {
+     "v": 125.0,
+     "quote": "for medium rare (52C/125F"
+    },
+    "rest": {
+     "v": 7.5,
+     "quote": "rest for 5 to 10 minutes"
+    },
+    "cook": {
+     "v": 4.25,
+     "quote": "Cook for 2 - 2.5 minutes … 2 minutes in total for the 2nd side · 2.5 cm / 1\" thick"
+    },
+    "thick": {
+     "v": 1.0,
+     "quote": "2.5 cm / 1\" thick"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Heat oil in a heavy based skillet over high heat"
+    },
+    "salt": {
+     "o": "before",
+     "quote": "Sprinkle each side of the steak generously with salt and pepper, then immediately place in the skillet"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "Cook for 2 - 2.5 minutes until you get a great crust, then turn"
+    },
+    "butter": {
+     "o": "early",
+     "quote": "Leave for 1 minute, then push steaks to one side and toss in butter"
+    },
+    "edge": {
+     "o": "yes",
+     "quote": "use tongs to sear the edges at the end if you want it browned more"
+    },
+    "herbs": {
+     "o": "either",
+     "quote": "6 sprigs fresh thyme or 3 sprigs rosemary"
+    },
+    "searheat": {
+     "o": "high",
+     "quote": "heavy based skillet over high heat"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "5 garlic cloves"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "cookingclassy",
+   "page": "cookingclassy",
+   "url": "https://www.cookingclassy.com/wprm_print/skillet-seared-steak-with-garlic-butter",
+   "title": "Skillet Seared Steak with Garlic Butter",
+   "by": "Jaclyn Bell, Cooking Classy",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 680.4000000000001,
+     "quote": "2 (12 oz) Ribeye or New York strip steaks"
+    },
+    "butter": {
+     "v": 6.0,
+     "quote": "2 Tbsp unsalted butter",
+     "per": 4.41
+    },
+    "oil": {
+     "v": 3.0,
+     "quote": "1 Tbsp vegetable oil",
+     "per": 2.2
+    },
+    "salt": {
+     "v": 1.0,
+     "quote": "1 tsp kosher salt",
+     "per": 0.73
+    },
+    "garlic": {
+     "v": 2.0,
+     "quote": "2 garlic cloves",
+     "per": 1.47
+    },
+    "thyme": {
+     "v": 2.0,
+     "quote": "2 sprigs fresh thyme",
+     "per": 1.47
+    },
+    "rest": {
+     "v": 5.0,
+     "quote": "Let rest 5 minutes before slicing"
+    },
+    "cook": {
+     "v": 5.6,
+     "quote": "browned on bottom, about 3 minutes … approximately 3 minutes longer … about 1 minute longer · about 1 1/4-inches thick"
+    },
+    "thick": {
+     "v": 1.25,
+     "quote": "about 1 1/4-inches thick"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Heat vegetable oil in a 12-inch cast iron skillet over medium-high heat"
+    },
+    "salt": {
+     "o": "before",
+     "quote": "Dab both sides of steak dry with paper towels then season both sides with salt"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "Flip and continue to cook until steak is about 10 degrees away"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "Reduce heat to medium-low, add butter, garlic and thyme"
+    },
+    "heat": {
+     "o": "lower",
+     "quote": "Reduce heat to medium-low"
+    },
+    "searheat": {
+     "o": "medhigh",
+     "quote": "cast iron skillet over medium-high heat"
+    },
+    "herbs": {
+     "o": "thyme",
+     "quote": "2 sprigs fresh thyme"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "2 garlic cloves"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    },
+    "edge": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "publix",
+   "page": "publix",
+   "url": "https://www.publix.com/recipe/butter-basted-ribeye-steaks",
+   "title": "Butter-Basted Ribeye Steaks",
+   "by": "Publix",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 907.2,
+     "quote": "2 (1-inch-thick) bone-in ribeye steaks (about 2 lb total)"
+    },
+    "butter": {
+     "v": 12.0,
+     "quote": "1/4 cup salted butter",
+     "per": 6.61
+    },
+    "salt": {
+     "v": 0.5,
+     "quote": "1/2 teaspoon kosher salt",
+     "per": 0.28
+    },
+    "garlic": {
+     "v": 3.0,
+     "quote": "3 cloves garlic",
+     "per": 1.65
+    },
+    "rosemary": {
+     "v": 2.0,
+     "quote": "2 sprigs fresh rosemary",
+     "per": 1.1
+    },
+    "pull": {
+     "v": 125.0,
+     "quote": "until steaks are 125°F (for medium rare"
+    },
+    "rest": {
+     "v": 5.0,
+     "quote": "let rest 5 minutes before slicing"
+    },
+    "cook": {
+     "v": 13.0,
+     "quote": "sear 2–3 minutes on each side … cook 3–5 minutes on each side · 2 (1-inch-thick) bone-in ribeye steaks"
+    },
+    "thick": {
+     "v": 1.0,
+     "quote": "2 (1-inch-thick) bone-in ribeye steaks"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Preheat large, nonstick sauté pan on medium-high"
+    },
+    "salt": {
+     "o": "after",
+     "quote": "Sprinkle steaks with salt; serve with remaining butter mixture"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "cook 3–5 minutes on each side, basting occasionally"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "sear 2–3 minutes on each side until browned, then remove steaks from pan"
+    },
+    "heat": {
+     "o": "lower",
+     "quote": "Return pan to heat on medium"
+    },
+    "searheat": {
+     "o": "medhigh",
+     "quote": "sauté pan on medium-high"
+    },
+    "herbs": {
+     "o": "rosemary",
+     "quote": "2 sprigs fresh rosemary"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "3 cloves garlic"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    },
+    "edge": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "saveur",
+   "page": "saveur",
+   "url": "https://www.saveur.com/recipes/rib-eye-roasted-garlic/",
+   "title": "Rib Eye With Roasted Garlic",
+   "by": "Eric Wareheim, Saveur",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 453.6,
+     "quote": "One 16-oz. bone-in rib-eye steak"
+    },
+    "butter": {
+     "v": 6.0,
+     "quote": "2 Tbsp. unsalted butter",
+     "per": 6.61
+    },
+    "salt": {
+     "v": 1.5,
+     "quote": "1½ tsp. kosher salt",
+     "per": 1.65
+    },
+    "rosemary": {
+     "v": 2.0,
+     "quote": "2 rosemary sprigs",
+     "per": 2.2
+    },
+    "shallot": {
+     "v": 4.0,
+     "quote": "4 large shallots",
+     "per": 4.41
+    },
+    "pull": {
+     "v": 132.5,
+     "quote": "reads 130°F–135°F for medium-rare"
+    },
+    "rest": {
+     "v": 5.0,
+     "quote": "set aside to rest for 5 minutes"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "finish",
+     "quote": "Bake until an instant-read thermometer inserted into the thickest part of the steak reads"
+    },
+    "salt": {
+     "o": "ahead",
+     "quote": "Season the rib eye with the kosher salt and black pepper. Set aside to come to room temperature, about 45 minutes"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "Flip the steak and continue cooking, spooning some of the melted butter on top"
+    },
+    "butter": {
+     "o": "early",
+     "quote": "Add the butter and a rosemary sprig"
+    },
+    "edge": {
+     "o": "yes",
+     "quote": "hold the steak on its side in the center of the skillet and cook the fat cap"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "1 head garlic, top trimmed"
+    },
+    "searheat": {
+     "o": "medhigh",
+     "quote": "large cast iron skillet over medium-high heat"
+    },
+    "herbs": {
+     "o": "rosemary",
+     "quote": "2 rosemary sprigs"
+    },
+    "shallot": {
+     "o": "yes",
+     "quote": "4 large shallots"
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "supergolden",
+   "page": "supergolden",
+   "url": "https://www.supergoldenbakes.com/how-to-cook-the-perfect-bone-in-ribeye-steak/",
+   "title": "Bone-in Ribeye Steak (Côte de Boeuf)",
+   "by": "Supergolden Bakes",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 760.0,
+     "quote": "1 x 27 oz (760g) bone in ribeye steak"
+    },
+    "butter": {
+     "v": 12.0,
+     "quote": "4 tbsp unsalted butter",
+     "per": 7.89
+    },
+    "oil": {
+     "v": 6.0,
+     "quote": "2 tbsp canola oil",
+     "per": 3.95
+    },
+    "salt": {
+     "v": 3.0,
+     "quote": "1 tbsp sea salt flakes",
+     "per": 1.97
+    },
+    "garlic": {
+     "v": 4.0,
+     "quote": "4 cloves garlic",
+     "per": 2.63
+    },
+    "thyme": {
+     "v": 4.0,
+     "quote": "4 sprigs fresh thyme",
+     "per": 2.63
+    },
+    "rosemary": {
+     "v": 2.0,
+     "quote": "2 sprigs fresh rosemary",
+     "per": 1.32
+    },
+    "shallot": {
+     "v": 1.0,
+     "quote": "1 shallot (, sliced in half (optional))",
+     "per": 0.66
+    },
+    "rest": {
+     "v": 7.5,
+     "quote": "Rest the steak for 5-10 minutes"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "reverse",
+     "quote": "Preheat the oven or the air fryer to 200°F"
+    },
+    "salt": {
+     "o": "ahead",
+     "quote": "on both sides at least 45 minutes before cooking"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "sear the steak for 2 minutes per side, undisturbed"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "sear the steak for 2 minutes per side, undisturbed, turning to also sear the sides of the steak. Add the butter"
+    },
+    "edge": {
+     "o": "yes",
+     "quote": "turning to also sear the sides of the steak"
+    },
+    "searheat": {
+     "o": "high",
+     "quote": "large cast iron pan over high heat"
+    },
+    "herbs": {
+     "o": "both",
+     "quote": "4 sprigs fresh thyme · 2 sprigs fresh rosemary"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "4 cloves garlic"
+    },
+    "shallot": {
+     "o": "yes",
+     "quote": "1 shallot (, sliced in half (optional))"
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "tastingtable",
+   "page": "tastingtable-bonein",
+   "url": "https://tastingtable.com/686248/bone-in-rib-eye-with-rosemary-garlic-and-thyme-recipe",
+   "title": "Bone-in Rib Eye with Rosemary, Garlic & Thyme",
+   "by": "Tasting Table",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 907.2,
+     "quote": "One 2-pound bone-in rib eye steak"
+    },
+    "butter": {
+     "v": 9.0,
+     "quote": "3 tablespoons unsalted butter",
+     "per": 4.96
+    },
+    "oil": {
+     "v": 4.5,
+     "quote": "1½ tablespoons extra-virgin olive oil",
+     "per": 2.48
+    },
+    "garlic": {
+     "v": 6.0,
+     "quote": "6 cloves garlic, smashed",
+     "per": 3.31
+    },
+    "thyme": {
+     "v": 6.0,
+     "quote": "6 sprigs thyme",
+     "per": 3.31
+    },
+    "rosemary": {
+     "v": 2.0,
+     "quote": "2 sprigs rosemary",
+     "per": 1.1
+    },
+    "pull": {
+     "v": 130.0,
+     "quote": "inserted into its center reaches 130°"
+    },
+    "rest": {
+     "v": 10.0,
+     "quote": "allow to rest for 10 minutes"
+    },
+    "cook": {
+     "v": null,
+     "quote": "crusty, about 4 minutes … sear its edges, about 5 minutes … about 5 minutes more"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Heat a large cast-iron skillet over medium-high heat until very hot"
+    },
+    "salt": {
+     "o": "ahead",
+     "quote": "refrigerate for at least 4 hours but preferably overnight"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "cook until the bottom is crusty, about 4 minutes"
+    },
+    "butter": {
+     "o": "early",
+     "quote": "Flip the steak. Add the butter to the skillet"
+    },
+    "edge": {
+     "o": "yes",
+     "quote": "hold the steak up on its sides, turning occasionally, to sear its edges, about 5 minutes"
+    },
+    "searheat": {
+     "o": "medhigh",
+     "quote": "cast-iron skillet over medium-high heat"
+    },
+    "herbs": {
+     "o": "both",
+     "quote": "6 sprigs thyme · 2 sprigs rosemary"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "6 cloves garlic, smashed"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "lemon peel": "4 strips lemon peel"
+   }
+  },
+  {
+   "id": "sipandfeast",
+   "page": "sipandfeast",
+   "url": "https://www.sipandfeast.com/wprm_print/reverse-sear-ribeye-steak",
+   "title": "Reverse Sear Ribeye Steak",
+   "by": "James Delmage, Sip and Feast",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "butter": {
+     "v": 12.0,
+     "quote": "4 tablespoons salted butter"
+    },
+    "oil": {
+     "v": 9.0,
+     "quote": "3 tablespoons neutral oil"
+    },
+    "salt": {
+     "v": 3.0,
+     "quote": "1 tablespoon Diamond crystal kosher salt"
+    },
+    "rest": {
+     "v": 5.0,
+     "quote": "wait 5 minutes before slicing"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "reverse",
+     "quote": "Place steaks in the oven and cook until the steaks reach 110°F for medium-rare"
+    },
+    "salt": {
+     "o": "ahead",
+     "quote": "Place the steaks in the fridge overnight on a wire rack, uncovered"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "Sear for 1 minute per side"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "Add the butter during last 30 seconds of searing"
+    },
+    "edge": {
+     "o": "yes",
+     "quote": "hold the steaks to sear the sides for another 30 seconds on each side"
+    },
+    "searheat": {
+     "o": "medhigh",
+     "quote": "skillet to medium-high heat"
+    },
+    "herbs": {
+     "o": "none",
+     "quote": ""
+    },
+    "garlic": {
+     "o": "no",
+     "quote": ""
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "gritspinecones",
+   "page": "gritspinecones",
+   "url": "https://www.gritsandpinecones.com/reverse-sear-ribeye/",
+   "title": "Reverse Seared Ribeye in the Oven",
+   "by": "Grits and Pinecones",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 907.2,
+     "quote": "2 pounds bone-in ribeye steak"
+    },
+    "butter": {
+     "v": 12.0,
+     "quote": "4 tablespoons unsalted butter",
+     "per": 6.61
+    },
+    "oil": {
+     "v": 6.0,
+     "quote": "2 tablespoons vegetable oil",
+     "per": 3.31
+    },
+    "salt": {
+     "v": 1.0,
+     "quote": "1 teaspoon kosher salt",
+     "per": 0.55
+    },
+    "garlic": {
+     "v": 3.5,
+     "quote": "3-4 whole garlic cloves",
+     "per": 1.93
+    },
+    "rosemary": {
+     "v": 2.5,
+     "quote": "2-3 sprigs of rosemary",
+     "per": 1.38
+    },
+    "rest": {
+     "v": 10.0,
+     "quote": "let it rest for 10 minutes"
+    },
+    "thick": {
+     "v": 1.75,
+     "quote": "1.5 to 2inches thick"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "reverse",
+     "quote": "Roast the ribeye until the internal temperature reaches 105 degrees F"
+    },
+    "salt": {
+     "o": "before",
+     "quote": "Sprinkle the salt and pepper on all sides of the steak"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "Sear on the second side for one to two minutes"
+    },
+    "butter": {
+     "o": "early",
+     "quote": "sear on the first side for one to two minutes. Next, add the butter"
+    },
+    "edge": {
+     "o": "yes",
+     "quote": "sear the edges by setting the ribeye on its side"
+    },
+    "searheat": {
+     "o": "medhigh",
+     "quote": "cast-iron skillet over medium-high heat"
+    },
+    "herbs": {
+     "o": "rosemary",
+     "quote": "2-3 sprigs of rosemary"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "3-4 whole garlic cloves"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "diethood",
+   "page": "diethood",
+   "url": "https://diethood.com/reverse-sear-steak/",
+   "title": "Reverse Sear Steak",
+   "by": "Diethood",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "butter": {
+     "v": 6.0,
+     "quote": "2 tablespoons butter"
+    },
+    "oil": {
+     "v": 6.0,
+     "quote": "2 tablespoons vegetable oil"
+    },
+    "salt": {
+     "v": 0.75,
+     "quote": "¾ teaspoon salt"
+    },
+    "garlic": {
+     "v": 2.0,
+     "quote": "2 cloves garlic"
+    },
+    "thyme": {
+     "v": 3.0,
+     "quote": "3 sprigs fresh thyme"
+    },
+    "rosemary": {
+     "v": 2.0,
+     "quote": "2 sprigs fresh rosemary"
+    },
+    "rest": {
+     "v": 6.5,
+     "quote": "Let rest 5 to 8 minutes"
+    },
+    "thick": {
+     "v": 1.75,
+     "quote": "1 thick-cut ribeye steak (1.5 to 2 inches thick"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "reverse",
+     "quote": "bake for about 30 to 35 minutes, or until internal temperature"
+    },
+    "salt": {
+     "o": "before",
+     "quote": "Sprinkle the steak with salt and pepper. Place steak on the wire rack"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "cook for 1 minute. Flip it over; add the butter"
+    },
+    "butter": {
+     "o": "early",
+     "quote": "cook for 1 minute. Flip it over; add the butter"
+    },
+    "searheat": {
+     "o": "high",
+     "quote": "cast iron skillet set over high heat"
+    },
+    "herbs": {
+     "o": "both",
+     "quote": "3 sprigs fresh thyme · 2 sprigs fresh rosemary"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "2 cloves garlic"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    },
+    "edge": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "jessicagavin",
+   "page": "jessicagavin",
+   "url": "https://www.jessicagavin.com/how-to-reverse-sear-a-steak/",
+   "title": "Reverse Sear Steak",
+   "by": "Jessica Gavin",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "butter": {
+     "v": 3.0,
+     "quote": "1 tablespoon unsalted butter (optional)"
+    },
+    "oil": {
+     "v": 3.0,
+     "quote": "1 tablespoon vegetable oil"
+    },
+    "pull": {
+     "v": 122.5,
+     "quote": "120 to 125°F (49 to 52ºC) for medium-rare"
+    },
+    "rest": {
+     "v": 7.5,
+     "quote": "Rest at room temperature for 5 to 10 minutes"
+    },
+    "thick": {
+     "v": 1.75,
+     "quote": "at least 1 ½ to 2 inches thick"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "reverse",
+     "quote": "Transfer the steaks to the oven and cook until the internal temperature"
+    },
+    "salt": {
+     "o": "before",
+     "quote": "Generously season both sides with salt and black pepper. Cook in the Oven"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "Flip and sear the other side for about 1 to 2 minutes"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "Reduce the heat to medium-low and add the butter to the pan"
+    },
+    "edge": {
+     "o": "yes",
+     "quote": "turn the steaks on their sides to cook and render the remaining fat"
+    },
+    "heat": {
+     "o": "lower",
+     "quote": "Reduce the heat to medium-low and add the butter to the pan"
+    },
+    "searheat": {
+     "o": "high",
+     "quote": "stainless steel pan over high heat"
+    },
+    "herbs": {
+     "o": "none",
+     "quote": ""
+    },
+    "garlic": {
+     "o": "no",
+     "quote": ""
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "sweettea",
+   "page": "sweettea",
+   "url": "https://www.sweetteaandthyme.com/wprm_print/reverse-seared-ribeye-steak",
+   "title": "Reverse Seared Ribeye Steak",
+   "by": "Eden Westbrook, Sweet Tea + Thyme",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "butter": {
+     "v": 6.0,
+     "quote": "2 tablespoon butter"
+    },
+    "oil": {
+     "v": 6.0,
+     "quote": "2 tablespoon high heat fat"
+    },
+    "garlic": {
+     "v": 2.5,
+     "quote": "2-3 cloves of garlic"
+    },
+    "thyme": {
+     "v": null,
+     "quote": "Fresh sprigs thyme and rosemary"
+    },
+    "rosemary": {
+     "v": null,
+     "quote": "Fresh sprigs thyme and rosemary"
+    },
+    "pull": {
+     "v": 127.5,
+     "quote": "no more than 125-130ºF for medium-rare"
+    },
+    "rest": {
+     "v": 5.0,
+     "quote": "rest on a clean plate or wire rack for 5 minutes"
+    },
+    "thick": {
+     "v": 2.5,
+     "quote": "2 or 3-inch thick ribeye steaks"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "reverse",
+     "quote": "bake for about 30 minutes before checking the temperature"
+    },
+    "salt": {
+     "o": "half",
+     "quote": "let come to room temperature for at least 30 minutes"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "Sear the steak for 2-3 minutes on one side, until dark golden brown, then flip"
+    },
+    "butter": {
+     "o": "early",
+     "quote": "until dark golden brown, then flip. Turn the heat down to medium-low and add the butter"
+    },
+    "edge": {
+     "o": "yes",
+     "quote": "turn the steak on its side and cook to render off any excess fat"
+    },
+    "heat": {
+     "o": "lower",
+     "quote": "Turn the heat down to medium-low"
+    },
+    "searheat": {
+     "o": "medhigh",
+     "quote": "cast iron pan over medium-high heat"
+    },
+    "herbs": {
+     "o": "both",
+     "quote": "Fresh sprigs thyme and rosemary"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "2-3 cloves of garlic"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "themanual",
+   "page": "themanual",
+   "url": "https://www.themanual.com/?p=996283",
+   "title": "Côte de Boeuf",
+   "by": "The Manual",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 992.25,
+     "quote": "bone-in ribeye) 30-40oz"
+    },
+    "butter": {
+     "v": 96.0,
+     "quote": "1 pound butter",
+     "per": 48.37
+    },
+    "garlic": {
+     "v": null,
+     "quote": "1 head garlic"
+    },
+    "thyme": {
+     "v": null,
+     "quote": "2 bunches thyme"
+    },
+    "rosemary": {
+     "v": null,
+     "quote": "1 bunch rosemary"
+    },
+    "rest": {
+     "v": 15.0,
+     "quote": "rest for a solid 10-20 minutes"
+    },
+    "cook": {
+     "v": 6.0,
+     "quote": "can take a solid 10-20 minutes of cooking · 30-40oz, 2-3 inches thick"
+    },
+    "thick": {
+     "v": 2.5,
+     "quote": "30-40oz, 2-3 inches thick"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Place the pan on high heat until it is ripping hot"
+    },
+    "salt": {
+     "o": "before",
+     "quote": "cover the CDB with kosher salt"
+    },
+    "flip": {
+     "o": "often",
+     "quote": "Keep flipping the CDB every one to two minutes"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "Once the CDB’s temperature is in the rare cooked zone, carefully pour out the oil"
+    },
+    "searheat": {
+     "o": "high",
+     "quote": "Place the pan on high heat"
+    },
+    "herbs": {
+     "o": "both",
+     "quote": "2 bunches thyme · 1 bunch rosemary"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "1 head garlic"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    },
+    "edge": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "dadcooks",
+   "page": "dadcooks",
+   "url": "https://www.dadcooksdinner.com/?p=162",
+   "title": "Cast Iron Ribeye",
+   "by": "Dad Cooks Dinner",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "butter": {
+     "v": 12.0,
+     "quote": "4 tablespoons butter"
+    },
+    "oil": {
+     "v": 1.0,
+     "quote": "1 teaspoon vegetable oil"
+    },
+    "salt": {
+     "v": 3.0,
+     "quote": "1 tablespoon kosher salt"
+    },
+    "thyme": {
+     "v": 4.0,
+     "quote": "4 sprigs of fresh thyme"
+    },
+    "rosemary": {
+     "v": 2.0,
+     "quote": "2 sprigs of fresh rosemary"
+    },
+    "shallot": {
+     "v": 1.0,
+     "quote": "1 medium shallot"
+    },
+    "pull": {
+     "v": 117.5,
+     "quote": "115°F to 120°F for medium-rare"
+    },
+    "thick": {
+     "v": 1.5,
+     "quote": "2 (1½ inch thick) bone-in Ribeye steaks"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "finish",
+     "quote": "Roast the steak in the oven until the steak reaches an internal temperature of 105°F"
+    },
+    "salt": {
+     "o": "ahead",
+     "quote": "One hour before cooking, remove the steak from the refrigerator, pat it dry with paper towels, and season it evenly"
+    },
+    "flip": {
+     "o": "few",
+     "quote": "sear without moving until a browned crust forms on the bottom, about four minutes"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "Move the pan back to the stovetop over low heat"
+    },
+    "heat": {
+     "o": "lower",
+     "quote": "Move the pan back to the stovetop over low heat"
+    },
+    "searheat": {
+     "o": "medhigh",
+     "quote": "turn the burner to medium-high heat"
+    },
+    "herbs": {
+     "o": "both",
+     "quote": "4 sprigs of fresh thyme · 2 sprigs of fresh rosemary"
+    },
+    "garlic": {
+     "o": "no",
+     "quote": ""
+    },
+    "shallot": {
+     "o": "yes",
+     "quote": "1 medium shallot"
+    },
+    "edge": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "damndelicious",
+   "page": "towson",
+   "url": "https://wpstudents.towson.edu/bmille53/ribeye-recipe",
+   "title": "Ribeye Recipe",
+   "by": "Damn Delicious (reposted by Blake Miller)",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "steak": {
+     "v": 680.4000000000001,
+     "quote": "1 (24-ounce) Bone-in ribeye steak"
+    },
+    "butter": {
+     "v": 9.0,
+     "quote": "3 tablespoons unsalted butter",
+     "per": 6.61
+    },
+    "oil": {
+     "v": 3.0,
+     "quote": "1 tablespoon canola oil",
+     "per": 2.2
+    },
+    "salt": {
+     "v": 1.25,
+     "quote": "season generously with 1 1/4 teaspoons salt",
+     "per": 0.92
+    },
+    "garlic": {
+     "v": 3.0,
+     "quote": "3 cloves garlic",
+     "per": 2.2
+    },
+    "thyme": {
+     "v": 3.0,
+     "quote": "3 sprigs fresh thyme",
+     "per": 2.2
+    },
+    "rosemary": {
+     "v": 2.0,
+     "quote": "2 sprigs fresh rosemary",
+     "per": 1.47
+    },
+    "pull": {
+     "v": 120.0,
+     "quote": "internal temperature of 120 degree F for medium rare"
+    },
+    "rest": {
+     "v": 15.0,
+     "quote": "Let rest 15 minutes before slicing"
+    },
+    "cook": {
+     "v": 7.25,
+     "quote": "about 12-14 minutes … spoon butter over steak for 1-2 minutes · Bone-in ribeye steak, 2-inch-thick"
+    },
+    "thick": {
+     "v": 2.0,
+     "quote": "Bone-in ribeye steak, 2-inch-thick"
+    }
+   },
+   "c": {
+    "method": {
+     "o": "pan",
+     "quote": "Heat a medium cast iron skillet over medium high heat until very hot"
+    },
+    "salt": {
+     "o": "before",
+     "quote": "pat both sides of the steak dry; season generously"
+    },
+    "flip": {
+     "o": "often",
+     "quote": "turning every 2-3 minutes, until a dark crust has formed on both sides"
+    },
+    "butter": {
+     "o": "late",
+     "quote": "until a dark crust has formed on both sides, about 12-14 minutes"
+    },
+    "heat": {
+     "o": "lower",
+     "quote": "Reduce heat to medium low"
+    },
+    "searheat": {
+     "o": "medhigh",
+     "quote": "cast iron skillet over medium high heat"
+    },
+    "herbs": {
+     "o": "both",
+     "quote": "3 sprigs fresh thyme · 2 sprigs fresh rosemary"
+    },
+    "garlic": {
+     "o": "yes",
+     "quote": "3 cloves garlic"
+    },
+    "shallot": {
+     "o": "no",
+     "quote": ""
+    },
+    "edge": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  }
+ ],
+ "typical": {
+  "butter": {
+   "low": 5.67,
+   "mid": 6.61,
+   "high": 9.92,
+   "n": 15
+  },
+  "oil": {
+   "low": 2.52,
+   "mid": 3.63,
+   "high": 6.87,
+   "n": 12
+  },
+  "salt": {
+   "low": 0.55,
+   "mid": 1.06,
+   "high": 1.73,
+   "n": 10
+  },
+  "garlic": {
+   "low": 1.72,
+   "mid": 2.42,
+   "high": 4.13,
+   "n": 12
+  },
+  "thyme": {
+   "low": 1.98,
+   "mid": 2.63,
+   "high": 3.31,
+   "n": 9
+  },
+  "shallot": {
+   "low": 0.77,
+   "mid": 1.18,
+   "high": 3.62,
+   "n": 4
+  },
+  "pull": {
+   "low": 120.0,
+   "mid": 125.0,
+   "high": 127.38,
+   "n": 12
+  },
+  "rest": {
+   "low": 5.0,
+   "mid": 7.5,
+   "high": 10.0,
+   "n": 21
+  },
+  "cook": {
+   "low": 4.81,
+   "mid": 6.25,
+   "high": 7.44,
+   "n": 10
+  },
+  "thick": {
+   "low": 1.0,
+   "mid": 1.5,
+   "high": 2.0,
+   "n": 15
+  },
+  "rosemary": {
+   "low": 1.1,
+   "mid": 1.38,
+   "high": 2.2,
+   "n": 9
+  }
+ },
+ "flags": [
+  [
+   "themanual",
+   "butter",
+   48.37,
+   6.6
+  ]
+ ],
+ "off": []
+}

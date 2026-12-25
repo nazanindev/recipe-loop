@@ -1,0 +1,3619 @@
+{
+ "recipes": [
+  {
+   "id": "chilipepper",
+   "page": "chilipepper",
+   "url": "https://www.chilipeppermadness.com/recipes/birria/",
+   "title": "Mexican Birria",
+   "by": "Chili Pepper Madness",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1587.6000000000001,
+     "quote": "3.5 pound lamb shoulder"
+    },
+    "guajillo": {
+     "v": 5.0,
+     "quote": "5 guajillo peppers",
+     "per": 1.57
+    },
+    "ancho": {
+     "v": 5.0,
+     "quote": "5 ancho peppers",
+     "per": 1.57
+    },
+    "arbol": {
+     "v": 2.5,
+     "quote": "2-3 chiles de arbol",
+     "per": 0.79
+    },
+    "garlic": {
+     "v": 5.0,
+     "quote": "5 cloves garlic",
+     "per": 1.57
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 large white onion",
+     "per": 0.31
+    },
+    "tomato": {
+     "v": 375.0,
+     "quote": "3 large tomatoes",
+     "per": 118.1
+    },
+    "vinegar": {
+     "v": 24.0,
+     "quote": "½ cup apple cider vinegar",
+     "per": 7.56
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon cumin",
+     "per": 0.31
+    },
+    "oregano": {
+     "v": 3.0,
+     "quote": "1 tablespoon dried Mexican oregano",
+     "per": 0.94
+    },
+    "cinnamon": {
+     "v": 1.0,
+     "quote": "1 teaspoon cinnamon",
+     "per": 0.31
+    },
+    "salt": {
+     "v": 3.0,
+     "quote": "1 tablespoon sea salt",
+     "per": 0.94
+    },
+    "broth": {
+     "v": 192.0,
+     "quote": "4 cups beef stock",
+     "per": 60.47
+    },
+    "stove": {
+     "v": 3.0,
+     "quote": "Cover and cook at medium heat for 3 hours"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "lamb",
+     "quote": "3.5 pound lamb shoulder"
+    },
+    "marinate": {
+     "o": "long",
+     "quote": "marinate the meat in the refrigerator for 2 hours minimum. Overnight is better"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "sear the meat on all sides until browned"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Cover and cook at medium heat for 3 hours"
+    },
+    "toast": {
+     "o": "yes",
+     "quote": "Dry toast them in the hot pan 1-2 minutes per side"
+    },
+    "strain": {
+     "o": "either",
+     "quote": "You can strain if you’d like for a smoother sauce"
+    },
+    "serve": {
+     "o": "either",
+     "quote": "into bowls as a soup, or shred the meat and serve it up onto tortillas"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "5 guajillo peppers · 5 ancho peppers"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "2-3 chiles de arbol"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "3 large tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "½ cup apple cider vinegar"
+    },
+    "warm": {
+     "o": "cinnamon",
+     "quote": "1 teaspoon cinnamon"
+    }
+   },
+   "x": {
+    "ginger": "1 teaspoon ground ginger"
+   }
+  },
+  {
+   "id": "muybueno",
+   "page": "muybueno",
+   "url": "https://muybuenoblog.com/birria-de-res/",
+   "title": "Birria de Res",
+   "by": "Muy Bueno",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1814.4,
+     "quote": "4 pounds boneless beef chuck roast or beef shank"
+    },
+    "guajillo": {
+     "v": 8.0,
+     "quote": "8 guajillo chiles",
+     "per": 2.2
+    },
+    "ancho": {
+     "v": 2.0,
+     "quote": "2 ancho chiles",
+     "per": 0.55
+    },
+    "garlic": {
+     "v": 11.0,
+     "quote": "8 garlic cloves … 3 garlic cloves",
+     "per": 3.03
+    },
+    "onion": {
+     "v": 0.75,
+     "quote": "1/2 onion … 1/4 onion",
+     "per": 0.21
+    },
+    "oregano": {
+     "v": 0.5,
+     "quote": "1/2 teaspoon dried oregano",
+     "per": 0.14
+    },
+    "bay": {
+     "v": 3.0,
+     "quote": "3 bay leaves",
+     "per": 0.83
+    },
+    "broth": {
+     "v": 624.0,
+     "quote": "8 cups water … 5 cups water",
+     "per": 171.96
+    },
+    "slow": {
+     "v": 9.0,
+     "quote": "Cook on low for 8 to 10 hours"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "4 pounds boneless beef chuck roast or beef shank"
+    },
+    "where": {
+     "o": "slow",
+     "quote": "Cook on low for 8 to 10 hours"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Strain the red chile sauce through a fine-mesh sieve"
+    },
+    "serve": {
+     "o": "either",
+     "quote": "Serve birria (shredded beef) in a bowl with consommé as a stew … for crispy birria tacos"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "8 guajillo chiles · 2 ancho chiles"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "none",
+     "quote": ""
+    },
+    "vin": {
+     "o": "no",
+     "quote": ""
+    },
+    "warm": {
+     "o": "none",
+     "quote": ""
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "houseofyumm",
+   "page": "houseofyumm",
+   "url": "https://houseofyumm.com/authentic-mexican-birria/",
+   "title": "Authentic Mexican Birria",
+   "by": "House of Yumm",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 2268.0,
+     "quote": "3 pounds chuck roast … 2 pounds short ribs"
+    },
+    "guajillo": {
+     "v": 8.0,
+     "quote": "8 guajillo chiles",
+     "per": 1.76
+    },
+    "ancho": {
+     "v": 4.0,
+     "quote": "4 ancho chiles",
+     "per": 0.88
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 large onion",
+     "per": 0.22
+    },
+    "oregano": {
+     "v": 1.0,
+     "quote": "1 teaspoon Mexican oregano",
+     "per": 0.22
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cumin",
+     "per": 0.22
+    },
+    "salt": {
+     "v": 2.0,
+     "quote": "2 teaspoons salt",
+     "per": 0.44
+    },
+    "bay": {
+     "v": 2.0,
+     "quote": "2 bay leaves",
+     "per": 0.44
+    },
+    "broth": {
+     "v": 336.0,
+     "quote": "5 cups water … 2 cups beef broth",
+     "per": 74.07
+    },
+    "stove": {
+     "v": 3.5,
+     "quote": "After 30 minutes, skim the top … continue to simmer for about 3 hours"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "3 pounds chuck roast"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "Sear for 2-3 minutes then turn to continue searing all sides"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "continue to simmer for about 3 hours"
+    },
+    "strain": {
+     "o": "either",
+     "quote": "Strain the peppers if needed to remove bits of skin"
+    },
+    "serve": {
+     "o": "stew",
+     "quote": "Serve in bowls as a stew"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "8 guajillo chiles · 4 ancho chiles"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "none",
+     "quote": ""
+    },
+    "vin": {
+     "o": "no",
+     "quote": ""
+    },
+    "warm": {
+     "o": "none",
+     "quote": ""
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "bouillon": "2 teaspoons chicken bouillon"
+   }
+  },
+  {
+   "id": "tastesbetter",
+   "page": "tastesbetter",
+   "url": "https://tastesbetterfromscratch.com/beef-birria/",
+   "title": "Beef Birria",
+   "by": "Tastes Better From Scratch",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "guajillo": {
+     "v": 8.0,
+     "quote": "8 dried guajillo chile peppers"
+    },
+    "pasilla": {
+     "v": 3.0,
+     "quote": "3 dried pasilla chile peppers"
+    },
+    "arbol": {
+     "v": 2.5,
+     "quote": "2-3 dried arbol chile peppers"
+    },
+    "garlic": {
+     "v": 11.0,
+     "quote": "1 head garlic ((10-12 cloves))"
+    },
+    "tomato": {
+     "v": 680.4000000000001,
+     "quote": "5 roma tomatoes (, quartered (about 1.5lb))"
+    },
+    "vinegar": {
+     "v": 6.0,
+     "quote": "2 tablespoons apple cider vinegar"
+    },
+    "stove": {
+     "v": 2.5,
+     "quote": "cook for 2 ½ hours or until meat is fall-off-the-bone tender"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "3 lb beef chuck roast"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "4 or 5 whole cloves … 1 inch piece Mexican cinnamon stick"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "reduce heat to a simmer and cook for 2 ½ hours"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Pour mixture through a fine mesh strainer"
+    },
+    "serve": {
+     "o": "stew",
+     "quote": "Add some shredded meat to bowls and pour broth on top"
+    },
+    "chiles": {
+     "o": "gp",
+     "quote": "8 dried guajillo chile peppers · 3 dried pasilla chile peppers"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "2-3 dried arbol chile peppers"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "5 roma tomatoes (, quartered (about 1.5lb))"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "2 tablespoons apple cider vinegar"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "ginger": "1 teaspoon fresh minced ginger root"
+   }
+  },
+  {
+   "id": "saveurgoat",
+   "page": "saveur-goat",
+   "url": "https://www.saveur.com/article/recipes/goat-birria-jalisco-style-goat-stew",
+   "title": "Goat Birria (Jalisco-Style Goat Stew)",
+   "by": "Saveur",
+   "lang": "en",
+   "copies": [
+    "https://www.rouses.com/?p=23758"
+   ],
+   "q": {
+    "meat": {
+     "v": 1360.8000000000002,
+     "quote": "3 lb. bone-in goat shoulder"
+    },
+    "guajillo": {
+     "v": 1.0,
+     "quote": "1 dried guajillo chile",
+     "per": 0.37
+    },
+    "garlic": {
+     "v": 5.0,
+     "quote": "5 cloves garlic, unpeeled",
+     "per": 1.84
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 medium white onion",
+     "per": 0.37
+    },
+    "vinegar": {
+     "v": 12.0,
+     "quote": "1⁄4 cup cider vinegar",
+     "per": 4.41
+    },
+    "cumin": {
+     "v": 0.5,
+     "quote": "1⁄2 tsp. ground cumin",
+     "per": 0.18
+    },
+    "oregano": {
+     "v": 2.0,
+     "quote": "2 tsp. dried oregano",
+     "per": 0.73
+    },
+    "cinnamon": {
+     "v": 0.5,
+     "quote": "1⁄2 tsp. ground cinnamon",
+     "per": 0.18
+    },
+    "broth": {
+     "v": 120.0,
+     "quote": "1 cup boiling water … 1 1⁄2 cups chicken stock",
+     "per": 44.09
+    },
+    "stove": {
+     "v": 2.0,
+     "quote": "until goat is tender, about 2 hours"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "goat",
+     "quote": "3 lb. bone-in goat shoulder"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "until browned, 18–20 minutes"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "simmer, covered and stirring occasionally, until goat is tender"
+    },
+    "toast": {
+     "o": "yes",
+     "quote": "cook, flipping once, until lightly toasted, 3–4 minutes"
+    },
+    "tom": {
+     "o": "tomatillo",
+     "quote": "8 tomatillos, husked and cored"
+    },
+    "serve": {
+     "o": "stew",
+     "quote": "return to pan. Stir in cilantro; serve with tortillas and lime wedges"
+    },
+    "chiles": {
+     "o": "g",
+     "quote": "1 dried guajillo chile"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "1⁄4 cup cider vinegar"
+    },
+    "warm": {
+     "o": "cinnamon",
+     "quote": "1⁄2 tsp. ground cinnamon"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "ginger": "1 (2\") piece ginger"
+   }
+  },
+  {
+   "id": "saveurlamb",
+   "page": "saveur-lamb",
+   "url": "https://www.saveur.com/recipes/lamb-birria-tatemada",
+   "title": "Lamb Birria Tatemada",
+   "by": "Paola Briseño González, Saveur",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1134.0,
+     "quote": "One 2½-lb. lamb shoulder roast"
+    },
+    "guajillo": {
+     "v": 4.0,
+     "quote": "4 dried guajillo chiles",
+     "per": 1.76
+    },
+    "cascabel": {
+     "v": 3.0,
+     "quote": "3 dried cascabel chiles",
+     "per": 1.32
+    },
+    "ancho": {
+     "v": 2.0,
+     "quote": "2 dried ancho chiles",
+     "per": 0.88
+    },
+    "garlic": {
+     "v": 4.0,
+     "quote": "4 garlic cloves",
+     "per": 1.76
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 small white onion",
+     "per": 0.44
+    },
+    "vinegar": {
+     "v": 15.984000000000002,
+     "quote": "⅓ cup apple cider vinegar",
+     "per": 7.05
+    },
+    "cumin": {
+     "v": 3.0,
+     "quote": "1 Tbsp. cumin seeds",
+     "per": 1.32
+    },
+    "oregano": {
+     "v": 3.0,
+     "quote": "1 Tbsp. dried oregano",
+     "per": 1.32
+    },
+    "clove": {
+     "v": 2.0,
+     "quote": "2 cloves",
+     "per": 0.88
+    },
+    "broth": {
+     "v": 120.0,
+     "quote": "2½ cups of water",
+     "per": 52.91
+    },
+    "oven": {
+     "v": 3.67,
+     "quote": "3–3½ hours. Uncover and continue baking until a dark crust forms on the meat, 20–30 minutes more"
+    },
+    "temp": {
+     "v": 325.0,
+     "quote": "preheat to 325°F"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "lamb",
+     "quote": "One 2½-lb. lamb shoulder roast"
+    },
+    "brown": {
+     "o": "last",
+     "quote": "Uncover and continue baking until a dark crust forms on the meat"
+    },
+    "where": {
+     "o": "oven",
+     "quote": "Cover and bake"
+    },
+    "toast": {
+     "o": "yes",
+     "quote": "toast the guajillo, cascabel, and ancho chiles until fragrant"
+    },
+    "serve": {
+     "o": "plain",
+     "quote": "trades the usual consommé for a rich adobo sauce"
+    },
+    "chiles": {
+     "o": "casc",
+     "quote": "3 dried cascabel chiles"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "none",
+     "quote": ""
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "⅓ cup apple cider vinegar"
+    },
+    "warm": {
+     "o": "clove",
+     "quote": "2 cloves"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "ginger": "One 2-in. piece fresh ginger"
+   }
+  },
+  {
+   "id": "foodxp",
+   "page": "foodxp",
+   "url": "https://thefoodxp.com/birria-de-chivo-estilo-jalisco-recipe/",
+   "title": "Birria de Chivo Estilo Jalisco",
+   "by": "The Food XP",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 2041.2,
+     "quote": "4½ pounds Goat Leg"
+    },
+    "ancho": {
+     "v": 3.0,
+     "quote": "3 Ancho Chile Peppers",
+     "per": 0.73
+    },
+    "garlic": {
+     "v": 4.0,
+     "quote": "2 Garlic cloves (peeled)",
+     "per": 0.98
+    },
+    "tomato": {
+     "v": 907.2,
+     "quote": "2 pounds Plum Tomatoes",
+     "per": 222.22
+    },
+    "vinegar": {
+     "v": 48.0,
+     "quote": "1 cup White Vinegar",
+     "per": 11.76
+    },
+    "clove": {
+     "v": 5.0,
+     "quote": "3 Whole Cloves … 2 Whole Cloves",
+     "per": 1.22
+    },
+    "broth": {
+     "v": 96.0,
+     "quote": "2 cups Water",
+     "per": 23.52
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "goat",
+     "quote": "4½ pounds Goat Leg"
+    },
+    "marinate": {
+     "o": "unclear",
+     "quote": "Now marinate your goat leg"
+    },
+    "where": {
+     "o": "oven",
+     "quote": "Once done, bake it in the oven"
+    },
+    "chiles": {
+     "o": "open",
+     "quote": ""
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "2 pounds Plum Tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "1 cup White Vinegar"
+    },
+    "warm": {
+     "o": "clove",
+     "quote": "3 Whole Cloves … 2 Whole Cloves"
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "ginger": "1 Ginger Root"
+   }
+  },
+  {
+   "id": "grupoanimal",
+   "page": "grupoanimal",
+   "url": "https://grupoanimal.mx/gastronomia/recetas/birria-de-res-estilo-jalisco-una-version-economica-y-delciosa",
+   "title": "Birria de res estilo Jalisco",
+   "by": "Grupo Animal",
+   "lang": "es",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1000.0,
+     "quote": "1 kg de carne de res"
+    },
+    "guajillo": {
+     "v": 5.0,
+     "quote": "5 chiles guajillo",
+     "per": 2.5
+    },
+    "garlic": {
+     "v": 5.0,
+     "quote": "5 dientes de ajo",
+     "per": 2.5
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 cebolla grande",
+     "per": 0.5
+    },
+    "vinegar": {
+     "v": 12.0,
+     "quote": "1/4 de taza de vinagre",
+     "per": 6.0
+    },
+    "cumin": {
+     "v": 3.0,
+     "quote": "1 cucharada de comino en polvo",
+     "per": 1.5
+    },
+    "oregano": {
+     "v": 2.0,
+     "quote": "2 cucharaditas de orégano",
+     "per": 1.0
+    },
+    "stove": {
+     "v": 4.0,
+     "quote": "Cocina durante 4 horas"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "1 kg de carne de res"
+    },
+    "marinate": {
+     "o": "short",
+     "quote": "Deja reposar durante 30 minutos"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "calienta a fuego bajo"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "2 tazas de caldillo de tomate"
+    },
+    "serve": {
+     "o": "either",
+     "quote": "servir la birria con su caldo caliente o escurrir la carne y hacer taquitos"
+    },
+    "chiles": {
+     "o": "g",
+     "quote": "5 chiles guajillo"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "1/4 de taza de vinagre"
+    },
+    "warm": {
+     "o": "none",
+     "quote": ""
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "animalcruda",
+   "page": "grupoanimal-cruda",
+   "url": "https://grupoanimal.mx/gastronomia/la-receta-magica-de-birria-de-res-y-quesabirrias-para-la-cruda",
+   "title": "Birria de res",
+   "by": "Azucena Pacheco, Animal Gourmet",
+   "lang": "es",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1000.0,
+     "quote": "1 kilo de carne de res"
+    },
+    "guajillo": {
+     "v": 2.0,
+     "quote": "2 chiles guajillo",
+     "per": 1.0
+    },
+    "ancho": {
+     "v": 2.0,
+     "quote": "2 chiles anchos",
+     "per": 1.0
+    },
+    "garlic": {
+     "v": 5.0,
+     "quote": "5 dientes de ajo grandes",
+     "per": 2.5
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 cebolla blanca",
+     "per": 0.5
+    },
+    "tomato": {
+     "v": 500.0,
+     "quote": "½ kilo de jitomate",
+     "per": 250.0
+    },
+    "vinegar": {
+     "v": 24.0,
+     "quote": "½ taza de vinagre blanco",
+     "per": 12.0
+    },
+    "cumin": {
+     "v": 1.5,
+     "quote": "½ cucharada de comino en polvo",
+     "per": 0.75
+    },
+    "oregano": {
+     "v": 1.0,
+     "quote": "1 cucharadita de orégano en polvo",
+     "per": 0.5
+    },
+    "clove": {
+     "v": 2.0,
+     "quote": "2 de clavos de olor",
+     "per": 1.0
+    },
+    "stove": {
+     "v": 4.0,
+     "quote": "cocinar durante 4 horas a fuego bajo"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "1 kilo de carne de res"
+    },
+    "marinate": {
+     "o": "short",
+     "quote": "Dejar reposar media hora"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "cocinar durante 4 horas a fuego bajo"
+    },
+    "serve": {
+     "o": "stew",
+     "quote": "Servir la birria de res con su caldo caliente"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "2 chiles guajillo · 2 chiles anchos"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "½ kilo de jitomate"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "½ taza de vinagre blanco"
+    },
+    "warm": {
+     "o": "clove",
+     "quote": "2 de clavos de olor"
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "excelsior",
+   "page": "excelsior",
+   "url": "https://www.excelsior.com.mx/recetas/como-hacer-birria-res-estilo-jalisco-receta-tradicional-llena-sabor",
+   "title": "Birria de res estilo Jalisco",
+   "by": "Excélsior",
+   "lang": "es",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1750.0,
+     "quote": "1.5–2 kg de carne de res"
+    },
+    "guajillo": {
+     "v": 5.0,
+     "quote": "5 chiles guajillo secos",
+     "per": 1.43
+    },
+    "ancho": {
+     "v": 4.0,
+     "quote": "4 chiles anchos secos",
+     "per": 1.14
+    },
+    "pasilla": {
+     "v": 3.0,
+     "quote": "3 chiles pasilla",
+     "per": 0.86
+    },
+    "garlic": {
+     "v": 5.0,
+     "quote": "5 dientes de ajo",
+     "per": 1.43
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 cebolla blanca grande",
+     "per": 0.29
+    },
+    "vinegar": {
+     "v": 12.0,
+     "quote": "¼ taza de vinagre blanco",
+     "per": 3.43
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 cucharadita de comino molido",
+     "per": 0.29
+    },
+    "oregano": {
+     "v": 1.0,
+     "quote": "1 cucharadita de orégano mexicano",
+     "per": 0.29
+    },
+    "cinnamon": {
+     "v": 0.5,
+     "quote": "½ cucharadita de canela molida",
+     "per": 0.14
+    },
+    "bay": {
+     "v": 2.5,
+     "quote": "Hojas de laurel (2–3 hojas)",
+     "per": 0.71
+    },
+    "stove": {
+     "v": 3.5,
+     "quote": "cocina a fuego lento durante 3–4 horas"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "1.5–2 kg de carne de res"
+    },
+    "marinate": {
+     "o": "long",
+     "quote": "Refrigera por al menos 4 horas o toda la noche"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "½ cucharadita de canela molida ½ cucharadita de clavo de olor molido"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "cocina a fuego lento durante 3–4 horas"
+    },
+    "strain": {
+     "o": "either",
+     "quote": "cuela la salsa si prefieres una textura más fina"
+    },
+    "serve": {
+     "o": "stew",
+     "quote": "Sirve la birria de res caliente con tortillas"
+    },
+    "chiles": {
+     "o": "gp",
+     "quote": "5 chiles guajillo secos · 3 chiles pasilla"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "none",
+     "quote": ""
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "¼ taza de vinagre blanco"
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "luznoticias",
+   "page": "luznoticias",
+   "url": "https://www.luznoticias.mx/2024-02-20/mexico/como-hacer-birria-de-res-ante-la-falta-de-carne-de-borrego/196234",
+   "title": "Birria de res estilo Jalisco",
+   "by": "Eduardo Osuna, Luz Noticias",
+   "lang": "es",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 3000.0,
+     "quote": "2 kg de carne de res sin grasa … 1 kg de costilla de res"
+    },
+    "guajillo": {
+     "v": 4.0,
+     "quote": "4 unidades de chile guajillo",
+     "per": 0.67
+    },
+    "pasilla": {
+     "v": 4.0,
+     "quote": "4 unidades de chile pasilla",
+     "per": 0.67
+    },
+    "garlic": {
+     "v": 6.0,
+     "quote": "2 dientes de ajo … 4 unidades de dientes de ajo",
+     "per": 1.0
+    },
+    "onion": {
+     "v": 2.0,
+     "quote": "1 cebolla blanca grande … 1 cebolla blanca",
+     "per": 0.33
+    },
+    "tomato": {
+     "v": 1250.0,
+     "quote": "10 jitomates",
+     "per": 208.33
+    },
+    "vinegar": {
+     "v": 12.0,
+     "quote": "1/4 de taza de vinagre",
+     "per": 2.0
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 cucharadita de cominos",
+     "per": 0.17
+    },
+    "clove": {
+     "v": 1.0,
+     "quote": "1 clavo de olor",
+     "per": 0.17
+    },
+    "oven": {
+     "v": 2.0,
+     "quote": "Hornea durante aproximadamente 2 horas"
+    },
+    "temp": {
+     "v": 390.0,
+     "quote": "2 horas a 200°C"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "2 kg de carne de res sin grasa"
+    },
+    "marinate": {
+     "o": "long",
+     "quote": "Deja marinar toda la noche en el refrigerador"
+    },
+    "where": {
+     "o": "oven",
+     "quote": "Hornea durante aproximadamente 2 horas"
+    },
+    "serve": {
+     "o": "stew",
+     "quote": "Sirve la birria caliente acompañada de cebolla, cilantro, limón"
+    },
+    "chiles": {
+     "o": "gp",
+     "quote": "4 unidades de chile guajillo · 4 unidades de chile pasilla"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "10 jitomates"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "1/4 de taza de vinagre"
+    },
+    "warm": {
+     "o": "clove",
+     "quote": "1 clavo de olor"
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "beer": "1 cerveza clara de 355 ml",
+    "bouillon": "4 unidades de cubos de consomé de pollo",
+    "avocado leaves": "Agrega hojas de aguacate"
+   }
+  },
+  {
+   "id": "directo",
+   "page": "directo",
+   "url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/como-hacer-tacos-birria-res-receta-mexicana-jugosa-adictiva-para-mojar",
+   "title": "Tacos de birria de res",
+   "by": "Directo al Paladar",
+   "lang": "es",
+   "copies": [],
+   "q": {
+    "garlic": {
+     "v": 4.0,
+     "quote": "4 Dientes de ajo"
+    },
+    "tomato": {
+     "v": 250.0,
+     "quote": "2 Tomate"
+    },
+    "vinegar": {
+     "v": 9.0,
+     "quote": "45ml Vinagre"
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1teaspoon Comino molido"
+    },
+    "cinnamon": {
+     "v": 1.0,
+     "quote": "1teaspoon Canela en polvo"
+    },
+    "arbol": {
+     "v": 1.0,
+     "quote": "1g Chile de árbol"
+    },
+    "stove": {
+     "v": 2.0,
+     "quote": "En olla normal suele tardar unas 2 horas"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "2 Ossobuco 400 Aguja de ternera"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "marca la carne en otra olla con un poco de aceite hasta que quede bien dorada"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "En olla normal suele tardar unas 2 horas"
+    },
+    "chiles": {
+     "o": "open",
+     "quote": "1g Chile ancho 2g Chile mulato 2g Chile pasilla"
+    },
+    "toast": {
+     "o": "yes",
+     "quote": "después tostarlos ligeramente en una sartén"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Yo recomiendo colarla después"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "se usa para dorar las tortillas"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "1g Chile de árbol"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "2 Tomate"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "45ml Vinagre"
+    },
+    "warm": {
+     "o": "cinnamon",
+     "quote": "1teaspoon Canela en polvo"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "meteored",
+   "page": "meteored",
+   "url": "https://www.meteored.mx/noticias/actualidad/que-lleva-una-buena-birria-receta-del-platillo-jalisciense-que-conquisto-al-mundo.html",
+   "title": "Birria jalisciense",
+   "by": "Meteored México",
+   "lang": "es",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1000.0,
+     "quote": "1 kilo de pierna o espaldilla de chivo"
+    },
+    "guajillo": {
+     "v": 3.0,
+     "quote": "3 chiles guajillos",
+     "per": 1.5
+    },
+    "ancho": {
+     "v": 2.0,
+     "quote": "2 chiles ancho",
+     "per": 1.0
+    },
+    "pasilla": {
+     "v": 2.0,
+     "quote": "2 chiles pasilla",
+     "per": 1.0
+    },
+    "garlic": {
+     "v": 3.0,
+     "quote": "2 dientes de ajo … Un diente de ajo",
+     "per": 1.5
+    },
+    "onion": {
+     "v": 0.75,
+     "quote": "1/2 cebolla … Un cuarto de cebolla",
+     "per": 0.38
+    },
+    "vinegar": {
+     "v": 24.0,
+     "quote": "1/2 taza de vinagre blanco",
+     "per": 12.0
+    },
+    "stove": {
+     "v": 3.0,
+     "quote": "En olla tradicional tardará aproximadamente tres horas"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "goat",
+     "quote": "1 kilo de pierna o espaldilla de chivo"
+    },
+    "marinate": {
+     "o": "long",
+     "quote": "Una noche antes … Untar todo el adobo en la carne"
+    },
+    "where": {
+     "o": "either",
+     "quote": "En olla express … Para olla de cocción lenta … En olla tradicional"
+    },
+    "hot": {
+     "o": "chip",
+     "quote": "1 chile morita"
+    },
+    "serve": {
+     "o": "either",
+     "quote": "formar los tacos; decorar con cebolla y cilantro"
+    },
+    "chiles": {
+     "o": "gp",
+     "quote": "3 chiles guajillos · 2 chiles pasilla"
+    },
+    "tom": {
+     "o": "none",
+     "quote": ""
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "1/2 taza de vinagre blanco"
+    },
+    "warm": {
+     "o": "none",
+     "quote": ""
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "mexdesconocido",
+   "page": "mexdesconocido",
+   "url": "https://www.mexicodesconocido.com.mx/la-birria.html",
+   "title": "Birria",
+   "by": "México Desconocido",
+   "lang": "es",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1250.0,
+     "quote": "1/2 kilo de carne maciza de chivo o ternera … 1/4 kilo de chamorro … 1/2 kilo de costilla"
+    },
+    "guajillo": {
+     "v": 5.0,
+     "quote": "5 chiles de árbol, 5 juajillo, 5 pasilla y 3 chiles anchos",
+     "per": 2.0
+    },
+    "ancho": {
+     "v": 3.0,
+     "quote": "5 chiles de árbol, 5 juajillo, 5 pasilla y 3 chiles anchos",
+     "per": 1.2
+    },
+    "pasilla": {
+     "v": 5.0,
+     "quote": "5 chiles de árbol, 5 juajillo, 5 pasilla y 3 chiles anchos",
+     "per": 2.0
+    },
+    "arbol": {
+     "v": 5.0,
+     "quote": "5 chiles de árbol, 5 juajillo, 5 pasilla y 3 chiles anchos",
+     "per": 2.0
+    },
+    "garlic": {
+     "v": 3.0,
+     "quote": "3 dientes de ajo",
+     "per": 1.2
+    },
+    "onion": {
+     "v": 2.0,
+     "quote": "2 cebollas",
+     "per": 0.8
+    },
+    "tomato": {
+     "v": 1000.0,
+     "quote": "1 kg de jitomate asado",
+     "per": 400.0
+    },
+    "vinegar": {
+     "v": 48.0,
+     "quote": "1 taza de vinagre",
+     "per": 19.2
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "either",
+     "quote": "carne maciza de chivo o ternera"
+    },
+    "marinate": {
+     "o": "long",
+     "quote": "se deja reposar de un día para otro"
+    },
+    "brown": {
+     "o": "last",
+     "quote": "métela en una charola al horno durante 10 minutos para que se dore"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "se pone a cocer la carne con el adobo y la mejorana hasta que esté blanda"
+    },
+    "toast": {
+     "o": "yes",
+     "quote": "todos secos tostados y sin semillas"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Se cuela y se añade sal al gusto"
+    },
+    "serve": {
+     "o": "either",
+     "quote": "La presentación es a gusto del comensal"
+    },
+    "chiles": {
+     "o": "gp",
+     "quote": "5 chiles de árbol, 5 juajillo, 5 pasilla y 3 chiles anchos"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "5 chiles de árbol, 5 juajillo, 5 pasilla y 3 chiles anchos"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "1 kg de jitomate asado"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "1 taza de vinagre"
+    },
+    "warm": {
+     "o": "none",
+     "quote": ""
+    }
+   },
+   "x": {
+    "ginger": "Jengibre",
+    "orange juice": "2 naranjas agrias"
+   }
+  },
+  {
+   "id": "ecured",
+   "page": "ecured",
+   "url": "https://www.ecured.cu/Birria",
+   "title": "Birria casera",
+   "by": "EcuRed",
+   "lang": "es",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 2000.0,
+     "quote": "2 kilos de carne de res para birria"
+    },
+    "guajillo": {
+     "v": 8.0,
+     "quote": "8 chiles guajillo",
+     "per": 2.0
+    },
+    "pasilla": {
+     "v": 8.0,
+     "quote": "8 chiles pasilla",
+     "per": 2.0
+    },
+    "garlic": {
+     "v": 2.0,
+     "quote": "2 dientes de ajo",
+     "per": 0.5
+    },
+    "onion": {
+     "v": 0.5,
+     "quote": "0.5 cebolla",
+     "per": 0.12
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 cucharadita de comino",
+     "per": 0.25
+    },
+    "oregano": {
+     "v": 3.0,
+     "quote": "1 cucharada de orégano",
+     "per": 0.75
+    },
+    "clove": {
+     "v": 1.0,
+     "quote": "1 clavo de olor",
+     "per": 0.25
+    },
+    "broth": {
+     "v": 609.0,
+     "quote": "tres litros de agua",
+     "per": 152.25
+    },
+    "stove": {
+     "v": 3.0,
+     "quote": "Cocinar a fuego medio durante tres horas"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "2 kilos de carne de res para birria"
+    },
+    "marinate": {
+     "o": "long",
+     "quote": "Marinar la carne en la salsa durante mínimo, cuatro horas"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Cocinar a fuego medio durante tres horas"
+    },
+    "serve": {
+     "o": "stew",
+     "quote": "Sirve con un poco de cebolla picada"
+    },
+    "chiles": {
+     "o": "gp",
+     "quote": "8 chiles guajillo · 8 chiles pasilla"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "none",
+     "quote": ""
+    },
+    "vin": {
+     "o": "no",
+     "quote": ""
+    },
+    "warm": {
+     "o": "clove",
+     "quote": "1 clavo de olor"
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "vice",
+   "page": "vice",
+   "url": "https://www.vice.com/es/article/birria/",
+   "title": "Birria",
+   "by": "Munchies, VICE",
+   "lang": "es",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 2000.0,
+     "quote": "2 kg de lobo de cordero"
+    },
+    "ancho": {
+     "v": 2.0,
+     "quote": "2 chiles anchos",
+     "per": 0.5
+    },
+    "pasilla": {
+     "v": 3.0,
+     "quote": "3 chiles pasilla",
+     "per": 0.75
+    },
+    "cascabel": {
+     "v": 4.0,
+     "quote": "4 chiles cascabel",
+     "per": 1.0
+    },
+    "garlic": {
+     "v": 5.0,
+     "quote": "5 dientes de ajo",
+     "per": 1.25
+    },
+    "tomato": {
+     "v": 500.0,
+     "quote": "1/2 kg de jitomates",
+     "per": 125.0
+    },
+    "vinegar": {
+     "v": 15.984000000000002,
+     "quote": "1/3 taza de vinagre de manzana",
+     "per": 4.0
+    },
+    "cumin": {
+     "v": 1.5,
+     "quote": "1/2 cda de semillas de comino",
+     "per": 0.38
+    },
+    "oregano": {
+     "v": 1.5,
+     "quote": "1/2 cda de orégano seco",
+     "per": 0.38
+    },
+    "clove": {
+     "v": 2.0,
+     "quote": "2 clavos",
+     "per": 0.5
+    },
+    "salt": {
+     "v": 4.5,
+     "quote": "1 cda de sal kosher … 1/2 cucharada de sal kosher",
+     "per": 1.12
+    },
+    "oven": {
+     "v": 4.5,
+     "quote": "aproximadamente de 4 a 5 horas"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "lamb",
+     "quote": "2 kg de lobo de cordero"
+    },
+    "marinate": {
+     "o": "long",
+     "quote": "colócala en el refrigerador para marinar"
+    },
+    "where": {
+     "o": "oven",
+     "quote": "Coloca la olla en el horno"
+    },
+    "toast": {
+     "o": "yes",
+     "quote": "Voltea los chiles hasta que estén fragantes"
+    },
+    "serve": {
+     "o": "stew",
+     "quote": "Sirve un montón de la carne con el caldo de birria en platos hondos"
+    },
+    "chiles": {
+     "o": "casc",
+     "quote": "4 chiles cascabel"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "1/2 kg de jitomates"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "1/3 taza de vinagre de manzana"
+    },
+    "warm": {
+     "o": "clove",
+     "quote": "2 clavos"
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "downshiftology",
+   "page": "downshiftology",
+   "url": "https://downshiftology.com/recipes/birria/",
+   "title": "Birria (Slow Cooker)",
+   "by": "Downshiftology",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1814.4,
+     "quote": "4 pounds beef chuck roast"
+    },
+    "guajillo": {
+     "v": 10.0,
+     "quote": "10 guajillo chiles",
+     "per": 2.76
+    },
+    "ancho": {
+     "v": 5.0,
+     "quote": "5 ancho chilies",
+     "per": 1.38
+    },
+    "arbol": {
+     "v": 3.0,
+     "quote": "3 arbol chilies",
+     "per": 0.83
+    },
+    "garlic": {
+     "v": 6.0,
+     "quote": "6 garlic cloves",
+     "per": 1.65
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 white onion",
+     "per": 0.28
+    },
+    "tomato": {
+     "v": 250.0,
+     "quote": "2 Roma tomatoes",
+     "per": 68.89
+    },
+    "vinegar": {
+     "v": 6.0,
+     "quote": "2 tablespoons apple cider vinegar",
+     "per": 1.65
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cumin",
+     "per": 0.28
+    },
+    "oregano": {
+     "v": 1.0,
+     "quote": "1 teaspoon dried Mexican oregano",
+     "per": 0.28
+    },
+    "cinnamon": {
+     "v": 0.5,
+     "quote": "½ teaspoon ground cinnamon",
+     "per": 0.14
+    },
+    "salt": {
+     "v": 2.0,
+     "quote": "2 teaspoons kosher salt",
+     "per": 0.55
+    },
+    "bay": {
+     "v": 3.0,
+     "quote": "3 bay leaves",
+     "per": 0.83
+    },
+    "broth": {
+     "v": 144.0,
+     "quote": "2 cups low-sodium beef broth … 1 cup of the remaining water",
+     "per": 39.68
+    },
+    "slow": {
+     "v": 8.5,
+     "quote": "Cook on low for 8 to 9 hours"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "4 pounds beef chuck roast"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "½ teaspoon ground cloves ½ teaspoon ground cinnamon"
+    },
+    "where": {
+     "o": "slow",
+     "quote": "Cook on low for 8 to 9 hours"
+    },
+    "serve": {
+     "o": "stew",
+     "quote": "transfer to bowls with the consommé for a traditional birria stew"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "10 guajillo chiles · 5 ancho chilies"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "3 arbol chilies"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "2 Roma tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "2 tablespoons apple cider vinegar"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "ginger": "¼ teaspoon ground ginger"
+   }
+  },
+  {
+   "id": "patijinich",
+   "page": "patijinich",
+   "url": "https://patijinich.com/jalisco-style-birria/",
+   "title": "Jalisco-style Birria",
+   "by": "Pati Jinich",
+   "lang": "en",
+   "copies": [
+    "https://www.sbs.com.au/food/recipe/jalisco-style-birria-slow-cooked-lamb/ntgl6gk7s"
+   ],
+   "q": {
+    "meat": {
+     "v": 2041.2,
+     "quote": "4 to 5 pounds bone-in lamb shoulder"
+    },
+    "ancho": {
+     "v": 4.0,
+     "quote": "4 dried ancho chiles",
+     "per": 0.98
+    },
+    "guajillo": {
+     "v": 4.0,
+     "quote": "4 dried guajillo chiles",
+     "per": 0.98
+    },
+    "cascabel": {
+     "v": 4.0,
+     "quote": "4 dried cascabel chiles",
+     "per": 0.98
+    },
+    "garlic": {
+     "v": 6.0,
+     "quote": "6 garlic cloves",
+     "per": 1.47
+    },
+    "vinegar": {
+     "v": 15.984000000000002,
+     "quote": "⅓ cup white distilled vinegar",
+     "per": 3.92
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon cumin seeds",
+     "per": 0.24
+    },
+    "oregano": {
+     "v": 3.0,
+     "quote": "1 tablespoon dried oregano",
+     "per": 0.73
+    },
+    "clove": {
+     "v": 4.0,
+     "quote": "4 whole cloves",
+     "per": 0.98
+    },
+    "salt": {
+     "v": 4.0,
+     "quote": "4 teaspoons kosher salt",
+     "per": 0.98
+    },
+    "broth": {
+     "v": 192.0,
+     "quote": "cover with 4 cups of water",
+     "per": 47.03
+    },
+    "oven": {
+     "v": 3.33,
+     "quote": "roast in the oven for 2½ to 3 hours. Uncover and continue roasting for another 35 minutes"
+    },
+    "temp": {
+     "v": 375.0,
+     "quote": "Preheat the oven to 375℉"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "lamb",
+     "quote": "4 to 5 pounds bone-in lamb shoulder"
+    },
+    "marinate": {
+     "o": "long",
+     "quote": "anywhere from 24 to 48 hours"
+    },
+    "brown": {
+     "o": "last",
+     "quote": "Uncover and continue roasting for another 35 minutes"
+    },
+    "where": {
+     "o": "oven",
+     "quote": "roast in the oven for 2½ to 3 hours"
+    },
+    "hot": {
+     "o": "chip",
+     "quote": "3 dried morita chipotle chiles"
+    },
+    "toast": {
+     "o": "yes",
+     "quote": "Toast the dried chiles for a minute per side"
+    },
+    "serve": {
+     "o": "either",
+     "quote": "you have many choices"
+    },
+    "chiles": {
+     "o": "casc",
+     "quote": "4 dried cascabel chiles"
+    },
+    "tom": {
+     "o": "none",
+     "quote": ""
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "⅓ cup white distilled vinegar"
+    },
+    "warm": {
+     "o": "clove",
+     "quote": "4 whole cloves"
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "sbsgoat",
+   "page": "sbs-goat",
+   "url": "https://www.sbs.com.au/food/recipe/slow-cooked-goat-birria/bxtt1qbuy",
+   "title": "Slow-cooked goat (birria)",
+   "by": "SBS Food",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 6000.0,
+     "quote": "6 kg goat pieces, bone in"
+    },
+    "guajillo": {
+     "v": 10.0,
+     "quote": "10 guajillo chillies",
+     "per": 0.83
+    },
+    "garlic": {
+     "v": 3.0,
+     "quote": "2 garlic cloves … 1 garlic clove",
+     "per": 0.25
+    },
+    "tomato": {
+     "v": 1500.0,
+     "quote": "12 tomatoes",
+     "per": 125.0
+    },
+    "vinegar": {
+     "v": 2.0,
+     "quote": "2 tsp white vinegar",
+     "per": 0.17
+    },
+    "cumin": {
+     "v": 3.0,
+     "quote": "2 tsp cumin seeds … 1 tsp cumin seeds",
+     "per": 0.25
+    },
+    "oregano": {
+     "v": 3.0,
+     "quote": "2 tsp Mexican oregano … 1 tsp Mexican oregano",
+     "per": 0.25
+    },
+    "clove": {
+     "v": 7.0,
+     "quote": "4 cloves … 3 cloves",
+     "per": 0.58
+    },
+    "salt": {
+     "v": 5.0,
+     "quote": "4–6 tsp salt",
+     "per": 0.42
+    },
+    "bay": {
+     "v": 3.0,
+     "quote": "2 Mexican bay leaves … 1 Mexican bay leaf",
+     "per": 0.25
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "goat",
+     "quote": "6 kg goat pieces, bone in"
+    },
+    "brown": {
+     "o": "last",
+     "quote": "Bake the goat, uncovered, for 1–2 hours or until coloured"
+    },
+    "where": {
+     "o": "steam",
+     "quote": "Cook for 18–20 hours without removing the lid"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Pass the mixture through a fine sieve"
+    },
+    "serve": {
+     "o": "stew",
+     "quote": "Ladle the broth over the meat"
+    },
+    "chiles": {
+     "o": "g",
+     "quote": "10 guajillo chillies"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "12 tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "2 tsp white vinegar"
+    },
+    "warm": {
+     "o": "clove",
+     "quote": "4 cloves … 3 cloves"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "honestfood",
+   "page": "honestfood",
+   "url": "https://honest-food.net/?p=34899",
+   "title": "Jalisco Style Birria",
+   "by": "Hank Shaw, Hunter Angler Gardener Cook",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1814.4,
+     "quote": "4 pounds shoulder or neck roast"
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 white onion",
+     "per": 0.28
+    },
+    "tomato": {
+     "v": 907.2,
+     "quote": "2 pounds Roma tomatoes",
+     "per": 250.0
+    },
+    "vinegar": {
+     "v": 12.0,
+     "quote": "1/4 cup pineapple or cider vinegar",
+     "per": 3.31
+    },
+    "cumin": {
+     "v": 2.0,
+     "quote": "2 teaspoons cumin seeds",
+     "per": 0.55
+    },
+    "oregano": {
+     "v": 3.0,
+     "quote": "1 tablespoon dried Mexican oregano",
+     "per": 0.83
+    },
+    "clove": {
+     "v": 5.0,
+     "quote": "4 to 6 whole cloves",
+     "per": 1.38
+    },
+    "salt": {
+     "v": 3.0,
+     "quote": "1 tablespoon salt",
+     "per": 0.83
+    },
+    "bay": {
+     "v": 3.0,
+     "quote": "3 bay leaves",
+     "per": 0.83
+    },
+    "oven": {
+     "v": 4.0,
+     "quote": "Let it cook for at least 4 hours before checking"
+    },
+    "temp": {
+     "v": 275.0,
+     "quote": "preheat the oven to 275°F"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "either",
+     "quote": "4 pounds shoulder or neck roast"
+    },
+    "marinate": {
+     "o": "long",
+     "quote": "let it sit overnight, or at the very least an hour"
+    },
+    "where": {
+     "o": "oven",
+     "quote": "put the pot in the oven"
+    },
+    "chiles": {
+     "o": "either",
+     "quote": "12 guajillo or ancho chiles"
+    },
+    "serve": {
+     "o": "either",
+     "quote": "Let them make their own tacos as they wish"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "2 pounds Roma tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "1/4 cup pineapple or cider vinegar"
+    },
+    "warm": {
+     "o": "clove",
+     "quote": "4 to 6 whole cloves"
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "beer": "1 cup Mexican beer",
+    "banana leaf": "Banana leaves"
+   }
+  },
+  {
+   "id": "nopalito",
+   "page": "nopalito",
+   "url": "https://preview-prod.w.sfchronicle.com/home/article/Recipe-Nopalito-s-Birria-Al-Res-11176496.php",
+   "title": "Nopalito's Birria al Res",
+   "by": "Gonzalo Guzmán, San Francisco Chronicle",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 3628.8,
+     "quote": "8 pounds beef short ribs"
+    },
+    "ancho": {
+     "v": 22.0,
+     "quote": "22 dried ancho chiles",
+     "per": 3.03
+    },
+    "cascabel": {
+     "v": 18.0,
+     "quote": "18 dried cascabel chiles",
+     "per": 2.48
+    },
+    "garlic": {
+     "v": 17.0,
+     "quote": "8 cloves garlic … 6 cloves garlic … 3 cloves garlic",
+     "per": 2.34
+    },
+    "onion": {
+     "v": 0.5,
+     "quote": "½ medium white onion",
+     "per": 0.07
+    },
+    "tomato": {
+     "v": 1814.4,
+     "quote": "8 cups (64 ounces) canned diced tomatoes",
+     "per": 250.0
+    },
+    "vinegar": {
+     "v": 12.0,
+     "quote": "¼ cup white vinegar",
+     "per": 1.65
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cumin",
+     "per": 0.14
+    },
+    "oregano": {
+     "v": 4.5,
+     "quote": "1 tablespoon plus 1½ teaspoons dried oregano",
+     "per": 0.62
+    },
+    "bay": {
+     "v": 10.0,
+     "quote": "7 bay leaves … 3 bay leaves",
+     "per": 1.38
+    },
+    "oven": {
+     "v": 3.0,
+     "quote": "Cook until very tender, about 3 hours"
+    },
+    "temp": {
+     "v": 325.0,
+     "quote": "preheat the oven to 325 degrees"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "8 pounds beef short ribs"
+    },
+    "marinate": {
+     "o": "long",
+     "quote": "let it rest in the refrigerator overnight"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "the meat is golden brown on all sides"
+    },
+    "warm": {
+     "o": "clove",
+     "quote": "2 teaspoons whole cloves"
+    },
+    "where": {
+     "o": "oven",
+     "quote": "transfer to the oven"
+    },
+    "serve": {
+     "o": "stew",
+     "quote": "add the meat to the sauce"
+    },
+    "chiles": {
+     "o": "casc",
+     "quote": "18 dried cascabel chiles"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "8 cups (64 ounces) canned diced tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "¼ cup white vinegar"
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "ginger": "1½ teaspoons ground ginger",
+    "beer": "1 cup dark Mexican beer",
+    "banana leaf": "1 large banana leaf (optional)"
+   }
+  },
+  {
+   "id": "cookscountry",
+   "page": "cookscountry",
+   "url": "https://www.wgbh.org/lifestyle/food/recipes/2025-07-18/quesabirria-tacos-from-cooks-country",
+   "title": "Quesabirria Tacos",
+   "by": "Cook's Country",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1587.6000000000001,
+     "quote": "3½ pounds boneless beef chuck roast or short ribs"
+    },
+    "guajillo": {
+     "v": 6.0,
+     "quote": "About 6 dried guajillo chiles",
+     "per": 1.89
+    },
+    "garlic": {
+     "v": 8.0,
+     "quote": "8 garlic cloves",
+     "per": 2.52
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 onion, quartered",
+     "per": 0.31
+    },
+    "oregano": {
+     "v": 3.0,
+     "quote": "1 tablespoon Mexican oregano",
+     "per": 0.94
+    },
+    "cinnamon": {
+     "v": 0.5,
+     "quote": "½ teaspoon ground cinnamon",
+     "per": 0.16
+    },
+    "salt": {
+     "v": 4.0,
+     "quote": "4 teaspoons table salt",
+     "per": 1.26
+    },
+    "bay": {
+     "v": 4.0,
+     "quote": "4 bay leaves",
+     "per": 1.26
+    },
+    "broth": {
+     "v": 384.0,
+     "quote": "2 quarts water",
+     "per": 120.94
+    },
+    "stove": {
+     "v": 2.5,
+     "quote": "simmer until meat is tender, about 2½ hours"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "3½ pounds boneless beef chuck roast or short ribs"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "simmer until meat is tender"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Strain processed broth through fine-mesh strainer"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "Drag 1 side of 3 tortillas through reserved birria fat"
+    },
+    "chiles": {
+     "o": "g",
+     "quote": "About 6 dried guajillo chiles"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "none",
+     "quote": ""
+    },
+    "vin": {
+     "o": "no",
+     "quote": ""
+    },
+    "warm": {
+     "o": "cinnamon",
+     "quote": "½ teaspoon ground cinnamon"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "foodrepublic",
+   "page": "foodrepublic",
+   "url": "https://www.foodrepublic.com/1354031/saucy-birria-tacos-recipe/",
+   "title": "Saucy Birria Tacos",
+   "by": "Food Republic",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1587.6000000000001,
+     "quote": "1 ½ pounds beef chuck roast … 2 pounds beef short ribs"
+    },
+    "guajillo": {
+     "v": 4.0,
+     "quote": "4 dried guajillo chiles",
+     "per": 1.26
+    },
+    "garlic": {
+     "v": 4.0,
+     "quote": "4 cloves of garlic",
+     "per": 1.26
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 medium yellow onion",
+     "per": 0.31
+    },
+    "vinegar": {
+     "v": 12.0,
+     "quote": "¼ cup apple cider vinegar",
+     "per": 3.78
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon cumin",
+     "per": 0.31
+    },
+    "oregano": {
+     "v": 2.0,
+     "quote": "2 teaspoons Mexican oregano",
+     "per": 0.63
+    },
+    "salt": {
+     "v": 3.0,
+     "quote": "1 tablespoon kosher salt",
+     "per": 0.94
+    },
+    "bay": {
+     "v": 2.0,
+     "quote": "2 bay leaves",
+     "per": 0.63
+    },
+    "broth": {
+     "v": 192.0,
+     "quote": "1 (32-ounce) carton beef stock",
+     "per": 60.47
+    },
+    "oven": {
+     "v": 3.0,
+     "quote": "cook for 3 hours, until the meat is tender"
+    },
+    "temp": {
+     "v": 300.0,
+     "quote": "Preheat oven to 300 F"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "1 ½ pounds beef chuck roast"
+    },
+    "marinate": {
+     "o": "long",
+     "quote": "refrigerate for a minimum of 4 hours, or ideally overnight"
+    },
+    "warm": {
+     "o": "cinnamon",
+     "quote": "2 cinnamon sticks"
+    },
+    "where": {
+     "o": "oven",
+     "quote": "Transfer to the oven"
+    },
+    "hot": {
+     "o": "chip",
+     "quote": "chipotle peppers in adobo sauce"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "½ cup crushed tomatoes"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "Dip a tortilla into the broth and add to the skillet"
+    },
+    "chiles": {
+     "o": "g",
+     "quote": "4 dried guajillo chiles"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "¼ cup apple cider vinegar"
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "wellseasoned",
+   "page": "wellseasoned",
+   "url": "https://www.wellseasonedstudio.com/crispy-cheesy-quesabirria-tacos/",
+   "title": "Crispy & Cheesy Quesabirria Tacos",
+   "by": "Well Seasoned Studio",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 2494.8,
+     "quote": "3 lbs boneless beef chuck roast … 2-3 lbs bone-in beef short ribs"
+    },
+    "guajillo": {
+     "v": 8.0,
+     "quote": "8 dried guajillo chili peppers",
+     "per": 1.6
+    },
+    "ancho": {
+     "v": 4.0,
+     "quote": "4 dried ancho chili pepper",
+     "per": 0.8
+    },
+    "arbol": {
+     "v": 4.0,
+     "quote": "4 dried chile de Arbol",
+     "per": 0.8
+    },
+    "garlic": {
+     "v": 6.0,
+     "quote": "6 cloves garlic",
+     "per": 1.2
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 large white onion",
+     "per": 0.2
+    },
+    "tomato": {
+     "v": 250.0,
+     "quote": "2 large tomatoes",
+     "per": 50.1
+    },
+    "vinegar": {
+     "v": 6.0,
+     "quote": "2 Tbsp apple cider vinegar",
+     "per": 1.2
+    },
+    "cumin": {
+     "v": 3.0,
+     "quote": "1 Tbsp cumin seeds",
+     "per": 0.6
+    },
+    "oregano": {
+     "v": 3.0,
+     "quote": "1 Tbsp dried Mexican oregano",
+     "per": 0.6
+    },
+    "bay": {
+     "v": 3.0,
+     "quote": "3 dried bay leaves",
+     "per": 0.6
+    },
+    "broth": {
+     "v": 192.0,
+     "quote": "4 cups beef broth",
+     "per": 38.48
+    },
+    "stove": {
+     "v": 4.0,
+     "quote": "simmer for 4 hours, or until the meat is very tender"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "3 lbs boneless beef chuck roast"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "Sear the meat on all sides"
+    },
+    "warm": {
+     "o": "cinnamon",
+     "quote": "1 cinnamon stick"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "simmer for 4 hours"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "strain through a fine mesh sieve"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "Dip a corn tortilla into the braising liquid"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "8 dried guajillo chili peppers · 4 dried ancho chili pepper"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "4 dried chile de Arbol"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "2 large tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "2 Tbsp apple cider vinegar"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "cookierookie",
+   "page": "cookierookie",
+   "url": "https://www.thecookierookie.com/birria-tacos/",
+   "title": "Birria Tacos",
+   "by": "The Cookie Rookie",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 2041.2,
+     "quote": "3 lbs. chuck roast … 1 ½ lbs. bone-in short ribs"
+    },
+    "guajillo": {
+     "v": 6.0,
+     "quote": "6 dried guajillo chiles",
+     "per": 1.47
+    },
+    "ancho": {
+     "v": 4.0,
+     "quote": "4 dried ancho chiles",
+     "per": 0.98
+    },
+    "garlic": {
+     "v": 8.0,
+     "quote": "8 cloves garlic",
+     "per": 1.96
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 white onion",
+     "per": 0.24
+    },
+    "tomato": {
+     "v": 375.0,
+     "quote": "3 vine tomatoes",
+     "per": 91.86
+    },
+    "vinegar": {
+     "v": 12.0,
+     "quote": "¼ cup apple cider vinegar",
+     "per": 2.94
+    },
+    "cumin": {
+     "v": 2.0,
+     "quote": "2 tsp ground cumin",
+     "per": 0.49
+    },
+    "oregano": {
+     "v": 2.0,
+     "quote": "2 tsp dried oregano",
+     "per": 0.49
+    },
+    "broth": {
+     "v": 192.0,
+     "quote": "4 cups low-sodium beef broth",
+     "per": 47.03
+    },
+    "stove": {
+     "v": 3.5,
+     "quote": "cook for at least 3-4 hours"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "3 lbs. chuck roast"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "sear the roast on all sides"
+    },
+    "warm": {
+     "o": "cinnamon",
+     "quote": "1 cinnamon stick"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "reduce heat to medium-low, and cook for at least 3-4 hours"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "dip the tortilla in the reserved liquid"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "6 dried guajillo chiles · 4 dried ancho chiles"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "3 vine tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "¼ cup apple cider vinegar"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "orange juice": "½ cup orange juice"
+   }
+  },
+  {
+   "id": "iheartnaptime",
+   "page": "iheartnaptime",
+   "url": "https://www.iheartnaptime.net/?p=215259",
+   "title": "Birria Tacos",
+   "by": "I Heart Naptime",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1360.8000000000002,
+     "quote": "2 pounds chuck roast … 1 pounds bone-in short ribs"
+    },
+    "guajillo": {
+     "v": 4.0,
+     "quote": "4 dried guajillo chiles",
+     "per": 1.47
+    },
+    "onion": {
+     "v": 0.5,
+     "quote": "1/2 large white onion",
+     "per": 0.18
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cumin",
+     "per": 0.37
+    },
+    "oregano": {
+     "v": 0.5,
+     "quote": "1/2 teaspoon dried oregano",
+     "per": 0.18
+    },
+    "salt": {
+     "v": 1.0,
+     "quote": "1 teaspoon Kosher salt",
+     "per": 0.37
+    },
+    "bay": {
+     "v": 3.0,
+     "quote": "3 bay leaves",
+     "per": 1.1
+    },
+    "broth": {
+     "v": 240.0,
+     "quote": "5 cups hot water",
+     "per": 88.18
+    },
+    "stove": {
+     "v": 3.5,
+     "quote": "simmer 30 minutes … for 3 hours, or until the beef is tender"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "2 pounds chuck roast"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Cover and simmer"
+    },
+    "strain": {
+     "o": "either",
+     "quote": "Strain the pepper mixture if any peel remains"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "Dip 1 tortilla into the skimmed broth"
+    },
+    "chiles": {
+     "o": "g",
+     "quote": "4 dried guajillo chiles"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "none",
+     "quote": ""
+    },
+    "vin": {
+     "o": "no",
+     "quote": ""
+    },
+    "warm": {
+     "o": "none",
+     "quote": ""
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "brown": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "bouillon": "1 1/2 Tablespoons chicken bouillon"
+   }
+  },
+  {
+   "id": "nasheats",
+   "page": "nasheats",
+   "url": "https://houseofnasheats.com/?p=109757",
+   "title": "Beef Birria Tacos",
+   "by": "House of Nash Eats",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 2948.4,
+     "quote": "4-5 pounds chuck roast … 2 pounds bone-in beef short ribs"
+    },
+    "guajillo": {
+     "v": 8.0,
+     "quote": "8 dried guajillo chilis",
+     "per": 1.36
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 large white onion",
+     "per": 0.17
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cumin",
+     "per": 0.17
+    },
+    "oregano": {
+     "v": 2.0,
+     "quote": "2 teaspoons Mexican oregano",
+     "per": 0.34
+    },
+    "salt": {
+     "v": 2.0,
+     "quote": "2 teaspoons coarse kosher salt",
+     "per": 0.34
+    },
+    "bay": {
+     "v": 3.0,
+     "quote": "3 bay leaves",
+     "per": 0.51
+    },
+    "broth": {
+     "v": 384.0,
+     "quote": "8 cups beef broth",
+     "per": 65.12
+    },
+    "stove": {
+     "v": 3.5,
+     "quote": "cook for 30 minutes … Cover and simmer for 3 hours"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "4-5 pounds chuck roast"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "sear the meat in the hot oil on all sides"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Cover and simmer for 3 hours"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Strain and press through a fine mesh sieve"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "Dip each corn tortilla into the reserved grease"
+    },
+    "chiles": {
+     "o": "g",
+     "quote": "8 dried guajillo chilis"
+    },
+    "hot": {
+     "o": "no",
+     "quote": ""
+    },
+    "tom": {
+     "o": "none",
+     "quote": ""
+    },
+    "vin": {
+     "o": "no",
+     "quote": ""
+    },
+    "warm": {
+     "o": "none",
+     "quote": ""
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "platings",
+   "page": "platings",
+   "url": "https://www.platingsandpairings.com/?p=49871",
+   "title": "Birria de Borrego",
+   "by": "Platings & Pairings",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 907.2,
+     "quote": "2 pounds leg of lamb"
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 large onion",
+     "per": 0.55
+    },
+    "cumin": {
+     "v": 2.0,
+     "quote": "2 teaspoons cumin",
+     "per": 1.1
+    },
+    "oregano": {
+     "v": 2.0,
+     "quote": "2 teaspoons oregano",
+     "per": 1.1
+    },
+    "broth": {
+     "v": 168.0,
+     "quote": "2 cups beef stock … 12 ounces light beer",
+     "per": 92.59
+    },
+    "stove": {
+     "v": 2.92,
+     "quote": "Cover and cook for 2 1/2 hours … additional 20-30 minutes"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "lamb",
+     "quote": "2 pounds leg of lamb"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "Add half the lamb and brown"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "Cover and cook for 2 1/2 hours"
+    },
+    "chiles": {
+     "o": "open",
+     "quote": "2 chipotles in adobo sauce"
+    },
+    "hot": {
+     "o": "chip",
+     "quote": "2 chipotles in adobo sauce"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "2 Tablespoons tomato paste"
+    },
+    "serve": {
+     "o": "stew",
+     "quote": "Serve with rice, red onions, cilantro"
+    },
+    "vin": {
+     "o": "no",
+     "quote": ""
+    },
+    "warm": {
+     "o": "none",
+     "quote": ""
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    },
+    "strain": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "beer": "12 ounces light beer"
+   }
+  },
+  {
+   "id": "cozymeal",
+   "page": "cozymeal",
+   "url": "https://cozymeal.com/recipes/r/quesabirria-tacos",
+   "title": "Quesabirria Tacos",
+   "by": "Cozymeal",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 1814.4,
+     "quote": "3 lb beef chuck roast … 1 lb short ribs"
+    },
+    "guajillo": {
+     "v": 4.0,
+     "quote": "4 dried guajillo chiles",
+     "per": 1.1
+    },
+    "ancho": {
+     "v": 3.0,
+     "quote": "3 dried ancho chiles",
+     "per": 0.83
+    },
+    "arbol": {
+     "v": 2.0,
+     "quote": "2 dried arbol chiles",
+     "per": 0.55
+    },
+    "garlic": {
+     "v": 6.0,
+     "quote": "6 garlic cloves",
+     "per": 1.65
+    },
+    "onion": {
+     "v": 1.0,
+     "quote": "1 large yellow onion",
+     "per": 0.28
+    },
+    "tomato": {
+     "v": 425.25,
+     "quote": "15 oz can of crushed tomatoes",
+     "per": 117.19
+    },
+    "vinegar": {
+     "v": 6.0,
+     "quote": "2 tbsp apple cider vinegar",
+     "per": 1.65
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 tsp ground cumin",
+     "per": 0.28
+    },
+    "oregano": {
+     "v": 3.0,
+     "quote": "1 tbsp dried oregano",
+     "per": 0.83
+    },
+    "bay": {
+     "v": 2.0,
+     "quote": "2 bay leaves",
+     "per": 0.55
+    },
+    "broth": {
+     "v": 240.0,
+     "quote": "5 cup(s) low-sodium beef broth",
+     "per": 66.14
+    },
+    "temp": {
+     "v": 325.0,
+     "quote": "Preheat the oven to 325"
+    },
+    "oven": {
+     "v": 1.25,
+     "quote": "Cook until the beef is tender, cooked through and the sauce has thickened, about 1-1½ hours"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "3 lb beef chuck roast"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "searing all sides until golden brown"
+    },
+    "where": {
+     "o": "oven",
+     "quote": "transfer the pot into the oven"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Use a large fine-mesh strainer"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "Dip a corn tortilla"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "4 dried guajillo chiles · 3 dried ancho chiles"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "2 dried arbol chiles"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "15 oz can of crushed tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "2 tbsp apple cider vinegar"
+    },
+    "warm": {
+     "o": "none",
+     "quote": ""
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "isabeleats",
+   "page": "isabeleats",
+   "url": "https://www.isabeleats.com/birria-tacos/",
+   "title": "Beef Birria Tacos",
+   "by": "Isabel Eats",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "meat": {
+     "v": 2041.2,
+     "quote": "4 to 5 pounds chuck roast"
+    },
+    "guajillo": {
+     "v": 12.0,
+     "quote": "12 guajillo chiles",
+     "per": 2.94
+    },
+    "ancho": {
+     "v": 5.0,
+     "quote": "5 ancho chiles",
+     "per": 1.22
+    },
+    "arbol": {
+     "v": 5.0,
+     "quote": "5 árbol chiles",
+     "per": 1.22
+    },
+    "garlic": {
+     "v": 5.0,
+     "quote": "5 cloves garlic",
+     "per": 1.22
+    },
+    "onion": {
+     "v": 0.5,
+     "quote": "½ medium yellow onion",
+     "per": 0.12
+    },
+    "tomato": {
+     "v": 250.0,
+     "quote": "2 large Roma tomatoes",
+     "per": 61.24
+    },
+    "vinegar": {
+     "v": 12.0,
+     "quote": "¼ cup distilled white vinegar",
+     "per": 2.94
+    },
+    "cumin": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cumin",
+     "per": 0.24
+    },
+    "oregano": {
+     "v": 1.0,
+     "quote": "1 teaspoon dried Mexican oregano",
+     "per": 0.24
+    },
+    "bay": {
+     "v": 3.0,
+     "quote": "3 bay leaves",
+     "per": 0.73
+    },
+    "broth": {
+     "v": 144.0,
+     "quote": "1 cup of the chile-soaked cooking water … 2 cups beef broth",
+     "per": 35.27
+    },
+    "stove": {
+     "v": 3.25,
+     "quote": "simmer for 3 to 3 ½ hours"
+    }
+   },
+   "c": {
+    "meat": {
+     "o": "beef",
+     "quote": "4 to 5 pounds chuck roast"
+    },
+    "brown": {
+     "o": "first",
+     "quote": "sear on all sides until browned"
+    },
+    "warm": {
+     "o": "both",
+     "quote": "1 4-inch Mexican cinnamon stick … ½ teaspoon ground cloves"
+    },
+    "where": {
+     "o": "stove",
+     "quote": "cover, and simmer for 3 to 3 ½ hours"
+    },
+    "strain": {
+     "o": "yes",
+     "quote": "Strain the blended sauce through a fine mesh strainer"
+    },
+    "serve": {
+     "o": "tacos",
+     "quote": "This is the oil you'll use to fry the tortillas"
+    },
+    "chiles": {
+     "o": "ga",
+     "quote": "12 guajillo chiles · 5 ancho chiles"
+    },
+    "hot": {
+     "o": "arbol",
+     "quote": "5 árbol chiles"
+    },
+    "tom": {
+     "o": "tomato",
+     "quote": "2 large Roma tomatoes"
+    },
+    "vin": {
+     "o": "yes",
+     "quote": "¼ cup distilled white vinegar"
+    },
+    "marinate": {
+     "o": "no",
+     "quote": ""
+    },
+    "toast": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  }
+ ],
+ "typical": {
+  "guajillo": {
+   "low": 1.1,
+   "mid": 1.5,
+   "high": 2.0,
+   "n": 23
+  },
+  "ancho": {
+   "low": 0.81,
+   "mid": 0.98,
+   "high": 1.21,
+   "n": 17
+  },
+  "arbol": {
+   "low": 0.73,
+   "mid": 0.81,
+   "high": 1.42,
+   "n": 6
+  },
+  "garlic": {
+   "low": 1.2,
+   "mid": 1.5,
+   "high": 1.96,
+   "n": 23
+  },
+  "onion": {
+   "low": 0.2,
+   "mid": 0.29,
+   "high": 0.38,
+   "n": 24
+  },
+  "tomato": {
+   "low": 86.12,
+   "mid": 125.0,
+   "high": 250.0,
+   "n": 14
+  },
+  "vinegar": {
+   "low": 1.82,
+   "mid": 3.78,
+   "high": 7.3,
+   "n": 21
+  },
+  "cumin": {
+   "low": 0.24,
+   "mid": 0.29,
+   "high": 0.55,
+   "n": 23
+  },
+  "oregano": {
+   "low": 0.28,
+   "mid": 0.61,
+   "high": 0.83,
+   "n": 24
+  },
+  "cinnamon": {
+   "low": 0.14,
+   "mid": 0.16,
+   "high": 0.24,
+   "n": 5
+  },
+  "salt": {
+   "low": 0.42,
+   "mid": 0.83,
+   "high": 0.98,
+   "n": 11
+  },
+  "broth": {
+   "low": 42.99,
+   "mid": 60.47,
+   "high": 89.28,
+   "n": 18
+  },
+  "stove": {
+   "low": 2.71,
+   "mid": 3.25,
+   "high": 3.5,
+   "n": 17
+  },
+  "bay": {
+   "low": 0.54,
+   "mid": 0.72,
+   "high": 0.9,
+   "n": 14
+  },
+  "slow": {
+   "low": 8.5,
+   "mid": 8.75,
+   "high": 9.0,
+   "n": 2
+  },
+  "cascabel": {
+   "low": 0.98,
+   "mid": 1.16,
+   "high": 2.19,
+   "n": 4
+  },
+  "clove": {
+   "low": 0.38,
+   "mid": 0.88,
+   "high": 1.11,
+   "n": 9
+  },
+  "oven": {
+   "low": 2.25,
+   "mid": 3.17,
+   "high": 3.92,
+   "n": 8
+  },
+  "temp": {
+   "low": 300.0,
+   "mid": 325.0,
+   "high": 375.0,
+   "n": 7
+  },
+  "pasilla": {
+   "low": 0.73,
+   "mid": 0.93,
+   "high": 2.0,
+   "n": 6
+  },
+  "guajillo@ga": {
+   "low": 1.29,
+   "mid": 1.6,
+   "high": 2.48,
+   "n": 9
+  },
+  "guajillo@gp": {
+   "low": 1.05,
+   "mid": 1.5,
+   "high": 2.0,
+   "n": 5
+  },
+  "guajillo@casc": {
+   "low": 0.98,
+   "mid": 1.37,
+   "high": 1.76,
+   "n": 2
+  },
+  "guajillo@g": {
+   "low": 0.83,
+   "mid": 1.36,
+   "high": 1.89,
+   "n": 7
+  },
+  "ancho@open": {
+   "low": 0.73,
+   "mid": 0.73,
+   "high": 0.73,
+   "n": 1
+  },
+  "ancho@ga": {
+   "low": 0.81,
+   "mid": 0.98,
+   "high": 1.3,
+   "n": 9
+  },
+  "ancho@gp": {
+   "low": 1.0,
+   "mid": 1.14,
+   "high": 1.2,
+   "n": 3
+  },
+  "ancho@casc": {
+   "low": 0.59,
+   "mid": 0.93,
+   "high": 2.52,
+   "n": 4
+  },
+  "pasilla@gp": {
+   "low": 0.77,
+   "mid": 1.0,
+   "high": 2.0,
+   "n": 5
+  },
+  "pasilla@casc": {
+   "low": 0.75,
+   "mid": 0.75,
+   "high": 0.75,
+   "n": 1
+  }
+ },
+ "flags": [
+  [
+   "sbsgoat",
+   "garlic",
+   0.25,
+   1.5
+  ],
+  [
+   "mexdesconocido",
+   "vinegar",
+   19.2,
+   3.8
+  ],
+  [
+   "sbsgoat",
+   "vinegar",
+   0.17,
+   3.8
+  ],
+  [
+   "grupoanimal",
+   "cumin",
+   1.5,
+   0.3
+  ],
+  [
+   "luznoticias",
+   "clove",
+   0.17,
+   0.9
+  ]
+ ],
+ "off": []
+}

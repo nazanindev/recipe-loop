@@ -1,0 +1,1653 @@
+{
+ "name": "Apple pie",
+ "langs": {
+  "en": "written in English"
+ },
+ "traced": true,
+ "base": {
+  "k": "pie",
+  "per": 1,
+  "scaled": "your pan",
+  "label": "Pan",
+  "default": "s9",
+  "pans": {
+   "s8": {
+    "name": "8 inch",
+    "crust": 0.79,
+    "filling": 0.79
+   },
+   "s9": {
+    "name": "9 inch",
+    "crust": 1,
+    "filling": 1
+   },
+   "s9d": {
+    "name": "9 inch deep dish",
+    "crust": 1.12,
+    "filling": 1.33
+   },
+   "s10": {
+    "name": "10 inch",
+    "crust": 1.23,
+    "filling": 1.23
+   }
+  },
+  "note": "Other sizes are scaled from 9 inch by area and depth. The baking times aren't, so go by the bubbling."
+ },
+ "intro": "Every one is a full double-crust or lattice pie.",
+ "amounts_note": "",
+ "note": "I also opened three pages that turned out to be a soufflé, calzones and apple bars, and left those out. Eleven more wouldn't load.",
+ "kinds": {
+  "white": "spoon",
+  "brown": "spoon",
+  "lemon": "spoon",
+  "tflour": "spoon",
+  "tstarch": "spoon",
+  "ttap": "spoon",
+  "cinnamon": "spoon",
+  "nutmeg": "spoon",
+  "allspice": "spoon",
+  "clove": "spoon",
+  "ginger": "spoon",
+  "cardamom": "spoon",
+  "fsalt": "spoon",
+  "butter": "spoon",
+  "sbutter": "spoon",
+  "swater": "spoon",
+  "flour": "spoon",
+  "csalt": "spoon",
+  "cbutter": "spoon",
+  "cshort": "spoon",
+  "clard": "spoon",
+  "water": "spoon",
+  "chill": "dial",
+  "hot": "dial",
+  "first": "dial",
+  "low": "dial",
+  "then": "dial",
+  "one": "dial",
+  "allin": "dial",
+  "cool": "dial",
+  "done": "dial",
+  "apples": "mass",
+  "pie": "count"
+ },
+ "weights": {},
+ "derive": [
+  [
+   "thickener",
+   "both",
+   [
+    "tflour",
+    "tstarch"
+   ]
+  ],
+  [
+   "thickener",
+   "flour",
+   [
+    "tflour"
+   ]
+  ],
+  [
+   "thickener",
+   "starch",
+   [
+    "tstarch"
+   ]
+  ],
+  [
+   "thickener",
+   "tapioca",
+   [
+    "ttap"
+   ]
+  ],
+  [
+   "thickener",
+   "none",
+   []
+  ],
+  [
+   "sugar",
+   "both",
+   [
+    "white",
+    "brown"
+   ]
+  ],
+  [
+   "sugar",
+   "white",
+   [
+    "white"
+   ]
+  ],
+  [
+   "sugar",
+   "brown",
+   [
+    "brown"
+   ]
+  ],
+  [
+   "spice",
+   "more",
+   [
+    "allspice"
+   ]
+  ],
+  [
+   "spice",
+   "more",
+   [
+    "clove"
+   ]
+  ],
+  [
+   "spice",
+   "more",
+   [
+    "ginger"
+   ]
+  ],
+  [
+   "spice",
+   "more",
+   [
+    "cardamom"
+   ]
+  ],
+  [
+   "spice",
+   "nutmeg",
+   [
+    "nutmeg"
+   ]
+  ],
+  [
+   "spice",
+   "cinnamon",
+   [
+    "cinnamon"
+   ]
+  ],
+  [
+   "spice",
+   "none",
+   []
+  ],
+  [
+   "acid",
+   "yes",
+   [
+    "lemon"
+   ]
+  ],
+  [
+   "acid",
+   "no",
+   []
+  ],
+  [
+   "butter",
+   "yes",
+   [
+    "butter"
+   ]
+  ],
+  [
+   "butter",
+   "no",
+   []
+  ],
+  [
+   "floor",
+   "no",
+   []
+  ],
+  [
+   "wash",
+   "none",
+   []
+  ],
+  [
+   "fat",
+   "mix",
+   [
+    "cbutter",
+    "cshort"
+   ]
+  ],
+  [
+   "fat",
+   "butter",
+   [
+    "cbutter"
+   ]
+  ],
+  [
+   "fat",
+   "short",
+   [
+    "cshort"
+   ]
+  ],
+  [
+   "fat",
+   "lard",
+   [
+    "clard"
+   ]
+  ]
+ ],
+ "forks": [
+  {
+   "k": "prep",
+   "label": "Apples go in",
+   "q": "What happens to the apples before they go in?",
+   "o": {
+    "raw": "Nothing, straight in raw",
+    "rest": "Sit in the sugar first",
+    "cook": "Cooked on the stove first",
+    "sauce": "Raw, with a hot butter sauce"
+   },
+   "why": "Apples shrink as they cook. Smitten Kitchen rests them so they soften and more fit in. The New York Times cooks them so they end up tender but not mushy.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "thickener",
+   "label": "Thickener",
+   "q": "What thickens the juice?",
+   "o": {
+    "flour": "Flour",
+    "starch": "Cornstarch",
+    "both": "Flour and cornstarch",
+    "tapioca": "Tapioca starch",
+    "none": "Nothing"
+   },
+   "other": "Either of two",
+   "why": "Smitten Kitchen likes tapioca because it bakes up clear and not chalky. The two with nothing just leave it out. Neither says why.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "apple",
+   "label": "Which apples",
+   "q": "Which apples?",
+   "o": {
+    "tart": "Tart ones",
+    "mix": "A mix of tart and sweet, or several kinds",
+    "one": "All one kind"
+   },
+   "other": "Any baking apple, or doesn't say",
+   "why": "Smitten Kitchen says a mix gives the most flavor. The New York Times says one kind, so the slices cook evenly.",
+   "src": "sources disagree"
+  },
+  {
+   "k": "slice",
+   "label": "Slice thickness",
+   "q": "How thick are the slices?",
+   "o": {
+    "eighth": "⅛ inch",
+    "quarter": "¼ inch",
+    "half": "½ inch"
+   },
+   "other": "Doesn't give a number",
+   "why": "Claire Saffitz says ½ inch goes soft without turning to mush. Smitten Kitchen cuts thinner so they pack in and sink less.",
+   "src": "sources disagree"
+  },
+  {
+   "k": "sugar",
+   "label": "Sugar",
+   "q": "Which sugar in the filling?",
+   "o": {
+    "both": "White and brown",
+    "white": "White",
+    "brown": "Brown"
+   },
+   "other": "Either",
+   "why": "Smitten Kitchen kept swapping in more brown and says it's lovely here.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "spice",
+   "label": "Spices",
+   "q": "How much spice?",
+   "o": {
+    "more": "Cinnamon, nutmeg and more",
+    "nutmeg": "Cinnamon and nutmeg",
+    "cinnamon": "Just cinnamon",
+    "none": "None"
+   },
+   "why": "Allspice and cloves are the most common extras.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "acid",
+   "label": "Lemon",
+   "q": "Lemon in the filling?",
+   "o": {
+    "yes": "Yes",
+    "no": "No"
+   },
+   "why": "Smitten Kitchen ran out of lemons, didn't miss it, and never put it back.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "butter",
+   "label": "Butter in the filling",
+   "q": "Butter in the filling?",
+   "o": {
+    "yes": "Yes",
+    "no": "No"
+   },
+   "why": "Mostly small pieces dotted over the apples.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "fat",
+   "label": "Crust fat",
+   "q": "What fat is in the crust?",
+   "o": {
+    "butter": "All butter",
+    "mix": "Butter and shortening",
+    "short": "All shortening",
+    "lard": "Lard",
+    "bought": "Store-bought crust"
+   },
+   "other": "Sends you to a separate dough recipe",
+   "why": "Edible Boston says lard makes a very flaky, tender crust. I didn't open the separate dough recipes, so this count is thin.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "top",
+   "label": "Top crust",
+   "q": "What goes on top?",
+   "o": {
+    "solid": "A whole crust with slits",
+    "lattice": "A lattice"
+   },
+   "other": "Either",
+   "why": "A lattice lets more steam out, so the filling should end up less runny.",
+   "src": "a guess"
+  },
+  {
+   "k": "wash",
+   "label": "Brushed with",
+   "q": "What do you brush on top?",
+   "o": {
+    "egg": "Egg",
+    "milk": "Milk or cream",
+    "butter": "Melted butter",
+    "none": "Nothing"
+   },
+   "other": "Any of them",
+   "why": "Inspired Taste says egg adds shine and helps it brown.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "floor",
+   "label": "Bottom crust",
+   "q": "Anything special for the bottom crust?",
+   "o": {
+    "no": "Not mentioned",
+    "sheet": "Bake on a preheated baking sheet",
+    "rack": "Bake on a low rack"
+   },
+   "why": "Once Upon a Chef says the hot sheet acts like a pizza stone and crisps the bottom.",
+   "src": "from the recipes"
+  },
+  {
+   "k": "heat",
+   "label": "Oven",
+   "q": "One oven temperature, or two?",
+   "o": {
+    "drop": "Start hot, then turn it down",
+    "steady": "One temperature"
+   },
+   "why": "The hot start should set and brown the crust before the filling leaks.",
+   "src": "a guess"
+  }
+ ],
+ "dials": [
+  {
+   "k": "hot",
+   "label": "Starting heat",
+   "q": "How hot does the oven start?",
+   "unit": "°F",
+   "min": 350,
+   "max": 475,
+   "ticks": [
+    350,
+    375,
+    400,
+    425,
+    450,
+    475
+   ],
+   "why": "Only the recipes that turn it down.",
+   "src": "from the recipes",
+   "round": 25,
+   "when": {
+    "heat": [
+     "drop"
+    ]
+   }
+  },
+  {
+   "k": "first",
+   "label": "Time at the hot start",
+   "q": "How long before you turn it down?",
+   "unit": "minutes",
+   "min": 5,
+   "max": 40,
+   "ticks": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40
+   ],
+   "why": "Only the recipes that turn it down.",
+   "src": "from the recipes",
+   "round": 5,
+   "when": {
+    "heat": [
+     "drop"
+    ]
+   }
+  },
+  {
+   "k": "low",
+   "label": "Second heat",
+   "q": "What do you turn it down to?",
+   "unit": "°F",
+   "min": 325,
+   "max": 425,
+   "ticks": [
+    325,
+    350,
+    375,
+    400,
+    425
+   ],
+   "why": "Nobody lands in between: it's 350 or 375.",
+   "src": "from the recipes",
+   "round": 25,
+   "when": {
+    "heat": [
+     "drop"
+    ]
+   }
+  },
+  {
+   "k": "then",
+   "label": "Time after turning it down",
+   "q": "How long after that?",
+   "unit": "minutes",
+   "min": 20,
+   "max": 100,
+   "ticks": [
+    20,
+    40,
+    60,
+    80,
+    100
+   ],
+   "why": "Claire Saffitz goes longest, with ½-inch slices.",
+   "src": "from the recipes",
+   "round": 5,
+   "when": {
+    "heat": [
+     "drop"
+    ]
+   }
+  },
+  {
+   "k": "one",
+   "label": "Oven heat",
+   "q": "How hot is the oven?",
+   "unit": "°F",
+   "min": 350,
+   "max": 450,
+   "ticks": [
+    350,
+    375,
+    400,
+    425,
+    450
+   ],
+   "why": "Only the recipes that never change it.",
+   "src": "from the recipes",
+   "round": 25,
+   "when": {
+    "heat": [
+     "steady"
+    ]
+   }
+  },
+  {
+   "k": "allin",
+   "label": "Time in the oven",
+   "q": "How long does it bake?",
+   "unit": "minutes",
+   "min": 30,
+   "max": 110,
+   "ticks": [
+    30,
+    50,
+    70,
+    90,
+    110
+   ],
+   "why": "Only the recipes that never change the heat.",
+   "src": "from the recipes",
+   "round": 5,
+   "when": {
+    "heat": [
+     "steady"
+    ]
+   }
+  },
+  {
+   "k": "done",
+   "label": "Done at",
+   "q": "How hot is the middle when it's done?",
+   "unit": "°F",
+   "min": 180,
+   "max": 215,
+   "ticks": [
+    180,
+    190,
+    200,
+    210
+   ],
+   "why": "Few people measure. The rest go by juice bubbling through the top.",
+   "src": "from the recipes",
+   "round": 5
+  },
+  {
+   "k": "cool",
+   "label": "Cooling",
+   "q": "How long before you cut it?",
+   "unit": "hours",
+   "min": 0,
+   "max": 8,
+   "ticks": [
+    0,
+    2,
+    4,
+    6,
+    8
+   ],
+   "why": "Nearly everyone says the filling is runny until it cools. Once Upon a Chef calls cutting it warm apple soup.",
+   "src": "from the recipes",
+   "round": 0.5
+  },
+  {
+   "k": "chill",
+   "label": "Dough chill",
+   "q": "How long does the dough chill?",
+   "unit": "minutes",
+   "min": 0,
+   "max": 240,
+   "ticks": [
+    0,
+    60,
+    120,
+    180,
+    240
+   ],
+   "why": "These are minimums. Most say overnight is fine.",
+   "src": "from the recipes",
+   "round": 15
+  }
+ ],
+ "show": [
+  {
+   "part": "Filling",
+   "k": "apples",
+   "name": "apples, weighed whole",
+   "fmt": "lb"
+  },
+  {
+   "part": "Filling",
+   "k": "white",
+   "name": "white sugar",
+   "fmt": "cup",
+   "when": {
+    "sugar": [
+     "both",
+     "white"
+    ]
+   },
+   "by": "sugar",
+   "g": 200
+  },
+  {
+   "part": "Filling",
+   "k": "brown",
+   "name": "brown sugar, packed",
+   "fmt": "cup",
+   "when": {
+    "sugar": [
+     "both",
+     "brown"
+    ]
+   },
+   "by": "sugar",
+   "g": 213
+  },
+  {
+   "part": "Filling",
+   "k": "tflour",
+   "name": "flour",
+   "fmt": "spoon",
+   "when": {
+    "thickener": [
+     "flour",
+     "both"
+    ]
+   },
+   "by": "thickener"
+  },
+  {
+   "part": "Filling",
+   "k": "tstarch",
+   "name": "cornstarch",
+   "fmt": "spoon",
+   "when": {
+    "thickener": [
+     "starch",
+     "both"
+    ]
+   },
+   "by": "thickener"
+  },
+  {
+   "part": "Filling",
+   "k": "ttap",
+   "name": "tapioca starch",
+   "fmt": "spoon",
+   "when": {
+    "thickener": [
+     "tapioca"
+    ]
+   }
+  },
+  {
+   "part": "Filling",
+   "k": "cinnamon",
+   "name": "cinnamon",
+   "fmt": "tsp8",
+   "when": {
+    "spice": [
+     "more",
+     "nutmeg",
+     "cinnamon"
+    ]
+   }
+  },
+  {
+   "part": "Filling",
+   "k": "nutmeg",
+   "name": "nutmeg",
+   "fmt": "tsp8",
+   "when": {
+    "spice": [
+     "more",
+     "nutmeg"
+    ]
+   }
+  },
+  {
+   "part": "Filling",
+   "k": "allspice",
+   "name": "allspice",
+   "fmt": "tsp8",
+   "when": {
+    "spice": [
+     "more"
+    ]
+   }
+  },
+  {
+   "part": "Filling",
+   "k": "clove",
+   "name": "ground cloves",
+   "fmt": "tsp8",
+   "when": {
+    "spice": [
+     "more"
+    ]
+   }
+  },
+  {
+   "part": "Filling",
+   "k": "fsalt",
+   "name": "salt",
+   "fmt": "tsp8"
+  },
+  {
+   "part": "Filling",
+   "k": "lemon",
+   "name": "lemon juice",
+   "fmt": "spoon",
+   "when": {
+    "acid": [
+     "yes"
+    ]
+   }
+  },
+  {
+   "part": "Filling",
+   "k": "butter",
+   "name": "butter",
+   "fmt": "spoon",
+   "when": {
+    "butter": [
+     "yes"
+    ],
+    "prep": [
+     "raw",
+     "rest",
+     "cook"
+    ]
+   }
+  },
+  {
+   "part": "Filling",
+   "k": "sbutter",
+   "name": "butter, for the sauce",
+   "fmt": "cup",
+   "when": {
+    "prep": [
+     "sauce"
+    ]
+   },
+   "g": 226
+  },
+  {
+   "part": "Filling",
+   "k": "swater",
+   "name": "water, for the sauce",
+   "fmt": "cup",
+   "when": {
+    "prep": [
+     "sauce"
+    ]
+   }
+  },
+  {
+   "part": "Filling",
+   "name": "vanilla",
+   "text": "1 to 2 tsp",
+   "when": {
+    "x": [
+     "vanilla"
+    ]
+   }
+  },
+  {
+   "part": "Filling",
+   "name": "boiled cider",
+   "text": "¼ cup",
+   "when": {
+    "x": [
+     "boiled cider in the filling"
+    ]
+   }
+  },
+  {
+   "part": "Crust",
+   "k": "flour",
+   "name": "flour",
+   "fmt": "cup",
+   "when": {
+    "fat": [
+     "butter",
+     "mix",
+     "short",
+     "lard"
+    ]
+   },
+   "g": 120
+  },
+  {
+   "part": "Crust",
+   "k": "csalt",
+   "name": "salt",
+   "fmt": "tsp8",
+   "when": {
+    "fat": [
+     "butter",
+     "mix",
+     "short",
+     "lard"
+    ]
+   }
+  },
+  {
+   "part": "Crust",
+   "name": "sugar",
+   "text": "2 tbsp",
+   "when": {
+    "fat": [
+     "butter",
+     "mix",
+     "short",
+     "lard"
+    ],
+    "x": [
+     "sugar in the crust"
+    ]
+   }
+  },
+  {
+   "part": "Crust",
+   "k": "cbutter",
+   "name": "cold butter",
+   "fmt": "cup",
+   "when": {
+    "fat": [
+     "butter",
+     "mix"
+    ]
+   },
+   "by": "fat",
+   "g": 226
+  },
+  {
+   "part": "Crust",
+   "k": "cshort",
+   "name": "shortening",
+   "fmt": "cup",
+   "when": {
+    "fat": [
+     "mix",
+     "short"
+    ]
+   },
+   "by": "fat",
+   "g": 180
+  },
+  {
+   "part": "Crust",
+   "k": "clard",
+   "name": "cold lard",
+   "fmt": "cup",
+   "when": {
+    "fat": [
+     "lard"
+    ]
+   },
+   "g": 227
+  },
+  {
+   "part": "Crust",
+   "k": "water",
+   "name": "ice water",
+   "fmt": "spoon",
+   "when": {
+    "fat": [
+     "butter",
+     "mix",
+     "short",
+     "lard"
+    ]
+   }
+  },
+  {
+   "part": "Crust",
+   "name": "cider vinegar",
+   "text": "1 to 2 tbsp",
+   "when": {
+    "fat": [
+     "butter",
+     "mix",
+     "short",
+     "lard"
+    ],
+    "x": [
+     "vinegar in the crust"
+    ]
+   }
+  },
+  {
+   "part": "Crust",
+   "name": "double-crust pie dough",
+   "text": "1 box",
+   "when": {
+    "fat": [
+     "bought"
+    ]
+   }
+  },
+  {
+   "part": "Top",
+   "name": "egg",
+   "text": "1, beaten",
+   "when": {
+    "wash": [
+     "egg"
+    ]
+   }
+  },
+  {
+   "part": "Top",
+   "name": "milk or cream",
+   "text": "1 tbsp",
+   "when": {
+    "wash": [
+     "milk"
+    ]
+   }
+  },
+  {
+   "part": "Top",
+   "name": "melted butter",
+   "text": "1 tbsp",
+   "when": {
+    "wash": [
+     "butter"
+    ]
+   }
+  }
+ ],
+ "words": {
+  "fatname": [
+   [
+    "butter",
+    {
+     "fat": [
+      "butter"
+     ]
+    }
+   ],
+   [
+    "butter and shortening",
+    {
+     "fat": [
+      "mix"
+     ]
+    }
+   ],
+   [
+    "shortening",
+    {
+     "fat": [
+      "short"
+     ]
+    }
+   ],
+   [
+    "lard",
+    {
+     "fat": [
+      "lard"
+     ]
+    }
+   ]
+  ],
+  "th": [
+   [
+    "flour",
+    {
+     "thickener": [
+      "flour"
+     ]
+    }
+   ],
+   [
+    "cornstarch",
+    {
+     "thickener": [
+      "starch"
+     ]
+    }
+   ],
+   [
+    "flour and cornstarch",
+    {
+     "thickener": [
+      "both"
+     ]
+    }
+   ],
+   [
+    "tapioca starch",
+    {
+     "thickener": [
+      "tapioca"
+     ]
+    }
+   ]
+  ]
+ },
+ "lists": {
+  "season": [
+   [
+    "sugar"
+   ],
+   [
+    "spices",
+    {
+     "spice": [
+      "more",
+      "nutmeg",
+      "cinnamon"
+     ]
+    }
+   ],
+   [
+    "salt"
+   ],
+   [
+    "lemon juice",
+    {
+     "acid": [
+      "yes"
+     ]
+    }
+   ],
+   [
+    "vanilla",
+    {
+     "x": [
+      "vanilla"
+     ]
+    }
+   ],
+   [
+    "boiled cider",
+    {
+     "x": [
+      "boiled cider in the filling"
+     ]
+    }
+   ]
+  ],
+  "season2": [
+   [
+    "sugar"
+   ],
+   [
+    "spices",
+    {
+     "spice": [
+      "more",
+      "nutmeg",
+      "cinnamon"
+     ]
+    }
+   ],
+   [
+    "salt"
+   ],
+   [
+    "{th}",
+    {
+     "thickener": [
+      "flour",
+      "starch",
+      "both",
+      "tapioca"
+     ]
+    }
+   ],
+   [
+    "lemon juice",
+    {
+     "acid": [
+      "yes"
+     ]
+    }
+   ],
+   [
+    "vanilla",
+    {
+     "x": [
+      "vanilla"
+     ]
+    }
+   ],
+   [
+    "boiled cider",
+    {
+     "x": [
+      "boiled cider in the filling"
+     ]
+    }
+   ]
+  ],
+  "dryc": [
+   [
+    "flour"
+   ],
+   [
+    "salt"
+   ],
+   [
+    "sugar",
+    {
+     "x": [
+      "sugar in the crust"
+     ]
+    }
+   ]
+  ],
+  "plain": [
+   [
+    "spices",
+    {
+     "spice": [
+      "more",
+      "nutmeg",
+      "cinnamon"
+     ]
+    }
+   ],
+   [
+    "salt"
+   ],
+   [
+    "lemon juice",
+    {
+     "acid": [
+      "yes"
+     ]
+    }
+   ],
+   [
+    "vanilla",
+    {
+     "x": [
+      "vanilla"
+     ]
+    }
+   ],
+   [
+    "boiled cider",
+    {
+     "x": [
+      "boiled cider in the filling"
+     ]
+    }
+   ]
+  ],
+  "season3": [
+   [
+    "butter",
+    {
+     "butter": [
+      "yes"
+     ]
+    }
+   ],
+   [
+    "sugar"
+   ],
+   [
+    "spices",
+    {
+     "spice": [
+      "more",
+      "nutmeg",
+      "cinnamon"
+     ]
+    }
+   ],
+   [
+    "salt"
+   ],
+   [
+    "lemon juice",
+    {
+     "acid": [
+      "yes"
+     ]
+    }
+   ],
+   [
+    "vanilla",
+    {
+     "x": [
+      "vanilla"
+     ]
+    }
+   ],
+   [
+    "boiled cider",
+    {
+     "x": [
+      "boiled cider in the filling"
+     ]
+    }
+   ]
+  ]
+ },
+ "steps": [
+  {
+   "part": "Crust",
+   "do": [
+    [
+     "Cut the {fatname} into the {dryc} until the pieces are the size of peas.",
+     {
+      "fat": [
+       "butter",
+       "mix",
+       "short",
+       "lard"
+      ]
+     },
+     "onceuponachef | pulse until the mixture is crumbly with lots of pea-size clumps of butter within"
+    ],
+    [
+     " Add the water a little at a time, just until it holds together.",
+     {
+      "fat": [
+       "butter",
+       "mix",
+       "short",
+       "lard"
+      ],
+      "nx": [
+       "vinegar in the crust"
+      ]
+     },
+     "cookedbyjulie | Gradually add the ice water, one tablespoon at a time, mixing until the dough begins to come together"
+    ],
+    [
+     " Add the vinegar, then the water a little at a time, just until it holds together.",
+     {
+      "fat": [
+       "butter",
+       "mix",
+       "short",
+       "lard"
+      ],
+      "x": [
+       "vinegar in the crust"
+      ]
+     },
+     "edibleboston | Add the vinegar with 6 tablespoons ice water and process just until the dough begins to clump"
+    ]
+   ]
+  },
+  {
+   "part": "Crust",
+   "do": [
+    [
+     "Make two discs, one a bit bigger for the bottom. Wrap them and chill at least {chill} minutes.",
+     {
+      "fat": [
+       "butter",
+       "mix",
+       "short",
+       "lard"
+      ]
+     },
+     "edibleboston | Divide the dough in two, one half slightly larger"
+    ],
+    [
+     "Let the crusts come to room temperature for 15 minutes so they unroll.",
+     {
+      "fat": [
+       "bought"
+      ]
+     },
+     "pillsbury | Bring crusts to room temperature by removing outer package and placing on your counter for 15 minutes"
+    ]
+   ]
+  },
+  {
+   "part": "Filling",
+   "do": [
+    [
+     "Peel and core the apples and slice them {=slice} thick."
+    ]
+   ]
+  },
+  {
+   "part": "Filling",
+   "do": [
+    [
+     "Toss them with the {season2}.",
+     {
+      "prep": [
+       "raw"
+      ]
+     },
+     "sallys | stir the apple slices, sugar, flour, lemon juice, cinnamon, allspice, and nutmeg together until thoroughly combined"
+    ],
+    [
+     "Toss them with the {season} and leave them out for 1 to 4 hours.",
+     {
+      "prep": [
+       "rest"
+      ]
+     },
+     "smittenkitchen | Set aside for 1 to 4 hours at room temperature"
+    ],
+    [
+     " Stir in the {th} right before they go in the crust.",
+     {
+      "prep": [
+       "rest"
+      ],
+      "thickener": [
+       "flour",
+       "starch",
+       "both",
+       "tapioca"
+      ]
+     },
+     "oliveandmango | Stir tapioca or cornstarch into apple pie filling"
+    ],
+    [
+     "Cook them over medium heat with the {season3}",
+     {
+      "prep": [
+       "cook"
+      ]
+     },
+     "sallys | Cook over medium heat, stirring gently, until the apples begin to soften, about 5 minutes"
+    ],
+    [
+     ", stirring, until they start to soften, about 5 minutes.",
+     {
+      "prep": [
+       "cook"
+      ]
+     },
+     "sallys | until the apples begin to soften, about 5 minutes"
+    ],
+    [
+     " Stir in the {th} and cook until the juice thickens.",
+     {
+      "prep": [
+       "cook"
+      ],
+      "thickener": [
+       "flour",
+       "starch",
+       "both",
+       "tapioca"
+      ]
+     },
+     "staradvertiser | continue to cook, stirring occasionally, until the apple mixture comes to a simmer and thickens slightly"
+    ],
+    [
+     " Let them cool completely.",
+     {
+      "prep": [
+       "cook"
+      ]
+     },
+     "loveandlemons | Allow the filling to cool completely"
+    ],
+    [
+     "Toss them with the {plain}.",
+     {
+      "prep": [
+       "sauce"
+      ]
+     },
+     "natasha | Sprinkle the top with 1 1/2 tsp cinnamon and toss to combine"
+    ],
+    [
+     " Melt the butter, whisk in the {th} and cook it for a minute.",
+     {
+      "prep": [
+       "sauce"
+      ],
+      "thickener": [
+       "flour",
+       "starch",
+       "both",
+       "tapioca"
+      ]
+     },
+     "natasha | Whisk in 3 Tbsp flour, then cook for 1 minute, whisking constantly"
+    ],
+    [
+     " Melt the butter.",
+     {
+      "prep": [
+       "sauce"
+      ],
+      "thickener": [
+       "none"
+      ]
+     },
+     "natasha | Melt butter in a medium saucepan over medium heat"
+    ],
+    [
+     " Whisk in the water and sugar, simmer 3 minutes, and stir it through the apples.",
+     {
+      "prep": [
+       "sauce"
+      ]
+     },
+     "natasha | Bring to a gentle simmer and cook for 3 minutes"
+    ]
+   ]
+  },
+  {
+   "part": "Putting it together",
+   "do": [
+    [
+     "Put a baking sheet on a low rack and heat the oven to ",
+     {
+      "floor": [
+       "sheet"
+      ]
+     },
+     "onceuponachef | set an oven rack in the lower third position. Place a baking sheet on this rack to preheat as well"
+    ],
+    [
+     "Set a rack low in the oven and heat it to ",
+     {
+      "floor": [
+       "rack"
+      ]
+     },
+     "feastingathome | set rack to lower third"
+    ],
+    [
+     "Heat the oven to ",
+     {
+      "floor": [
+       "no"
+      ]
+     },
+     "kingarthur | Preheat the oven to 425°F"
+    ],
+    [
+     "{hot}°F.",
+     {
+      "heat": [
+       "drop"
+      ]
+     }
+    ],
+    [
+     "{one}°F.",
+     {
+      "heat": [
+       "steady"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "part": "Putting it together",
+   "do": [
+    [
+     "Roll the bigger disc about 4 inches wider than the pan and line it.",
+     {
+      "fat": [
+       "butter",
+       "mix",
+       "short",
+       "lard"
+      ]
+     },
+     "onceuponachef | then roll into a 13-in (33-cm) circle"
+    ],
+    [
+     "Line the pan with one crust.",
+     {
+      "fat": [
+       "bought"
+      ]
+     },
+     "pillsbury | Place 1 pie crust in ungreased 9-inch glass pie plate"
+    ],
+    [
+     " Sprinkle a tablespoon each of flour and sugar over the bottom.",
+     {
+      "x": [
+       "flour and sugar under the apples"
+      ]
+     },
+     "oliveandmango | 1 tablespoon all purpose flour for base of pie crust"
+    ],
+    [
+     " Pack the apples in, higher in the middle, with their juice.",
+     null,
+     "smittenkitchen | use your hands to pack and heap those softened apples as mounded as you can get them"
+    ],
+    [
+     " Dot with the butter.",
+     {
+      "butter": [
+       "yes"
+      ],
+      "prep": [
+       "raw",
+       "rest"
+      ]
+     },
+     "kingarthur | Dot the top with the diced butter"
+    ]
+   ]
+  },
+  {
+   "part": "Putting it together",
+   "do": [
+    [
+     "Lay the second crust on top, crimp the edge, and cut a few slits.",
+     {
+      "top": [
+       "solid"
+      ]
+     },
+     "cookingformysoul | Make a few slits at the top to let the steam escape"
+    ],
+    [
+     "Cut the second crust into strips and weave a lattice, then crimp the edge.",
+     {
+      "top": [
+       "lattice"
+      ]
+     },
+     "sallys | Carefully thread the strips over and under one another"
+    ],
+    [
+     " Brush it with the egg and sprinkle with sugar.",
+     {
+      "wash": [
+       "egg"
+      ]
+     },
+     "sallys | Lightly brush the top of the pie crust with the egg wash. Sprinkle the top with coarse sugar"
+    ],
+    [
+     " Brush it with milk or cream.",
+     {
+      "wash": [
+       "milk"
+      ]
+     },
+     "newengland | Brush the crust all over with milk"
+    ],
+    [
+     " Brush it with the melted butter and sprinkle with sugar.",
+     {
+      "wash": [
+       "butter"
+      ]
+     },
+     "saffitz | Brush the entire surface of the pie with the remaining 1 tablespoon melted butter"
+    ],
+    [
+     " Chill it for 10 minutes.",
+     {
+      "x": [
+       "pie chilled before baking"
+      ]
+     },
+     "kingarthur | Place the pie in the refrigerator for 10 minutes"
+    ]
+   ]
+  },
+  {
+   "part": "Baking",
+   "do": [
+    [
+     "Bake {first} minutes, turn the oven down to {low}°F, and bake about {then} minutes more",
+     {
+      "heat": [
+       "drop"
+      ]
+     }
+    ],
+    [
+     "Bake about {allin} minutes",
+     {
+      "heat": [
+       "steady"
+      ]
+     }
+    ],
+    [
+     ", until juice bubbles through the top.",
+     null,
+     "natasha | the filling is bubbling through the vents for at least 5 minutes"
+    ],
+    [
+     " The middle should read about {done}°F."
+    ],
+    [
+     " Cover it with foil if it browns too fast.",
+     null,
+     "loveandlemons | If the crust is getting too brown before 45 minutes, tent it with foil"
+    ]
+   ]
+  },
+  {
+   "part": "Baking",
+   "do": [
+    [
+     "Let it cool {cool} hours before you cut it.",
+     null,
+     "onceuponachef | Resist the temptation to cut into the pie while it’s warm"
+    ],
+    [
+     " Serve it with sharp cheddar.",
+     {
+      "x": [
+       "cheddar on the side"
+      ]
+     },
+     "newengland | Serve with a wedge of sharp cheddar cheese"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3694 @@
+{
+ "recipes": [
+  {
+   "id": "newengland",
+   "page": "newengland",
+   "url": "https://newengland.com/recipe/double-crust-apple-pie",
+   "title": "Double-Crust Apple Pie",
+   "by": "Yankee Magazine",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "Double-Crust Apple Pie"
+    },
+    "apples": {
+     "v": 1360.8000000000002,
+     "quote": "1 ½ pounds (about 3 large) firm-tart apples … 1 ½ pounds (about 3 large) firm-sweet apples",
+     "per": 1360.8
+    },
+    "white": {
+     "v": 12.0,
+     "quote": "¼ cup granulated sugar",
+     "per": 12.0
+    },
+    "brown": {
+     "v": 6.0,
+     "quote": "2 tablespoons firmly packed light-brown sugar",
+     "per": 6.0
+    },
+    "lemon": {
+     "v": 3.0,
+     "quote": "1 tablespoon lemon juice",
+     "per": 3.0
+    },
+    "tstarch": {
+     "v": 4.5,
+     "quote": "1 ½ tablespoons cornstarch",
+     "per": 4.5
+    },
+    "cinnamon": {
+     "v": 0.25,
+     "quote": "¼ teaspoon ground cinnamon",
+     "per": 0.25
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "¼ teaspoon freshly ground nutmeg",
+     "per": 0.25
+    },
+    "fsalt": {
+     "v": 0.25,
+     "quote": "¼ teaspoon kosher salt",
+     "per": 0.25
+    },
+    "flour": {
+     "v": 120.0,
+     "quote": "2 ½ cups all-purpose flour, plus more for work surface",
+     "per": 120.0
+    },
+    "csalt": {
+     "v": 1.0,
+     "quote": "1 teaspoon kosher salt",
+     "per": 1.0
+    },
+    "cbutter": {
+     "v": 54.0,
+     "quote": "18 tablespoons (2 ¼ sticks) chilled unsalted butter",
+     "per": 54.0
+    },
+    "water": {
+     "v": 21.0,
+     "quote": "6–8 tablespoons ice water",
+     "per": 21.0
+    },
+    "chill": {
+     "v": 30.0,
+     "quote": "Refrigerate 30 minutes"
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "Preheat your oven to 425°"
+    },
+    "first": {
+     "v": 10.0,
+     "quote": "bake on the lowest rack 10 minutes"
+    },
+    "low": {
+     "v": 350.0,
+     "quote": "Reduce the heat to 350°"
+    },
+    "then": {
+     "v": 45.0,
+     "quote": "another 40 to 50 minutes"
+    },
+    "cool": {
+     "v": 0.75,
+     "quote": "Let cool on a rack at least 45 minutes before serving"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "Reduce the heat to 350° and bake until juices are bubbling"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "Fill the crust with the apple mixture"
+    },
+    "apple": {
+     "o": "mix",
+     "quote": "firm-tart apples, such as Granny Smith or Northern Spy … firm-sweet apples, such as Pink Lady"
+    },
+    "slice": {
+     "o": "half",
+     "quote": "cut into ½-inch-thick wedges"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "make two 3-inch slashes in the top crust"
+    },
+    "floor": {
+     "o": "rack",
+     "quote": "set a rack to the lowest position"
+    },
+    "wash": {
+     "o": "milk",
+     "quote": "Brush the crust all over with milk"
+    },
+    "thickener": {
+     "o": "starch",
+     "quote": "1 ½ tablespoons cornstarch"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "¼ cup granulated sugar · 2 tablespoons firmly packed light-brown sugar"
+    },
+    "spice": {
+     "o": "nutmeg",
+     "quote": "¼ teaspoon freshly ground nutmeg"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "1 tablespoon lemon juice"
+    },
+    "butter": {
+     "o": "no",
+     "quote": ""
+    },
+    "fat": {
+     "o": "butter",
+     "quote": "18 tablespoons (2 ¼ sticks) chilled unsalted butter"
+    }
+   },
+   "x": {
+    "sugar in the crust": "2 tablespoons granulated sugar 1 teaspoon kosher salt",
+    "cheddar on the side": "Serve with a wedge of sharp cheddar cheese"
+   }
+  },
+  {
+   "id": "onceuponachef",
+   "page": "onceuponachef",
+   "url": "https://www.onceuponachef.com/recipes/perfect-apple-pie.html",
+   "title": "Perfect Apple Pie",
+   "by": "Once Upon a Chef",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "9-in by 1½-in (23-cm by 4-cm) deep pie pan"
+    },
+    "apples": {
+     "v": 2041.2,
+     "quote": "4½ pounds baking apples",
+     "per": 2041.2
+    },
+    "brown": {
+     "v": 48.0,
+     "quote": "1 cup (packed) dark brown sugar",
+     "per": 48.0
+    },
+    "lemon": {
+     "v": 3.0,
+     "quote": "1 tablespoon fresh lemon juice",
+     "per": 3.0
+    },
+    "tflour": {
+     "v": 6.0,
+     "quote": "2 tablespoons all-purpose flour",
+     "per": 6.0
+    },
+    "tstarch": {
+     "v": 6.0,
+     "quote": "2 tablespoons cornstarch",
+     "per": 6.0
+    },
+    "cinnamon": {
+     "v": 0.25,
+     "quote": "Heaping 1/4 teaspoon ground cinnamon",
+     "per": 0.25
+    },
+    "fsalt": {
+     "v": 0.25,
+     "quote": "Heaping 1/4 teaspoon salt",
+     "per": 0.25
+    },
+    "flour": {
+     "v": 132.0,
+     "quote": "2¾ cups all-purpose flour",
+     "per": 132.0
+    },
+    "csalt": {
+     "v": 1.0,
+     "quote": "1 teaspoon salt",
+     "per": 1.0
+    },
+    "cbutter": {
+     "v": 54.0,
+     "quote": "18 tablespoons (2 sticks + 2 tablespoons) cold unsalted butter",
+     "per": 54.0
+    },
+    "water": {
+     "v": 21.0,
+     "quote": "7 tablespoons ice cold water",
+     "per": 21.0
+    },
+    "chill": {
+     "v": 45.0,
+     "quote": "refrigerate for at least 45 minutes"
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "bake at 425°F (220°C) for 15 minutes"
+    },
+    "first": {
+     "v": 15.0,
+     "quote": "bake at 425°F (220°C) for 15 minutes"
+    },
+    "low": {
+     "v": 375.0,
+     "quote": "reduce the oven temperature to 375°F"
+    },
+    "then": {
+     "v": 45.0,
+     "quote": "continue baking for an additional 45 minutes"
+    },
+    "cool": {
+     "v": 4.0,
+     "quote": "before slicing, at least 4 hours"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "reduce the oven temperature to 375°F"
+    },
+    "prep": {
+     "o": "cook",
+     "quote": "cook, stirring often, until the apples soften and the juices thicken, 11 to 13 minutes"
+    },
+    "slice": {
+     "o": "quarter",
+     "quote": "sliced ¼-inch thick"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "Cut four 3-inch (7.5-cm) slits in the top crust"
+    },
+    "floor": {
+     "o": "sheet",
+     "quote": "Place a baking sheet on this rack to preheat as well"
+    },
+    "wash": {
+     "o": "either",
+     "quote": "A beaten egg, heavy cream, or milk"
+    },
+    "thickener": {
+     "o": "both",
+     "quote": "2 tablespoons all-purpose flour · 2 tablespoons cornstarch"
+    },
+    "sugar": {
+     "o": "brown",
+     "quote": "1 cup (packed) dark brown sugar"
+    },
+    "spice": {
+     "o": "cinnamon",
+     "quote": "Heaping 1/4 teaspoon ground cinnamon"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "1 tablespoon fresh lemon juice"
+    },
+    "butter": {
+     "o": "no",
+     "quote": ""
+    },
+    "fat": {
+     "o": "butter",
+     "quote": "18 tablespoons (2 sticks + 2 tablespoons) cold unsalted butter"
+    }
+   },
+   "x": {
+    "sugar in the crust": "3 tablespoons granulated sugar"
+   }
+  },
+  {
+   "id": "ourbestbites",
+   "page": "ourbestbites",
+   "url": "https://ourbestbites.com/apple-pie/",
+   "title": "Apple Pie",
+   "by": "Our Best Bites",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "Gently place in a 9\" pie plate"
+    },
+    "apples": {
+     "v": 680.4000000000001,
+     "quote": "6 cups apples, Granny Smith, sliced (about 1 ½ pounds)",
+     "per": 680.4
+    },
+    "white": {
+     "v": 24.0,
+     "quote": "½ cup white sugar",
+     "per": 24.0
+    },
+    "brown": {
+     "v": 24.0,
+     "quote": "½ cup brown sugar",
+     "per": 24.0
+    },
+    "lemon": {
+     "v": 3.0,
+     "quote": "1 tablespoon lemon juice",
+     "per": 3.0
+    },
+    "tflour": {
+     "v": 6.0,
+     "quote": "2 tablespoons all-purpose flour",
+     "per": 6.0
+    },
+    "cinnamon": {
+     "v": 0.5,
+     "quote": "½ teaspoon ground cinnamon",
+     "per": 0.5
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "¼ teaspoon ground nutmeg",
+     "per": 0.25
+    },
+    "butter": {
+     "v": 6.0,
+     "quote": "2 tablespoons cold butter",
+     "per": 6.0
+    },
+    "flour": {
+     "v": 120.0,
+     "quote": "2 ½ cups all-purpose flour",
+     "per": 120.0
+    },
+    "csalt": {
+     "v": 1.0,
+     "quote": "1 teaspoon table salt",
+     "per": 1.0
+    },
+    "cshort": {
+     "v": 37.92,
+     "quote": "⅔ cup + 2 tablespoons shortening",
+     "per": 37.92
+    },
+    "water": {
+     "v": 24.0,
+     "quote": "½ cup ice water",
+     "per": 24.0
+    },
+    "hot": {
+     "v": 450.0,
+     "quote": "bake at 450℉ for 15 minutes"
+    },
+    "first": {
+     "v": 15.0,
+     "quote": "bake at 450℉ for 15 minutes"
+    },
+    "low": {
+     "v": 350.0,
+     "quote": "Reduce heat to 350℉"
+    },
+    "then": {
+     "v": 50.0,
+     "quote": "bake 50 minutes more"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "Reduce heat to 350℉ and bake 50 minutes more"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "Spoon filling evenly into pastry shell"
+    },
+    "apple": {
+     "o": "tart",
+     "quote": "apples, Granny Smith"
+    },
+    "top": {
+     "o": "either",
+     "quote": "includes instructions on how to make a lattice crust"
+    },
+    "thickener": {
+     "o": "flour",
+     "quote": "2 tablespoons all-purpose flour"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "½ cup white sugar · ½ cup brown sugar"
+    },
+    "spice": {
+     "o": "nutmeg",
+     "quote": "¼ teaspoon ground nutmeg"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "1 tablespoon lemon juice"
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "2 tablespoons cold butter"
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "wash": {
+     "o": "none",
+     "quote": ""
+    },
+    "fat": {
+     "o": "short",
+     "quote": "⅔ cup + 2 tablespoons shortening"
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "sallys",
+   "page": "sallys",
+   "url": "https://sallysbakingaddiction.com/apple-pie-recipe/",
+   "title": "My Best Apple Pie Recipe",
+   "by": "Sally's Baking Addiction",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "9-inch pie dish that’s 1.5 to 2 inches deep"
+    },
+    "white": {
+     "v": 24.0,
+     "quote": "1/2 cup (100g) granulated sugar",
+     "per": 24.0
+    },
+    "lemon": {
+     "v": 3.0,
+     "quote": "1 Tablespoon (15ml) lemon juice",
+     "per": 3.0
+    },
+    "tflour": {
+     "v": 12.0,
+     "quote": "1/4 cup (31g) all-purpose flour",
+     "per": 12.0
+    },
+    "cinnamon": {
+     "v": 1.5,
+     "quote": "1 and 1/2 teaspoons ground cinnamon",
+     "per": 1.5
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon ground nutmeg",
+     "per": 0.25
+    },
+    "allspice": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon ground allspice",
+     "per": 0.25
+    },
+    "chill": {
+     "v": 120.0,
+     "quote": "refrigerated for at least 2 hours before using"
+    },
+    "hot": {
+     "v": 400.0,
+     "quote": "Preheat oven to 400°F"
+    },
+    "first": {
+     "v": 25.0,
+     "quote": "Bake the pie on the middle oven rack for 25 minutes"
+    },
+    "low": {
+     "v": 375.0,
+     "quote": "reduce the oven temperature to 375°F"
+    },
+    "then": {
+     "v": 40.0,
+     "quote": "35–45 more minutes"
+    },
+    "cool": {
+     "v": 3.0,
+     "quote": "cool for at least 3 hours before slicing"
+    },
+    "done": {
+     "v": 200.0,
+     "quote": "should be around 200°F"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "reduce the oven temperature to 375°F"
+    },
+    "prep": {
+     "o": "cook",
+     "quote": "until the apples begin to soften, about 5 minutes"
+    },
+    "slice": {
+     "o": "quarter",
+     "quote": "1/4-inch-thick apple slices"
+    },
+    "apple": {
+     "o": "mix",
+     "quote": "half tart and half sweet"
+    },
+    "top": {
+     "o": "lattice",
+     "quote": "thread the strips over and under one another"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "Lightly brush the top of the pie crust with the egg wash"
+    },
+    "fat": {
+     "o": "either",
+     "quote": "Homemade Pie Crust or All Butter Pie Crust"
+    },
+    "thickener": {
+     "o": "flour",
+     "quote": "1/4 cup (31g) all-purpose flour"
+    },
+    "sugar": {
+     "o": "white",
+     "quote": "1/2 cup (100g) granulated sugar"
+    },
+    "spice": {
+     "o": "more",
+     "quote": "1/4 teaspoon ground allspice"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "1 Tablespoon (15ml) lemon juice"
+    },
+    "butter": {
+     "o": "no",
+     "quote": ""
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "pie chilled before baking": "Refrigerate the pie for 20–30 minutes"
+   }
+  },
+  {
+   "id": "cookedbyjulie",
+   "page": "cookedbyjulie",
+   "url": "https://www.cookedbyjulie.com/?p=38839",
+   "title": "Classic Apple Pie",
+   "by": "Cooked by Julie",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "to fit a 9-inch pie dish"
+    },
+    "white": {
+     "v": 24.0,
+     "quote": "½ cup granulated sugar",
+     "per": 24.0
+    },
+    "brown": {
+     "v": 12.0,
+     "quote": "¼ cup brown sugar",
+     "per": 12.0
+    },
+    "lemon": {
+     "v": 3.0,
+     "quote": "1 tablespoon lemon juice",
+     "per": 3.0
+    },
+    "tflour": {
+     "v": 6.0,
+     "quote": "2 tablespoons all-purpose flour",
+     "per": 6.0
+    },
+    "cinnamon": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cinnamon",
+     "per": 1.0
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon ground nutmeg",
+     "per": 0.25
+    },
+    "flour": {
+     "v": 120.0,
+     "quote": "2 ½ cups all-purpose flour",
+     "per": 120.0
+    },
+    "csalt": {
+     "v": 0.5,
+     "quote": "½ teaspoon salt",
+     "per": 0.5
+    },
+    "cbutter": {
+     "v": 48.0,
+     "quote": "1 cup unsalted butter, cold and cubed",
+     "per": 48.0
+    },
+    "water": {
+     "v": 10.5,
+     "quote": "3-4 tablespoons",
+     "per": 10.5
+    },
+    "chill": {
+     "v": 60.0,
+     "quote": "refrigerator for at least 1 hour"
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "at 425°F for 20 minutes"
+    },
+    "first": {
+     "v": 20.0,
+     "quote": "at 425°F for 20 minutes"
+    },
+    "low": {
+     "v": 375.0,
+     "quote": "Reduce the oven temperature to 375°F"
+    },
+    "then": {
+     "v": 40.0,
+     "quote": "continue baking for 15 minutes … Cook for an additional 25 minutes"
+    },
+    "cool": {
+     "v": 1.5,
+     "quote": "at least 1-2 hours before serving"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "Reduce the oven temperature to 375°F"
+    },
+    "prep": {
+     "o": "rest",
+     "quote": "let it sit at room temperature for 30 minutes"
+    },
+    "apple": {
+     "o": "tart",
+     "quote": "Granny Smith apples"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "Cut a few small slits in the top of the crust"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "Brush the top crust with the beaten egg"
+    },
+    "thickener": {
+     "o": "flour",
+     "quote": "2 tablespoons all-purpose flour"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "½ cup granulated sugar · ¼ cup brown sugar"
+    },
+    "spice": {
+     "o": "nutmeg",
+     "quote": "1/4 teaspoon ground nutmeg"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "1 tablespoon lemon juice"
+    },
+    "butter": {
+     "o": "no",
+     "quote": ""
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "fat": {
+     "o": "butter",
+     "quote": "1 cup unsalted butter, cold and cubed"
+    }
+   },
+   "x": {
+    "vanilla": "1 teaspoon vanilla extract",
+    "sugar in the crust": "½ cup powdered sugar"
+   }
+  },
+  {
+   "id": "recipegirl",
+   "page": "recipegirl",
+   "url": "https://www.recipegirl.com/?p=38295",
+   "title": "Classic Double Crust Apple Pie",
+   "by": "Recipe Girl",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "deep dish 9-inch pie plate"
+    },
+    "apples": {
+     "v": 1360.8000000000002,
+     "quote": "8 cups (3 pounds) peeled Granny Smith apples",
+     "per": 1360.8
+    },
+    "white": {
+     "v": 48.0,
+     "quote": "1 cup granulated white sugar",
+     "per": 48.0
+    },
+    "brown": {
+     "v": 6.0,
+     "quote": "2 tablespoons lightly packed brown sugar",
+     "per": 6.0
+    },
+    "tflour": {
+     "v": 9.0,
+     "quote": "3 tablespoons all purpose flour",
+     "per": 9.0
+    },
+    "cinnamon": {
+     "v": 1.5,
+     "quote": "1½ teaspoons ground cinnamon",
+     "per": 1.5
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "¼ teaspoon ground nutmeg",
+     "per": 0.25
+    },
+    "butter": {
+     "v": 6.0,
+     "quote": "2 tablespoons unsalted butter",
+     "per": 6.0
+    },
+    "flour": {
+     "v": 120.0,
+     "quote": "2½ cups all purpose flour",
+     "per": 120.0
+    },
+    "csalt": {
+     "v": 1.0,
+     "quote": "1 teaspoon salt",
+     "per": 1.0
+    },
+    "cbutter": {
+     "v": 24.0,
+     "quote": "½ cup (1 stick) cold unsalted butter",
+     "per": 24.0
+    },
+    "cshort": {
+     "v": 15.984000000000002,
+     "quote": "⅓ cup shortening",
+     "per": 15.98
+    },
+    "water": {
+     "v": 19.5,
+     "quote": "6 to 7 tablespoons ice water",
+     "per": 19.5
+    },
+    "chill": {
+     "v": 30.0,
+     "quote": "refrigerate at least 30 minutes"
+    },
+    "one": {
+     "v": 375.0,
+     "quote": "Bake at 375 degrees for at least 1-hour"
+    },
+    "allin": {
+     "v": 67.5,
+     "quote": "at least 1-hour, and up to 1-hour and 15-minutes"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "steady",
+     "quote": "Bake at 375 degrees for at least 1-hour, and up to 1-hour and 15-minutes"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "Fill the crust with the apple mixture"
+    },
+    "apple": {
+     "o": "tart",
+     "quote": "peeled Granny Smith apples"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "Cut two or three small slits in the top crust to vent"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "Lightly brush the top of the pie with the egg/milk mixture"
+    },
+    "thickener": {
+     "o": "flour",
+     "quote": "3 tablespoons all purpose flour"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "1 cup granulated white sugar · 2 tablespoons lightly packed brown sugar"
+    },
+    "spice": {
+     "o": "nutmeg",
+     "quote": "¼ teaspoon ground nutmeg"
+    },
+    "acid": {
+     "o": "no",
+     "quote": ""
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "2 tablespoons unsalted butter"
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "fat": {
+     "o": "mix",
+     "quote": "½ cup (1 stick) cold unsalted butter · ⅓ cup shortening"
+    }
+   },
+   "x": {
+    "cheddar on the side": "Serve with a slice of cheddar cheese"
+   }
+  },
+  {
+   "id": "feastingathome",
+   "page": "feastingathome",
+   "url": "https://www.feastingathome.com/?p=98633",
+   "title": "Classic Apple Pie",
+   "by": "Feasting at Home",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "9-inch pie pan (2 inches deep)"
+    },
+    "white": {
+     "v": 15.984000000000002,
+     "quote": "⅓ cup sugar",
+     "per": 15.98
+    },
+    "brown": {
+     "v": 15.984000000000002,
+     "quote": "⅓ cup brown sugar",
+     "per": 15.98
+    },
+    "lemon": {
+     "v": 3.0,
+     "quote": "1 tablespoon lemon juice",
+     "per": 3.0
+    },
+    "tflour": {
+     "v": 9.0,
+     "quote": "3 tablespoons all-purpose flour",
+     "per": 9.0
+    },
+    "cinnamon": {
+     "v": 1.5,
+     "quote": "1 ½ teaspoons cinnamon",
+     "per": 1.5
+    },
+    "nutmeg": {
+     "v": 0.125,
+     "quote": "⅛ teaspoon nutmeg",
+     "per": 0.12
+    },
+    "cardamom": {
+     "v": 0.25,
+     "quote": "¼ teaspoon cardamom",
+     "per": 0.25
+    },
+    "chill": {
+     "v": 45.0,
+     "quote": "refrigerate for at least 45 minutes"
+    },
+    "hot": {
+     "v": 400.0,
+     "quote": "Bake at 400°F"
+    },
+    "first": {
+     "v": 25.0,
+     "quote": "with the pie shield on for 25 minutes"
+    },
+    "low": {
+     "v": 375.0,
+     "quote": "Lower the heat to 375°F"
+    },
+    "then": {
+     "v": 42.5,
+     "quote": "additional 35-50 minutes"
+    },
+    "cool": {
+     "v": 2.5,
+     "quote": "cooling rack for 2-3 hours"
+    },
+    "done": {
+     "v": 200.0,
+     "quote": "internal temperature reaches 200°F"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "Lower the heat to 375°F"
+    },
+    "prep": {
+     "o": "cook",
+     "quote": "heat over medium heat for 5 minutes, stirring, and let the apples soften just a bit"
+    },
+    "apple": {
+     "o": "mix",
+     "quote": "4 large Granny Smith apples … 4 large Honey Crisp apples"
+    },
+    "slice": {
+     "o": "quarter",
+     "quote": "cut into ¼-inch slices"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "cut 5 vents into the pie"
+    },
+    "floor": {
+     "o": "rack",
+     "quote": "set rack to lower third"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "Brush with an egg wash"
+    },
+    "thickener": {
+     "o": "flour",
+     "quote": "3 tablespoons all-purpose flour"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "⅓ cup sugar · ⅓ cup brown sugar"
+    },
+    "spice": {
+     "o": "more",
+     "quote": "¼ teaspoon cardamom"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "1 tablespoon lemon juice"
+    },
+    "butter": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "cookingformysoul",
+   "page": "cookingformysoul",
+   "url": "https://cookingformysoul.com/classic-apple-pie-precooked-apple-filling/",
+   "title": "Apple Pie with Pre-Cooked Apple Filling",
+   "by": "Cooking For My Soul",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "9-inch round pie pan"
+    },
+    "apples": {
+     "v": 1814.4,
+     "quote": "4 pounds large apples",
+     "per": 1814.4
+    },
+    "white": {
+     "v": 12.0,
+     "quote": "¼ cup granulated sugar",
+     "per": 12.0
+    },
+    "brown": {
+     "v": 24.0,
+     "quote": "½ cup brown sugar",
+     "per": 24.0
+    },
+    "lemon": {
+     "v": 6.0,
+     "quote": "2 tablespoons fresh lemon juice",
+     "per": 6.0
+    },
+    "tstarch": {
+     "v": 6.0,
+     "quote": "2 tablespoons cornstarch",
+     "per": 6.0
+    },
+    "cinnamon": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cinnamon",
+     "per": 1.0
+    },
+    "nutmeg": {
+     "v": 0.125,
+     "quote": "⅛ teaspoon ground nutmeg",
+     "per": 0.12
+    },
+    "allspice": {
+     "v": 0.125,
+     "quote": "⅛ teaspoon ground allspice",
+     "per": 0.12
+    },
+    "fsalt": {
+     "v": 0.25,
+     "quote": "¼ teaspoon salt",
+     "per": 0.25
+    },
+    "butter": {
+     "v": 6.0,
+     "quote": "2 tablespoons cold unsalted butter, divided",
+     "per": 6.0
+    },
+    "flour": {
+     "v": 120.0,
+     "quote": "2 ½ cups all-purpose flour",
+     "per": 120.0
+    },
+    "csalt": {
+     "v": 1.0,
+     "quote": "1 teaspoon Kosher salt",
+     "per": 1.0
+    },
+    "cbutter": {
+     "v": 48.0,
+     "quote": "1 cup very cold or frozen unsalted butter",
+     "per": 48.0
+    },
+    "chill": {
+     "v": 120.0,
+     "quote": "chill in the fridge for at least 2 hours"
+    },
+    "hot": {
+     "v": 400.0,
+     "quote": "bake for 20 minutes at 400 degrees F"
+    },
+    "first": {
+     "v": 20.0,
+     "quote": "bake for 20 minutes at 400 degrees F"
+    },
+    "low": {
+     "v": 375.0,
+     "quote": "Lower oven temperature to 375 F"
+    },
+    "then": {
+     "v": 32.5,
+     "quote": "additional 30-35 minutes"
+    },
+    "cool": {
+     "v": 3.0,
+     "quote": "cool on a wire rack for 3 hours"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "Lower oven temperature to 375 F"
+    },
+    "prep": {
+     "o": "cook",
+     "quote": "Cook, stirring for about 12-15 minutes until apples have slightly softened"
+    },
+    "apple": {
+     "o": "mix",
+     "quote": "I use honeycrisp and granny smith"
+    },
+    "slice": {
+     "o": "quarter",
+     "quote": "cut into ¼ inch slices"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "Make a few slits at the top to let the steam escape"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "Brush the pie dough with egg wash"
+    },
+    "thickener": {
+     "o": "starch",
+     "quote": "2 tablespoons cornstarch"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "¼ cup granulated sugar · ½ cup brown sugar"
+    },
+    "spice": {
+     "o": "more",
+     "quote": "⅛ teaspoon ground allspice"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "2 tablespoons fresh lemon juice"
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "2 tablespoons cold unsalted butter, divided"
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "fat": {
+     "o": "butter",
+     "quote": "1 cup very cold or frozen unsalted butter"
+    }
+   },
+   "x": {
+    "sugar in the crust": "1 tablespoon granulated sugar"
+   }
+  },
+  {
+   "id": "foodcomold",
+   "page": "foodcom-old",
+   "url": "https://www.food.com/recipe/old-fashioned-apple-pie-190345",
+   "title": "Old Fashioned Apple Pie",
+   "by": "a home cook on Food.com",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "1 pie"
+    },
+    "white": {
+     "v": 15.984000000000002,
+     "quote": "1/3 cup granulated sugar",
+     "per": 15.98
+    },
+    "brown": {
+     "v": 15.984000000000002,
+     "quote": "1/3 cup firmly packed brown sugar",
+     "per": 15.98
+    },
+    "lemon": {
+     "v": 3.0,
+     "quote": "1 tablespoon lemon juice",
+     "per": 3.0
+    },
+    "tstarch": {
+     "v": 3.0,
+     "quote": "1 tablespoon cornstarch",
+     "per": 3.0
+    },
+    "cinnamon": {
+     "v": 2.0,
+     "quote": "2 teaspoons cinnamon",
+     "per": 2.0
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon nutmeg",
+     "per": 0.25
+    },
+    "fsalt": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon salt",
+     "per": 0.25
+    },
+    "butter": {
+     "v": 3.0,
+     "quote": "1 tablespoon butter",
+     "per": 3.0
+    },
+    "flour": {
+     "v": 63.983999999999995,
+     "quote": "1 1/3 cups flour",
+     "per": 63.98
+    },
+    "csalt": {
+     "v": 0.5,
+     "quote": "1/2 teaspoon salt",
+     "per": 0.5
+    },
+    "cbutter": {
+     "v": 18.0,
+     "quote": "6 tablespoons unsalted butter",
+     "per": 18.0
+    },
+    "cshort": {
+     "v": 12.0,
+     "quote": "4 tablespoons Crisco",
+     "per": 12.0
+    },
+    "water": {
+     "v": 10.5,
+     "quote": "3 -4 tablespoons ice water",
+     "per": 10.5
+    },
+    "chill": {
+     "v": 20.0,
+     "quote": "chill for 20 minutes before rolling out"
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "bake at 425° for 25 minutes"
+    },
+    "first": {
+     "v": 25.0,
+     "quote": "bake at 425° for 25 minutes"
+    },
+    "low": {
+     "v": 375.0,
+     "quote": "reduce oven temperature to 375°"
+    },
+    "then": {
+     "v": 30.0,
+     "quote": "bake for another 30 minutes"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "reduce oven temperature to 375°"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "Mound coated apples into bottom of the unbaked pie shell"
+    },
+    "apple": {
+     "o": "mix",
+     "quote": "4 cups granny smith apples, peeled and sliced (tart) … 4 cups mcintosh apples, peeled and sliced (sweet)"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "make some decorative slits for steam to escape"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "Glaze with egg white and sugar"
+    },
+    "thickener": {
+     "o": "starch",
+     "quote": "1 tablespoon cornstarch"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "1/3 cup granulated sugar · 1/3 cup firmly packed brown sugar"
+    },
+    "spice": {
+     "o": "nutmeg",
+     "quote": "1/4 teaspoon nutmeg"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "1 tablespoon lemon juice"
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "1 tablespoon butter"
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "fat": {
+     "o": "mix",
+     "quote": "6 tablespoons unsalted butter · 4 tablespoons Crisco"
+    }
+   },
+   "x": {
+    "sugar in the crust": "1 tablespoon sugar"
+   }
+  },
+  {
+   "id": "foodcomalex",
+   "page": "foodcom-alex",
+   "url": "https://www.food.com/recipe/alexs-old-fashioned-apple-pie-184727",
+   "title": "Alex's Old Fashioned Apple Pie",
+   "by": "Alex, a home cook on Food.com",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "9 1/2 inch double crust pie"
+    },
+    "brown": {
+     "v": 27.983999999999998,
+     "quote": "1/2-2/3 cup brown sugar",
+     "per": 27.98
+    },
+    "lemon": {
+     "v": 3.0,
+     "quote": "1 tablespoon lemon juice",
+     "per": 3.0
+    },
+    "tstarch": {
+     "v": 3.75,
+     "quote": "1 -1 1/2 tablespoon cornstarch",
+     "per": 3.75
+    },
+    "cinnamon": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon cinnamon",
+     "per": 0.25
+    },
+    "nutmeg": {
+     "v": 0.125,
+     "quote": "1/8 teaspoon nutmeg",
+     "per": 0.12
+    },
+    "clove": {
+     "v": 0.125,
+     "quote": "1/8 teaspoon clove",
+     "per": 0.12
+    },
+    "fsalt": {
+     "v": 0.125,
+     "quote": "1/8 teaspoon salt",
+     "per": 0.12
+    },
+    "butter": {
+     "v": 4.5,
+     "quote": "1 1/2 tablespoons butter",
+     "per": 4.5
+    },
+    "flour": {
+     "v": 96.0,
+     "quote": "2 cups whole wheat flour",
+     "per": 96.0
+    },
+    "csalt": {
+     "v": 1.0,
+     "quote": "1 teaspoon salt",
+     "per": 1.0
+    },
+    "clard": {
+     "v": 32.016000000000005,
+     "quote": "2/3 cup chilled leaf lard",
+     "per": 32.02
+    },
+    "water": {
+     "v": 12.0,
+     "quote": "4 tablespoons water",
+     "per": 12.0
+    },
+    "hot": {
+     "v": 450.0,
+     "quote": "Preheat oven to 450 degrees"
+    },
+    "first": {
+     "v": 10.0,
+     "quote": "bake for 10 minutes"
+    },
+    "low": {
+     "v": 350.0,
+     "quote": "reduce heat to 350 degrees"
+    },
+    "then": {
+     "v": 37.5,
+     "quote": "bake until done 35-40 minutes"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "reduce heat to 350 degrees"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "place the apple mixture into the pie crust"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "make some slashes to allow steam to escape"
+    },
+    "thickener": {
+     "o": "starch",
+     "quote": "1 -1 1/2 tablespoon cornstarch"
+    },
+    "sugar": {
+     "o": "brown",
+     "quote": "1/2-2/3 cup brown sugar"
+    },
+    "spice": {
+     "o": "more",
+     "quote": "1/8 teaspoon clove"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "1 tablespoon lemon juice"
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "1 1/2 tablespoons butter"
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "wash": {
+     "o": "none",
+     "quote": ""
+    },
+    "fat": {
+     "o": "lard",
+     "quote": "2/3 cup chilled leaf lard"
+    }
+   },
+   "x": {
+    "vanilla": "1 teaspoon vanilla"
+   }
+  },
+  {
+   "id": "foodcomcountry",
+   "page": "foodcom-country",
+   "url": "https://www.food.com/recipe/old-fashioned-country-apple-pie-518868",
+   "title": "Old Fashioned Country Apple Pie",
+   "by": "a home cook on Food.com",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "Fit one circle into 9\" pie plate"
+    },
+    "apples": {
+     "v": 1134.0,
+     "quote": "2 1/2 lbs tart apples",
+     "per": 1134.0
+    },
+    "white": {
+     "v": 39.983999999999995,
+     "quote": "2/3-1 cup sugar",
+     "per": 39.98
+    },
+    "cinnamon": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon ground cinnamon",
+     "per": 0.25
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon ground nutmeg",
+     "per": 0.25
+    },
+    "flour": {
+     "v": 144.0,
+     "quote": "3 cups unbleached flour",
+     "per": 144.0
+    },
+    "csalt": {
+     "v": 1.5,
+     "quote": "1 1/2 teaspoons salt",
+     "per": 1.5
+    },
+    "cshort": {
+     "v": 48.0,
+     "quote": "1 cup Crisco shortening",
+     "per": 48.0
+    },
+    "water": {
+     "v": 18.0,
+     "quote": "6 tablespoons ice water",
+     "per": 18.0
+    },
+    "one": {
+     "v": 400.0,
+     "quote": "Bake in preheated hot 400 degree oven"
+    },
+    "allin": {
+     "v": 55.0,
+     "quote": "for 50-60 minutes"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "steady",
+     "quote": "Bake in preheated hot 400 degree oven for 50-60 minutes"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "Top with remaining apple slices"
+    },
+    "apple": {
+     "o": "tart",
+     "quote": "tart apples"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "Prick top crust with tines of fork"
+    },
+    "wash": {
+     "o": "milk",
+     "quote": "Brush top with cream"
+    },
+    "thickener": {
+     "o": "none",
+     "quote": ""
+    },
+    "sugar": {
+     "o": "white",
+     "quote": "2/3-1 cup sugar"
+    },
+    "spice": {
+     "o": "nutmeg",
+     "quote": "1/4 teaspoon ground nutmeg"
+    },
+    "acid": {
+     "o": "no",
+     "quote": ""
+    },
+    "butter": {
+     "o": "no",
+     "quote": ""
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "fat": {
+     "o": "short",
+     "quote": "1 cup Crisco shortening"
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "ontario",
+   "page": "ontario",
+   "url": "https://ontario.ca/foodland/recipes/traditional-ontario-apple-pie",
+   "title": "Traditional Ontario Apple Pie",
+   "by": "Foodland Ontario",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "9-inch (23 cm) pie plate"
+    },
+    "tflour": {
+     "v": 3.0,
+     "quote": "1 tbsp (15 mL) all-purpose flour",
+     "per": 3.0
+    },
+    "cinnamon": {
+     "v": 0.5,
+     "quote": "1/2 tsp (2 mL) cinnamon",
+     "per": 0.5
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "1/4 tsp (1 mL) nutmeg",
+     "per": 0.25
+    },
+    "butter": {
+     "v": 3.0,
+     "quote": "1 tbsp (15 mL) butter",
+     "per": 3.0
+    },
+    "flour": {
+     "v": 87.984,
+     "quote": "5-1/2 cups (1.4 L) all-purpose flour … divide into 6 portions",
+     "per": 87.98
+    },
+    "csalt": {
+     "v": 0.667,
+     "quote": "2 tsp (10 mL) salt … divide into 6 portions",
+     "per": 0.67
+    },
+    "clard": {
+     "v": 32.016000000000005,
+     "quote": "1 lb (454 g) lard … divide into 6 portions",
+     "per": 32.02
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "Bake in preheated 425°F (220°C) oven for 15 minutes"
+    },
+    "first": {
+     "v": 15.0,
+     "quote": "Bake in preheated 425°F (220°C) oven for 15 minutes"
+    },
+    "low": {
+     "v": 350.0,
+     "quote": "Reduce heat to 350°F"
+    },
+    "then": {
+     "v": 40.0,
+     "quote": "continue baking for 35 to 45 minutes"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "Reduce heat to 350°F"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "Place filling in pie shell"
+    },
+    "sugar": {
+     "o": "either",
+     "quote": "brown or granualted sugar"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "Cut several slashes as steam vents in top crust"
+    },
+    "thickener": {
+     "o": "flour",
+     "quote": "1 tbsp (15 mL) all-purpose flour"
+    },
+    "spice": {
+     "o": "nutmeg",
+     "quote": "1/4 tsp (1 mL) nutmeg"
+    },
+    "acid": {
+     "o": "no",
+     "quote": ""
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "1 tbsp (15 mL) butter"
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "wash": {
+     "o": "none",
+     "quote": ""
+    },
+    "fat": {
+     "o": "lard",
+     "quote": "1 lb (454 g) lard … divide into 6 portions"
+    }
+   },
+   "x": {
+    "vinegar in the crust": "1 tbsp (15 mL) vinegar"
+   }
+  },
+  {
+   "id": "edibleboston",
+   "page": "edibleboston",
+   "url": "https://www.edibleboston.com/blog/3253",
+   "title": "Old-Fashioned Apple Pie with Flaky Lard Crust",
+   "by": "Edible Boston",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "Fit the larger into a 9-inch pie pan"
+    },
+    "apples": {
+     "v": 1360.8000000000002,
+     "quote": "3 pounds tart firm apples",
+     "per": 1360.8
+    },
+    "butter": {
+     "v": 6.0,
+     "quote": "2 tablespoons unsalted butter",
+     "per": 6.0
+    },
+    "flour": {
+     "v": 120.0,
+     "quote": "2½ cups flour",
+     "per": 120.0
+    },
+    "csalt": {
+     "v": 1.0,
+     "quote": "1 teaspoon salt",
+     "per": 1.0
+    },
+    "clard": {
+     "v": 36.0,
+     "quote": "¾ cup lard (6 ounces)",
+     "per": 36.0
+    },
+    "water": {
+     "v": 21.0,
+     "quote": "6 to 8 tablespoons ice water",
+     "per": 21.0
+    },
+    "chill": {
+     "v": 60.0,
+     "quote": "Chill for an hour or more"
+    },
+    "hot": {
+     "v": 400.0,
+     "quote": "Preheat the oven to 400°"
+    },
+    "first": {
+     "v": 20.0,
+     "quote": "bake in the preheated oven for 20 minutes"
+    },
+    "low": {
+     "v": 350.0,
+     "quote": "Lower the heat to 350°"
+    },
+    "then": {
+     "v": 30.0,
+     "quote": "bake about 30 minutes longer"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "Lower the heat to 350°"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "spread the apples in the pie pan"
+    },
+    "sugar": {
+     "o": "either",
+     "quote": "½ cup sugar, brown or white"
+    },
+    "spice": {
+     "o": "more",
+     "quote": "1 tablespoon mixed ground spices such as cinnamon, allspice, nutmeg and ginger"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "Stir the lemon juice into the apples"
+    },
+    "apple": {
+     "o": "tart",
+     "quote": "tart firm apples"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "Cut vents in the top for the steam escape"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "Brush the surface lightly a little beaten egg"
+    },
+    "thickener": {
+     "o": "none",
+     "quote": ""
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "2 tablespoons unsalted butter"
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "fat": {
+     "o": "lard",
+     "quote": "¾ cup lard (6 ounces)"
+    }
+   },
+   "x": {
+    "vinegar in the crust": "2 tablespoons lemon juice or cider vinegar",
+    "sugar in the crust": "2 tablespoons sugar"
+   }
+  },
+  {
+   "id": "justapinch",
+   "page": "justapinch-blue",
+   "url": "https://www.justapinch.com/print/dessert/pie/apple-pie-the-best-apple-pie.html",
+   "title": "Apple Pie \"The Best Apple Pie\"",
+   "by": "a home cook on Just a Pinch",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "9-inch pie plate"
+    },
+    "white": {
+     "v": 48.0,
+     "quote": "1 cup(s) sugar",
+     "per": 48.0
+    },
+    "cinnamon": {
+     "v": 2.0,
+     "quote": "2 teaspoon(s) cinnamon",
+     "per": 2.0
+    },
+    "butter": {
+     "v": 3.0,
+     "quote": "1 tablespoon(s) butter",
+     "per": 3.0
+    },
+    "flour": {
+     "v": 96.0,
+     "quote": "2 cup(s) all-purpose flour",
+     "per": 96.0
+    },
+    "csalt": {
+     "v": 1.0,
+     "quote": "1 teaspoon(s) salt",
+     "per": 1.0
+    },
+    "clard": {
+     "v": 32.016000000000005,
+     "quote": "2/3 cup(s) lard",
+     "per": 32.02
+    },
+    "water": {
+     "v": 10.5,
+     "quote": "Add 3-4 tablespoons of cold water",
+     "per": 10.5
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "preheated 425 degree oven for 15 minutes"
+    },
+    "first": {
+     "v": 15.0,
+     "quote": "preheated 425 degree oven for 15 minutes"
+    },
+    "low": {
+     "v": 350.0,
+     "quote": "then turn it down to 350"
+    },
+    "then": {
+     "v": 45.0,
+     "quote": "Bake an additional 45 minutes"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "then turn it down to 350"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "Arrange apples in the pie plate"
+    },
+    "thickener": {
+     "o": "either",
+     "quote": "1 tablespoon(s) all-purpose flour or corn starch"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "Squeeze with fresh lemon juice"
+    },
+    "apple": {
+     "o": "mix",
+     "quote": "large Granny Smith apples … large Macintosh apples … large Cortland apples"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "cut out three small shapes for steam to escape"
+    },
+    "sugar": {
+     "o": "white",
+     "quote": "1 cup(s) sugar"
+    },
+    "spice": {
+     "o": "cinnamon",
+     "quote": "2 teaspoon(s) cinnamon"
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "1 tablespoon(s) butter"
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "wash": {
+     "o": "none",
+     "quote": ""
+    },
+    "fat": {
+     "o": "lard",
+     "quote": "2/3 cup(s) lard"
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "kingarthur",
+   "page": "kingarthur",
+   "url": "https://www.kingarthurbaking.com/recipes/apple-pie-recipe",
+   "title": "Apple Pie",
+   "by": "King Arthur Baking",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "9\" pie pan that's at least 1 1/2\" to 2\" deep"
+    },
+    "apples": {
+     "v": 1474.2,
+     "quote": "from about 3 1/4 pounds whole apples",
+     "per": 1474.2
+    },
+    "white": {
+     "v": 36.0,
+     "quote": "3/4 cup (149g) granulated sugar",
+     "per": 36.0
+    },
+    "lemon": {
+     "v": 6.0,
+     "quote": "2 tablespoons (28g) lemon juice",
+     "per": 6.0
+    },
+    "tflour": {
+     "v": 6.0,
+     "quote": "2 tablespoons (14g) King Arthur Unbleached All-Purpose Flour",
+     "per": 6.0
+    },
+    "tstarch": {
+     "v": 6.0,
+     "quote": "2 tablespoons (14g) cornstarch",
+     "per": 6.0
+    },
+    "cinnamon": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cinnamon",
+     "per": 1.0
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon ground nutmeg",
+     "per": 0.25
+    },
+    "allspice": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon ground allspice",
+     "per": 0.25
+    },
+    "fsalt": {
+     "v": 0.5,
+     "quote": "1/2 teaspoon table salt",
+     "per": 0.5
+    },
+    "butter": {
+     "v": 6.0,
+     "quote": "2 tablespoons (28g) butter",
+     "per": 6.0
+    },
+    "flour": {
+     "v": 120.0,
+     "quote": "2 1/2 cups (300g) King Arthur Unbleached All-Purpose Flour",
+     "per": 120.0
+    },
+    "csalt": {
+     "v": 0.75,
+     "quote": "3/4 teaspoon table salt",
+     "per": 0.75
+    },
+    "cbutter": {
+     "v": 24.0,
+     "quote": "8 tablespoons (113g) unsalted butter, cold",
+     "per": 24.0
+    },
+    "cshort": {
+     "v": 15.984000000000002,
+     "quote": "1/3 cup (60g) vegetable shortening",
+     "per": 15.98
+    },
+    "water": {
+     "v": 25.5,
+     "quote": "7 to 10 tablespoons (99g to 142g) ice water",
+     "per": 25.5
+    },
+    "chill": {
+     "v": 30.0,
+     "quote": "refrigerate for 30 minutes before rolling"
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "Preheat the oven to 425°F"
+    },
+    "first": {
+     "v": 20.0,
+     "quote": "Bake the pie for 20 minutes"
+    },
+    "low": {
+     "v": 375.0,
+     "quote": "reduce the oven temperature to 375°F"
+    },
+    "then": {
+     "v": 40.0,
+     "quote": "bake for 40 minutes more"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "reduce the oven temperature to 375°F"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "Spoon the apple filling into the pan"
+    },
+    "apple": {
+     "o": "mix",
+     "quote": "pick a combination"
+    },
+    "slice": {
+     "o": "eighth",
+     "quote": "about 1/8\" thick"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "Prick the crust all over with a fork"
+    },
+    "wash": {
+     "o": "either",
+     "quote": "milk or 1 large egg white beaten with 1 tablespoon water"
+    },
+    "thickener": {
+     "o": "both",
+     "quote": "2 tablespoons (14g) King Arthur Unbleached All-Purpose Flour · 2 tablespoons (14g) cornstarch"
+    },
+    "sugar": {
+     "o": "white",
+     "quote": "3/4 cup (149g) granulated sugar"
+    },
+    "spice": {
+     "o": "more",
+     "quote": "1/4 teaspoon ground allspice"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "2 tablespoons (28g) lemon juice"
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "2 tablespoons (28g) butter"
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "fat": {
+     "o": "mix",
+     "quote": "8 tablespoons (113g) unsalted butter, cold · 1/3 cup (60g) vegetable shortening"
+    }
+   },
+   "x": {
+    "vanilla": "2 teaspoons King Arthur Pure Vanilla Extract",
+    "boiled cider in the filling": "1/4 cup (85g) boiled cider",
+    "pie chilled before baking": "Place the pie in the refrigerator for 10 minutes"
+   }
+  },
+  {
+   "id": "saffitz",
+   "page": "kingarthur-cinnamon",
+   "url": "https://www.kingarthurbaking.com/recipes/cinnamon-and-sugar-apple-pie-recipe",
+   "title": "Cinnamon-and-Sugar Apple Pie",
+   "by": "Claire Saffitz for King Arthur",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "Transfer the round to a 9\" pie pan"
+    },
+    "apples": {
+     "v": 1360.8000000000002,
+     "quote": "3 pounds (1360g) apples",
+     "per": 1360.8
+    },
+    "white": {
+     "v": 15.984000000000002,
+     "quote": "1/3 cup (66g) granulated sugar",
+     "per": 15.98
+    },
+    "brown": {
+     "v": 15.984000000000002,
+     "quote": "1/3 cup (71g) dark brown sugar",
+     "per": 15.98
+    },
+    "tstarch": {
+     "v": 9.0,
+     "quote": "3 tablespoons (21g) cornstarch",
+     "per": 9.0
+    },
+    "cinnamon": {
+     "v": 2.5,
+     "quote": "2 1/2 teaspoons ground cinnamon",
+     "per": 2.5
+    },
+    "butter": {
+     "v": 9.0,
+     "quote": "3 tablespoons (42g) unsalted butter, melted",
+     "per": 9.0
+    },
+    "hot": {
+     "v": 400.0,
+     "quote": "Preheat the oven to 400°F"
+    },
+    "first": {
+     "v": 20.0,
+     "quote": "bake for 20 minutes"
+    },
+    "low": {
+     "v": 350.0,
+     "quote": "reduce the oven temperature to 350°F"
+    },
+    "then": {
+     "v": 75.0,
+     "quote": "another 1 hour to 1 hour 30 minutes"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "reduce the oven temperature to 350°F"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "transfer about 1/4 of the apple filling into the pan"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "2 teaspoons cider vinegar"
+    },
+    "slice": {
+     "o": "half",
+     "quote": "cut into 1/2\"-thick wedges"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "cut several slits in the top"
+    },
+    "floor": {
+     "o": "rack",
+     "quote": "with a rack in the lower third"
+    },
+    "wash": {
+     "o": "butter",
+     "quote": "Brush the entire surface of the pie with the remaining 1 tablespoon melted butter"
+    },
+    "thickener": {
+     "o": "starch",
+     "quote": "3 tablespoons (21g) cornstarch"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "1/3 cup (66g) granulated sugar · 1/3 cup (71g) dark brown sugar"
+    },
+    "spice": {
+     "o": "cinnamon",
+     "quote": "2 1/2 teaspoons ground cinnamon"
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "3 tablespoons (42g) unsalted butter, melted"
+    }
+   },
+   "x": {
+    "vanilla": "2 teaspoons King Arthur Pure Vanilla Extract",
+    "pie chilled before baking": "Freeze the assembled pie until the pastry is cold and firm, 10 to 15 minutes"
+   }
+  },
+  {
+   "id": "allrecipes",
+   "page": "allrecipes",
+   "url": "https://www.allrecipes.com/recipe/12682/apple-pie-by-grandma-ople/",
+   "title": "Apple Pie by Grandma Ople",
+   "by": "Allrecipes",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "9-inch pie pan"
+    },
+    "white": {
+     "v": 24.0,
+     "quote": "0.5 cup white sugar",
+     "per": 24.0
+    },
+    "brown": {
+     "v": 24.0,
+     "quote": "0.5 cup packed brown sugar",
+     "per": 24.0
+    },
+    "tflour": {
+     "v": 9.0,
+     "quote": "3 tablespoons all-purpose flour",
+     "per": 9.0
+    },
+    "sbutter": {
+     "v": 24.0,
+     "quote": "0.5 cup unsalted butter",
+     "per": 24.0
+    },
+    "swater": {
+     "v": 12.0,
+     "quote": "0.25 cup water",
+     "per": 12.0
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "Preheat the oven to 425 degrees F"
+    },
+    "first": {
+     "v": 15.0,
+     "quote": "Bake in the preheated oven for 15 minutes"
+    },
+    "low": {
+     "v": 350.0,
+     "quote": "Reduce the oven temperature to 350 degrees F"
+    },
+    "then": {
+     "v": 40.0,
+     "quote": "35 to 45 minutes"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "Reduce the oven temperature to 350 degrees F"
+    },
+    "prep": {
+     "o": "sauce",
+     "quote": "Slowly pour the sugar-butter mixture over the lattice"
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "0.5 cup unsalted butter"
+    },
+    "apple": {
+     "o": "tart",
+     "quote": "8 small Granny Smith apples"
+    },
+    "top": {
+     "o": "lattice",
+     "quote": "Continue alternating and weaving in the remaining strips to form a lattice"
+    },
+    "fat": {
+     "o": "bought",
+     "quote": "1 (9 inch) double-crust pie pastry, thawed"
+    },
+    "thickener": {
+     "o": "flour",
+     "quote": "3 tablespoons all-purpose flour"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "0.5 cup white sugar · 0.5 cup packed brown sugar"
+    },
+    "spice": {
+     "o": "none",
+     "quote": ""
+    },
+    "acid": {
+     "o": "no",
+     "quote": ""
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "wash": {
+     "o": "none",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "natasha",
+   "page": "natasha",
+   "url": "https://natashaskitchen.com/apple-pie-recipe/",
+   "title": "The Best Apple Pie",
+   "by": "Natasha's Kitchen",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "transfer it to the 9\" pie plate"
+    },
+    "apples": {
+     "v": 1020.6,
+     "quote": "2 1/4 lbs Granny Smith Apples",
+     "per": 1020.6
+    },
+    "white": {
+     "v": 48.0,
+     "quote": "1 cup granulated sugar",
+     "per": 48.0
+    },
+    "tflour": {
+     "v": 9.0,
+     "quote": "3 Tbsp all-purpose flour",
+     "per": 9.0
+    },
+    "cinnamon": {
+     "v": 1.5,
+     "quote": "1 1/2 tsp cinnamon",
+     "per": 1.5
+    },
+    "sbutter": {
+     "v": 24.0,
+     "quote": "8 Tbsp unsalted butter",
+     "per": 24.0
+    },
+    "swater": {
+     "v": 12.0,
+     "quote": "1/4 cup water",
+     "per": 12.0
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "Bake at 425˚F"
+    },
+    "first": {
+     "v": 15.0,
+     "quote": "in the center of the oven for 15 minutes"
+    },
+    "low": {
+     "v": 350.0,
+     "quote": "Reduce the heat to 350˚F"
+    },
+    "then": {
+     "v": 45.0,
+     "quote": "continue baking for another 45 minutes"
+    },
+    "cool": {
+     "v": 2.5,
+     "quote": "Rest at room temperature 2-3 hours before serving"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "Reduce the heat to 350˚F"
+    },
+    "prep": {
+     "o": "sauce",
+     "quote": "Pour it over the apples right away"
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "8 Tbsp unsalted butter"
+    },
+    "apple": {
+     "o": "tart",
+     "quote": "Granny Smith Apples"
+    },
+    "slice": {
+     "o": "quarter",
+     "quote": "about 1/4-inch thick"
+    },
+    "top": {
+     "o": "lattice",
+     "quote": "Arrange strips in a woven lattice pattern"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "brush the top with egg mixture"
+    },
+    "thickener": {
+     "o": "flour",
+     "quote": "3 Tbsp all-purpose flour"
+    },
+    "sugar": {
+     "o": "white",
+     "quote": "1 cup granulated sugar"
+    },
+    "spice": {
+     "o": "cinnamon",
+     "quote": "1 1/2 tsp cinnamon"
+    },
+    "acid": {
+     "o": "no",
+     "quote": ""
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "pillsbury",
+   "page": "pillsbury",
+   "url": "https://www.pillsbury.com/recipes/perfect-apple-pie/1fc2b60f-0a4f-441e-ad93-8bbd00fe5334",
+   "title": "Perfect Apple Pie",
+   "by": "Pillsbury",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "9-inch glass pie plate"
+    },
+    "apples": {
+     "v": 907.2,
+     "quote": "6 medium-sized apples (2 lb)",
+     "per": 907.2
+    },
+    "white": {
+     "v": 36.0,
+     "quote": "3/4 cup sugar",
+     "per": 36.0
+    },
+    "lemon": {
+     "v": 3.0,
+     "quote": "1 tablespoon lemon juice",
+     "per": 3.0
+    },
+    "tflour": {
+     "v": 6.0,
+     "quote": "2 tablespoons all-purpose flour",
+     "per": 6.0
+    },
+    "cinnamon": {
+     "v": 0.75,
+     "quote": "3/4 teaspoon ground cinnamon",
+     "per": 0.75
+    },
+    "nutmeg": {
+     "v": 0.125,
+     "quote": "1/8 teaspoon ground nutmeg",
+     "per": 0.12
+    },
+    "fsalt": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon salt",
+     "per": 0.25
+    },
+    "one": {
+     "v": 425.0,
+     "quote": "Heat oven to 425°F"
+    },
+    "allin": {
+     "v": 42.5,
+     "quote": "Bake pie on middle oven rack for 15 minutes … Bake an additional 25 to 30 minutes"
+    },
+    "cool": {
+     "v": 2.0,
+     "quote": "Cool on cooling rack at least 2 hours"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "steady",
+     "quote": "Heat oven to 425°F … Bake an additional 25 to 30 minutes"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "Spoon filling into crust-lined pie plate"
+    },
+    "slice": {
+     "o": "quarter",
+     "quote": "about 1/4-inch thick"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "cut slits or shapes in several places in top crust"
+    },
+    "fat": {
+     "o": "bought",
+     "quote": "refrigerated Pillsbury™ Pie Crusts"
+    },
+    "thickener": {
+     "o": "flour",
+     "quote": "2 tablespoons all-purpose flour"
+    },
+    "sugar": {
+     "o": "white",
+     "quote": "3/4 cup sugar"
+    },
+    "spice": {
+     "o": "nutmeg",
+     "quote": "1/8 teaspoon ground nutmeg"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "1 tablespoon lemon juice"
+    },
+    "butter": {
+     "o": "no",
+     "quote": ""
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "wash": {
+     "o": "none",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "preppykitchen",
+   "page": "preppykitchen",
+   "url": "https://preppykitchen.com/apple-pie/",
+   "title": "Apple Pie",
+   "by": "Preppy Kitchen",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "Line a 9-inch pie pan"
+    },
+    "apples": {
+     "v": 1360.8000000000002,
+     "quote": "3 pounds apples",
+     "per": 1360.8
+    },
+    "white": {
+     "v": 48.0,
+     "quote": "1 cup granulated sugar",
+     "per": 48.0
+    },
+    "lemon": {
+     "v": 6.0,
+     "quote": "2 tablespoons lemon juice",
+     "per": 6.0
+    },
+    "tflour": {
+     "v": 24.0,
+     "quote": "½ cup all-purpose flour",
+     "per": 24.0
+    },
+    "cinnamon": {
+     "v": 1.5,
+     "quote": "1½ teaspoons ground cinnamon",
+     "per": 1.5
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "¼ teaspoon ground nutmeg",
+     "per": 0.25
+    },
+    "butter": {
+     "v": 6.0,
+     "quote": "2 tablespoons unsalted butter",
+     "per": 6.0
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "Bake for 20 minutes at 425°F"
+    },
+    "first": {
+     "v": 20.0,
+     "quote": "Bake for 20 minutes at 425°F"
+    },
+    "low": {
+     "v": 375.0,
+     "quote": "Reduce the heat to 375°F"
+    },
+    "then": {
+     "v": 55.0,
+     "quote": "about 50 minutes to 1 hour"
+    },
+    "cool": {
+     "v": 4.0,
+     "quote": "about 4 hours before slicing"
+    },
+    "done": {
+     "v": 195.0,
+     "quote": "It should reach about 195°F"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "Reduce the heat to 375°F"
+    },
+    "prep": {
+     "o": "raw",
+     "quote": "Pour the apple filling into the crust"
+    },
+    "top": {
+     "o": "either",
+     "quote": "for a solid top, or cut the dough and arrange in the desired pattern"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "Brush the crust with the beaten egg"
+    },
+    "thickener": {
+     "o": "flour",
+     "quote": "½ cup all-purpose flour"
+    },
+    "sugar": {
+     "o": "white",
+     "quote": "1 cup granulated sugar"
+    },
+    "spice": {
+     "o": "nutmeg",
+     "quote": "¼ teaspoon ground nutmeg"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "2 tablespoons lemon juice"
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "2 tablespoons unsalted butter"
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "tastesbetter",
+   "page": "tastesbetter",
+   "url": "https://tastesbetterfromscratch.com/apple-pie/",
+   "title": "Homemade Apple Pie",
+   "by": "Tastes Better From Scratch",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "Place crust inside a 9-inch pie plate"
+    },
+    "apples": {
+     "v": 1360.8000000000002,
+     "quote": "3 lbs apples",
+     "per": 1360.8
+    },
+    "white": {
+     "v": 39.0,
+     "quote": "¾ cup + 1 tablespoon granulated sugar",
+     "per": 39.0
+    },
+    "tflour": {
+     "v": 6.0,
+     "quote": "2 Tablespoons all-purpose flour",
+     "per": 6.0
+    },
+    "tstarch": {
+     "v": 2.0,
+     "quote": "2 teaspoons cornstarch",
+     "per": 2.0
+    },
+    "lemon": {
+     "v": 1.0,
+     "quote": "1 teaspoon lemon juice",
+     "per": 1.0
+    },
+    "cinnamon": {
+     "v": 2.0,
+     "quote": "2 teaspoons ground cinnamon",
+     "per": 2.0
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon ground nutmeg",
+     "per": 0.25
+    },
+    "allspice": {
+     "v": 0.5,
+     "quote": "1/2 teaspoon ground allspice",
+     "per": 0.5
+    },
+    "clove": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon ground cloves",
+     "per": 0.25
+    },
+    "fsalt": {
+     "v": 0.5,
+     "quote": "1/2 teaspoon kosher salt",
+     "per": 0.5
+    },
+    "butter": {
+     "v": 9.0,
+     "quote": "3 Tablespoons unsalted butter",
+     "per": 9.0
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "to 425 degrees F"
+    },
+    "first": {
+     "v": 20.0,
+     "quote": "bake for 20 minutes"
+    },
+    "low": {
+     "v": 375.0,
+     "quote": "reduce temperature to 375 degrees F"
+    },
+    "then": {
+     "v": 35.0,
+     "quote": "about 30 to 40 more minutes"
+    },
+    "cool": {
+     "v": 2.5,
+     "quote": "at least 2-3 hours"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "reduce temperature to 375 degrees F"
+    },
+    "prep": {
+     "o": "cook",
+     "quote": "Cook the apple mixture for 3-5 minutes, until the apples are slightly tender"
+    },
+    "apple": {
+     "o": "mix",
+     "quote": "3 large Granny Smith and 3 large Honeycrisp"
+    },
+    "top": {
+     "o": "either",
+     "quote": "or make a simple lattice crust"
+    },
+    "floor": {
+     "o": "sheet",
+     "quote": "Cooking the pie on a hot baking sheet will help the bottom crust crisp"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "Lightly brush the top of the pie with egg wash"
+    },
+    "thickener": {
+     "o": "both",
+     "quote": "2 Tablespoons all-purpose flour · 2 teaspoons cornstarch"
+    },
+    "sugar": {
+     "o": "white",
+     "quote": "¾ cup + 1 tablespoon granulated sugar"
+    },
+    "spice": {
+     "o": "more",
+     "quote": "1/2 teaspoon ground allspice"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "1 teaspoon lemon juice"
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "3 Tablespoons unsalted butter"
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "loveandlemons",
+   "page": "loveandlemons",
+   "url": "https://www.loveandlemons.com/apple-pie-recipe/",
+   "title": "Best Apple Pie",
+   "by": "Love and Lemons",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "Transfer it to your pie plate"
+    },
+    "apples": {
+     "v": 1814.4,
+     "quote": "4 pounds good baking apples",
+     "per": 1814.4
+    },
+    "white": {
+     "v": 15.984000000000002,
+     "quote": "⅓ cup cane sugar",
+     "per": 15.98
+    },
+    "brown": {
+     "v": 15.984000000000002,
+     "quote": "⅓ cup packed brown sugar",
+     "per": 15.98
+    },
+    "lemon": {
+     "v": 3.0,
+     "quote": "1 tablespoon fresh lemon juice",
+     "per": 3.0
+    },
+    "tstarch": {
+     "v": 6.0,
+     "quote": "2 tablespoons cornstarch",
+     "per": 6.0
+    },
+    "fsalt": {
+     "v": 0.25,
+     "quote": "¼ teaspoon sea salt",
+     "per": 0.25
+    },
+    "chill": {
+     "v": 120.0,
+     "quote": "chilled at least 2 hours"
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "preheat the oven to 425°F"
+    },
+    "first": {
+     "v": 20.0,
+     "quote": "Bake for 20 minutes"
+    },
+    "low": {
+     "v": 375.0,
+     "quote": "reduce the heat to 375°F"
+    },
+    "then": {
+     "v": 50.0,
+     "quote": "bake for 45 to 55 minutes"
+    },
+    "cool": {
+     "v": 3.0,
+     "quote": "before slicing and serving, at least 3 hours"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "reduce the heat to 375°F"
+    },
+    "prep": {
+     "o": "cook",
+     "quote": "Cook, stirring, until the apples soften slightly, about 5 minutes"
+    },
+    "spice": {
+     "o": "more",
+     "quote": "1 tablespoon Apple Pie Spice"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "cut several steam vents in the crust"
+    },
+    "floor": {
+     "o": "sheet",
+     "quote": "Place the pie on the hot baking sheet in the oven"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "Brush the top crust (but not the crimped edges) with the egg wash"
+    },
+    "thickener": {
+     "o": "starch",
+     "quote": "2 tablespoons cornstarch"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "⅓ cup cane sugar · ⅓ cup packed brown sugar"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "1 tablespoon fresh lemon juice"
+    },
+    "butter": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {
+    "vanilla": "½ teaspoon vanilla extract"
+   }
+  },
+  {
+   "id": "inspiredtaste",
+   "page": "inspiredtaste",
+   "url": "https://www.inspiredtaste.net/43362/apple-pie/",
+   "title": "Best Apple Pie We've Ever Made",
+   "by": "Inspired Taste",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "Makes one (9-inch) pie"
+    },
+    "apples": {
+     "v": 1927.8000000000002,
+     "quote": "4 ¼ pounds (1.9 kg) baking apples",
+     "per": 1927.8
+    },
+    "white": {
+     "v": 24.0,
+     "quote": "½ cup (100 g) granulated sugar",
+     "per": 24.0
+    },
+    "brown": {
+     "v": 24.0,
+     "quote": "½ cup (100 g) light or dark brown sugar",
+     "per": 24.0
+    },
+    "tstarch": {
+     "v": 6.0,
+     "quote": "2 tablespoons (16 g) cornstarch",
+     "per": 6.0
+    },
+    "cinnamon": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cinnamon",
+     "per": 1.0
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "¼ teaspoon freshly grated nutmeg",
+     "per": 0.25
+    },
+    "allspice": {
+     "v": 0.25,
+     "quote": "¼ teaspoon ground allspice",
+     "per": 0.25
+    },
+    "ginger": {
+     "v": 0.25,
+     "quote": "¼ teaspoon ground ginger",
+     "per": 0.25
+    },
+    "cardamom": {
+     "v": 0.25,
+     "quote": "¼ teaspoon ground cardamom",
+     "per": 0.25
+    },
+    "fsalt": {
+     "v": 0.25,
+     "quote": "¼ teaspoon fine sea salt",
+     "per": 0.25
+    },
+    "butter": {
+     "v": 3.0,
+     "quote": "1 tablespoon butter",
+     "per": 3.0
+    },
+    "one": {
+     "v": 400.0,
+     "quote": "Heat the oven to 400°F"
+    },
+    "allin": {
+     "v": 75.0,
+     "quote": "bake for about 75 minutes"
+    },
+    "cool": {
+     "v": 2.0,
+     "quote": "Cool the pie without slicing it for at least 2 hours"
+    },
+    "done": {
+     "v": 195.0,
+     "quote": "Take it out when it reads 195°F"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "steady",
+     "quote": "bake for about 75 minutes"
+    },
+    "prep": {
+     "o": "rest",
+     "quote": "set aside on the counter for 1 hour"
+    },
+    "slice": {
+     "o": "quarter",
+     "quote": "slice into ¼-inch slices"
+    },
+    "top": {
+     "o": "either",
+     "quote": "Or cut it into strips and lattice the top"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "use it as an egg wash by lightly brushing the top crust"
+    },
+    "thickener": {
+     "o": "starch",
+     "quote": "2 tablespoons (16 g) cornstarch"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "½ cup (100 g) granulated sugar · ½ cup (100 g) light or dark brown sugar"
+    },
+    "spice": {
+     "o": "more",
+     "quote": "¼ teaspoon ground allspice"
+    },
+    "acid": {
+     "o": "no",
+     "quote": ""
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "1 tablespoon butter"
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "smittenkitchen",
+   "page": "smittenkitchen",
+   "url": "https://smittenkitchen.com/?p=37372",
+   "title": "Even More Perfect Apple Pie",
+   "by": "Smitten Kitchen",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "9-inch standard (not deep-dish) pie plate"
+    },
+    "apples": {
+     "v": 1984.5,
+     "quote": "4 1/4 to 4 1/2 pounds baking apples",
+     "per": 1984.5
+    },
+    "white": {
+     "v": 12.0,
+     "quote": "1/4 cup (50 grams) granulated sugar",
+     "per": 12.0
+    },
+    "brown": {
+     "v": 24.0,
+     "quote": "1/2 cup (95 grams) light or dark brown sugar",
+     "per": 24.0
+    },
+    "ttap": {
+     "v": 9.0,
+     "quote": "3 tablespoons tapioca flour or starch",
+     "per": 9.0
+    },
+    "cinnamon": {
+     "v": 2.0,
+     "quote": "2 teaspoons ground cinnamon",
+     "per": 2.0
+    },
+    "nutmeg": {
+     "v": 0.25,
+     "quote": "about 1/4 teaspoon ground",
+     "per": 0.25
+    },
+    "ginger": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon ground ginger",
+     "per": 0.25
+    },
+    "clove": {
+     "v": 0.125,
+     "quote": "1/8 teaspoon ground cloves",
+     "per": 0.12
+    },
+    "fsalt": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon fine sea or table salt",
+     "per": 0.25
+    },
+    "one": {
+     "v": 400.0,
+     "quote": "Heat oven: To 400°F"
+    },
+    "allin": {
+     "v": 75.0,
+     "quote": "Bake for 75 minutes"
+    },
+    "cool": {
+     "v": 1.0,
+     "quote": "Cool pie for at least one hour at room temperature"
+    },
+    "done": {
+     "v": 195.0,
+     "quote": "when the internal temperature reads 195°F"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "steady",
+     "quote": "Bake for 75 minutes, turning once or twice for even color"
+    },
+    "prep": {
+     "o": "rest",
+     "quote": "Set aside for 1 to 4 hours at room temperature"
+    },
+    "fat": {
+     "o": "butter",
+     "quote": "1 recipe All Butter, Really Flaky Pie Dough"
+    },
+    "acid": {
+     "o": "no",
+     "quote": "when I didn’t miss the flavor at all, I never bothered putting it back in"
+    },
+    "apple": {
+     "o": "mix",
+     "quote": "I like a mix of apples"
+    },
+    "slice": {
+     "o": "quarter",
+     "quote": "thin (scant 1/4-inch) slices"
+    },
+    "top": {
+     "o": "either",
+     "quote": "Either place your second pie dough round over the filling or cut it into strips to lattice the top"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "Brush top crust with egg"
+    },
+    "thickener": {
+     "o": "tapioca",
+     "quote": "3 tablespoons tapioca flour or starch"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "1/4 cup (50 grams) granulated sugar · 1/2 cup (95 grams) light or dark brown sugar"
+    },
+    "spice": {
+     "o": "more",
+     "quote": "1/8 teaspoon ground cloves"
+    },
+    "butter": {
+     "o": "no",
+     "quote": ""
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "staradvertiser",
+   "page": "staradvertiser",
+   "url": "https://www.staradvertiser.com/?p=1205380",
+   "title": "Classic Apple Pie",
+   "by": "The New York Times, in the Star-Advertiser",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "Dough for a 9-inch double crust pie"
+    },
+    "apples": {
+     "v": 1587.6000000000001,
+     "quote": "3 1/2 pounds firm, crisp apples",
+     "per": 1587.6
+    },
+    "white": {
+     "v": 6.0,
+     "quote": "2 tablespoons sugar",
+     "per": 6.0
+    },
+    "brown": {
+     "v": 24.0,
+     "quote": "1/2 cup/110 grams light brown sugar",
+     "per": 24.0
+    },
+    "lemon": {
+     "v": 1.5,
+     "quote": "1 1/2 teaspoons fresh lemon juice",
+     "per": 1.5
+    },
+    "tstarch": {
+     "v": 6.0,
+     "quote": "2 tablespoons cornstarch",
+     "per": 6.0
+    },
+    "cinnamon": {
+     "v": 1.0,
+     "quote": "1 teaspoon ground cinnamon",
+     "per": 1.0
+    },
+    "nutmeg": {
+     "v": 0.5,
+     "quote": "1/2 teaspoon grated nutmeg",
+     "per": 0.5
+    },
+    "ginger": {
+     "v": 0.5,
+     "quote": "1/2 teaspoon ground ginger",
+     "per": 0.5
+    },
+    "fsalt": {
+     "v": 0.25,
+     "quote": "1/4 teaspoon fine sea salt",
+     "per": 0.25
+    },
+    "butter": {
+     "v": 6.0,
+     "quote": "2 tablespoons unsalted butter",
+     "per": 6.0
+    },
+    "hot": {
+     "v": 425.0,
+     "quote": "heat oven to 425 degrees"
+    },
+    "first": {
+     "v": 20.0,
+     "quote": "bake for 20 minutes"
+    },
+    "low": {
+     "v": 375.0,
+     "quote": "Reduce heat to 375 degrees"
+    },
+    "then": {
+     "v": 35.0,
+     "quote": "another 30 to 40 minutes"
+    },
+    "cool": {
+     "v": 2.0,
+     "quote": "allow to cool for at least 2 hours"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "drop",
+     "quote": "Reduce heat to 375 degrees"
+    },
+    "prep": {
+     "o": "cook",
+     "quote": "cook until apples have softened completely but still hold their shape, about 17 to 25 minutes"
+    },
+    "apple": {
+     "o": "one",
+     "quote": "preferably all one kind so the slices cook evenly"
+    },
+    "slice": {
+     "o": "quarter",
+     "quote": "cut into 1/4-inch wedges"
+    },
+    "top": {
+     "o": "solid",
+     "quote": "cut some steam vents in the top of the crust"
+    },
+    "floor": {
+     "o": "sheet",
+     "quote": "Place pie on the hot sheet pan"
+    },
+    "wash": {
+     "o": "either",
+     "quote": "Heavy cream, milk or a beaten egg"
+    },
+    "thickener": {
+     "o": "starch",
+     "quote": "2 tablespoons cornstarch"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "2 tablespoons sugar · 1/2 cup/110 grams light brown sugar"
+    },
+    "spice": {
+     "o": "more",
+     "quote": "1/2 teaspoon ground ginger"
+    },
+    "acid": {
+     "o": "yes",
+     "quote": "1 1/2 teaspoons fresh lemon juice"
+    },
+    "butter": {
+     "o": "yes",
+     "quote": "2 tablespoons unsalted butter"
+    }
+   },
+   "x": {}
+  },
+  {
+   "id": "oliveandmango",
+   "page": "oliveandmango",
+   "url": "https://oliveandmango.com/classic-homemade-apple-pie",
+   "title": "Classic Homemade Apple Pie",
+   "by": "Olive & Mango",
+   "lang": "en",
+   "copies": [],
+   "q": {
+    "pie": {
+     "v": 1.0,
+     "quote": "one 9 inch deep dish pie"
+    },
+    "apples": {
+     "v": 2041.2,
+     "quote": "4½ pounds baking apples of choice",
+     "per": 2041.2
+    },
+    "white": {
+     "v": 12.0,
+     "quote": "¼ cup granulated sugar",
+     "per": 12.0
+    },
+    "brown": {
+     "v": 24.0,
+     "quote": "½ cup light or dark brown sugar",
+     "per": 24.0
+    },
+    "cinnamon": {
+     "v": 1.5,
+     "quote": "1½ teaspoon ground cinnamon",
+     "per": 1.5
+    },
+    "fsalt": {
+     "v": 0.25,
+     "quote": "¼ teaspoon salt",
+     "per": 0.25
+    },
+    "flour": {
+     "v": 120.0,
+     "quote": "2½ cups all-purpose flour",
+     "per": 120.0
+    },
+    "csalt": {
+     "v": 1.5,
+     "quote": "1½ teaspoons salt",
+     "per": 1.5
+    },
+    "cbutter": {
+     "v": 48.0,
+     "quote": "1 cup unsalted butter, cubed, and chilled",
+     "per": 48.0
+    },
+    "chill": {
+     "v": 60.0,
+     "quote": "chill for at least 1 hour"
+    },
+    "one": {
+     "v": 400.0,
+     "quote": "preheat the oven to 400°F"
+    },
+    "allin": {
+     "v": 75.0,
+     "quote": "bake for 75 minutes"
+    },
+    "cool": {
+     "v": 2.0,
+     "quote": "cool for at least 2 hours"
+    },
+    "done": {
+     "v": 195.0,
+     "quote": "reads 195°F"
+    }
+   },
+   "c": {
+    "heat": {
+     "o": "steady",
+     "quote": "bake for 75 minutes, turning once or twice for even color"
+    },
+    "prep": {
+     "o": "rest",
+     "quote": "Set aside for 1 to 4 hours at room temperature"
+    },
+    "thickener": {
+     "o": "either",
+     "quote": "3 tablespoons tapioca flour or corn starch"
+    },
+    "spice": {
+     "o": "more",
+     "quote": "1 teaspoon apple pie spice"
+    },
+    "slice": {
+     "o": "quarter",
+     "quote": "sliced thin (approx ¼ inch thick)"
+    },
+    "top": {
+     "o": "either",
+     "quote": "if making a lattice crust Or place over the filling if leaving whole"
+    },
+    "wash": {
+     "o": "egg",
+     "quote": "brush top crust and edges with it"
+    },
+    "sugar": {
+     "o": "both",
+     "quote": "¼ cup granulated sugar · ½ cup light or dark brown sugar"
+    },
+    "acid": {
+     "o": "no",
+     "quote": ""
+    },
+    "butter": {
+     "o": "no",
+     "quote": ""
+    },
+    "floor": {
+     "o": "no",
+     "quote": ""
+    },
+    "fat": {
+     "o": "butter",
+     "quote": "1 cup unsalted butter, cubed, and chilled"
+    }
+   },
+   "x": {
+    "vanilla": "1 teaspoon pure vanilla extract",
+    "sugar in the crust": "2 tablespoons granulated sugar",
+    "flour and sugar under the apples": "Sprinkle the base of the dough with remaining flour and brown sugar",
+    "pie chilled before baking": "Transfer to the freezer for 10-15 minutes or the fridge for 30 minutes to chill"
+   }
+  }
+ ],
+ "typical": {
+  "apples": {
+   "low": 1304.1,
+   "mid": 1360.8,
+   "high": 1842.75,
+   "n": 18
+  },
+  "white": {
+   "low": 14.98,
+   "mid": 24.0,
+   "high": 39.24,
+   "n": 22
+  },
+  "brown": {
+   "low": 15.98,
+   "mid": 24.0,
+   "high": 24.0,
+   "n": 16
+  },
+  "lemon": {
+   "low": 3.0,
+   "mid": 3.0,
+   "high": 3.0,
+   "n": 15
+  },
+  "tstarch": {
+   "low": 3.75,
+   "mid": 6.0,
+   "high": 6.0,
+   "n": 11
+  },
+  "cinnamon": {
+   "low": 0.5,
+   "mid": 1.0,
+   "high": 1.5,
+   "n": 23
+  },
+  "nutmeg": {
+   "low": 0.22,
+   "mid": 0.25,
+   "high": 0.25,
+   "n": 18
+  },
+  "fsalt": {
+   "low": 0.25,
+   "mid": 0.25,
+   "high": 0.25,
+   "n": 13
+  },
+  "flour": {
+   "low": 96.0,
+   "mid": 120.0,
+   "high": 120.0,
+   "n": 14
+  },
+  "csalt": {
+   "low": 0.73,
+   "mid": 1.0,
+   "high": 1.0,
+   "n": 14
+  },
+  "cbutter": {
+   "low": 24.0,
+   "mid": 48.0,
+   "high": 52.5,
+   "n": 8
+  },
+  "water": {
+   "low": 10.5,
+   "mid": 19.5,
+   "high": 21.0,
+   "n": 11
+  },
+  "chill": {
+   "low": 30.0,
+   "mid": 52.5,
+   "high": 105.0,
+   "n": 12
+  },
+  "hot": {
+   "low": 406.25,
+   "mid": 425.0,
+   "high": 425.0,
+   "n": 20
+  },
+  "first": {
+   "low": 15.0,
+   "mid": 20.0,
+   "high": 20.0,
+   "n": 20
+  },
+  "low": {
+   "low": 350.0,
+   "mid": 375.0,
+   "high": 375.0,
+   "n": 20
+  },
+  "then": {
+   "low": 35.62,
+   "mid": 40.0,
+   "high": 45.0,
+   "n": 20
+  },
+  "cool": {
+   "low": 2.0,
+   "mid": 2.5,
+   "high": 3.0,
+   "n": 15
+  },
+  "tflour": {
+   "low": 6.0,
+   "mid": 6.0,
+   "high": 9.0,
+   "n": 13
+  },
+  "butter": {
+   "low": 3.0,
+   "mid": 6.0,
+   "high": 6.0,
+   "n": 14
+  },
+  "cshort": {
+   "low": 13.99,
+   "mid": 15.98,
+   "high": 42.96,
+   "n": 5
+  },
+  "allspice": {
+   "low": 0.18,
+   "mid": 0.25,
+   "high": 0.38,
+   "n": 5
+  },
+  "done": {
+   "low": 195.0,
+   "mid": 195.0,
+   "high": 200.0,
+   "n": 6
+  },
+  "one": {
+   "low": 393.75,
+   "mid": 400.0,
+   "high": 406.25,
+   "n": 6
+  },
+  "allin": {
+   "low": 51.88,
+   "mid": 71.25,
+   "high": 75.0,
+   "n": 6
+  },
+  "cardamom": {
+   "low": 0.25,
+   "mid": 0.25,
+   "high": 0.25,
+   "n": 2
+  },
+  "clove": {
+   "low": 0.12,
+   "mid": 0.12,
+   "high": 0.25,
+   "n": 3
+  },
+  "clard": {
+   "low": 32.02,
+   "mid": 32.02,
+   "high": 35.01,
+   "n": 4
+  },
+  "sbutter": {
+   "low": 24.0,
+   "mid": 24.0,
+   "high": 24.0,
+   "n": 2
+  },
+  "swater": {
+   "low": 12.0,
+   "mid": 12.0,
+   "high": 12.0,
+   "n": 2
+  },
+  "ginger": {
+   "low": 0.25,
+   "mid": 0.25,
+   "high": 0.5,
+   "n": 3
+  },
+  "ttap": {
+   "low": 9.0,
+   "mid": 9.0,
+   "high": 9.0,
+   "n": 1
+  },
+  "white@both": {
+   "low": 12.0,
+   "mid": 15.98,
+   "high": 24.0,
+   "n": 14
+  },
+  "white@white": {
+   "low": 36.0,
+   "mid": 39.49,
+   "high": 48.0,
+   "n": 8
+  },
+  "brown@both": {
+   "low": 14.98,
+   "mid": 19.99,
+   "high": 24.0,
+   "n": 14
+  },
+  "brown@brown": {
+   "low": 27.98,
+   "mid": 37.99,
+   "high": 48.0,
+   "n": 2
+  },
+  "tflour@flour": {
+   "low": 6.0,
+   "mid": 9.0,
+   "high": 9.75,
+   "n": 10
+  },
+  "tflour@both": {
+   "low": 6.0,
+   "mid": 6.0,
+   "high": 6.0,
+   "n": 3
+  },
+  "tstarch@both": {
+   "low": 2.0,
+   "mid": 6.0,
+   "high": 6.0,
+   "n": 3
+  },
+  "tstarch@starch": {
+   "low": 3.94,
+   "mid": 6.0,
+   "high": 6.0,
+   "n": 8
+  },
+  "cbutter@butter": {
+   "low": 48.0,
+   "mid": 48.0,
+   "high": 54.0,
+   "n": 5
+  },
+  "cbutter@mix": {
+   "low": 18.0,
+   "mid": 24.0,
+   "high": 24.0,
+   "n": 3
+  },
+  "cshort@mix": {
+   "low": 12.0,
+   "mid": 15.98,
+   "high": 15.98,
+   "n": 3
+  },
+  "cshort@short": {
+   "low": 37.92,
+   "mid": 42.96,
+   "high": 48.0,
+   "n": 2
+  }
+ },
+ "flags": [],
+ "off": []
+}

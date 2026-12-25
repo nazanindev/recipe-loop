@@ -1,0 +1,524 @@
+@ chilipepper | chilipepper | Mexican Birria | Chili Pepper Madness | en |
+q meat 3.5 lb | 3.5 pound lamb shoulder
+q guajillo 5 each | 5 guajillo peppers
+q ancho 5 each | 5 ancho peppers
+q arbol 2.5 each | 2-3 chiles de arbol
+q garlic 5 each | 5 cloves garlic
+q onion 1 each | 1 large white onion
+q tomato 3 each | 3 large tomatoes
+q vinegar 0.5 cup | ½ cup apple cider vinegar
+q cumin 1 tsp | 1 teaspoon cumin
+q oregano 1 tbsp | 1 tablespoon dried Mexican oregano
+q cinnamon 1 tsp | 1 teaspoon cinnamon
+q salt 1 tbsp | 1 tablespoon sea salt
+q broth 4 cup | 4 cups beef stock
+q stove 3 h | Cover and cook at medium heat for 3 hours
+c meat lamb | 3.5 pound lamb shoulder
+c marinate long | marinate the meat in the refrigerator for 2 hours minimum. Overnight is better
+c brown first | sear the meat on all sides until browned
+c where stove | Cover and cook at medium heat for 3 hours
+c toast yes | Dry toast them in the hot pan 1-2 minutes per side
+c strain either | You can strain if you’d like for a smoother sauce
+c serve either | into bowls as a soup, or shred the meat and serve it up onto tortillas
+x ginger | 1 teaspoon ground ginger
+@ muybueno | muybueno | Birria de Res | Muy Bueno | en |
+q meat 4 lb | 4 pounds boneless beef chuck roast or beef shank
+q guajillo 8 each | 8 guajillo chiles
+q ancho 2 each | 2 ancho chiles
+q garlic 11 each | 8 garlic cloves … 3 garlic cloves
+q onion 0.75 each | 1/2 onion … 1/4 onion
+q oregano 0.5 tsp | 1/2 teaspoon dried oregano
+q bay 3 each | 3 bay leaves
+q broth 13 cup | 8 cups water … 5 cups water
+q slow 9 h | Cook on low for 8 to 10 hours
+c meat beef | 4 pounds boneless beef chuck roast or beef shank
+c where slow | Cook on low for 8 to 10 hours
+c strain yes | Strain the red chile sauce through a fine-mesh sieve
+c serve either | Serve birria (shredded beef) in a bowl with consommé as a stew … for crispy birria tacos
+@ houseofyumm | houseofyumm | Authentic Mexican Birria | House of Yumm | en |
+q meat 5 lb | 3 pounds chuck roast … 2 pounds short ribs
+q guajillo 8 each | 8 guajillo chiles
+q ancho 4 each | 4 ancho chiles
+q onion 1 each | 1 large onion
+q oregano 1 tsp | 1 teaspoon Mexican oregano
+q cumin 1 tsp | 1 teaspoon ground cumin
+q salt 2 tsp | 2 teaspoons salt
+q bay 2 each | 2 bay leaves
+q broth 7 cup | 5 cups water … 2 cups beef broth
+q stove 3.5 h | After 30 minutes, skim the top … continue to simmer for about 3 hours
+c meat beef | 3 pounds chuck roast
+c brown first | Sear for 2-3 minutes then turn to continue searing all sides
+c where stove | continue to simmer for about 3 hours
+c strain either | Strain the peppers if needed to remove bits of skin
+c serve stew | Serve in bowls as a stew
+x bouillon | 2 teaspoons chicken bouillon
+@ tastesbetter | tastesbetter | Beef Birria | Tastes Better From Scratch | en |
+q guajillo 8 each | 8 dried guajillo chile peppers
+q pasilla 3 each | 3 dried pasilla chile peppers
+q arbol 2.5 each | 2-3 dried arbol chile peppers
+q garlic 11 each | 1 head garlic ((10-12 cloves))
+q tomato 1.5 lb | 5 roma tomatoes (, quartered (about 1.5lb))
+q vinegar 2 tbsp | 2 tablespoons apple cider vinegar
+q stove 2.5 h | cook for 2 ½ hours or until meat is fall-off-the-bone tender
+c meat beef | 3 lb beef chuck roast
+c warm both | 4 or 5 whole cloves … 1 inch piece Mexican cinnamon stick
+c where stove | reduce heat to a simmer and cook for 2 ½ hours
+c strain yes | Pour mixture through a fine mesh strainer
+c serve stew | Add some shredded meat to bowls and pour broth on top
+x ginger | 1 teaspoon fresh minced ginger root
+@ saveurgoat | saveur-goat | Goat Birria (Jalisco-Style Goat Stew) | Saveur | en | rouses
+q meat 3 lb | 3 lb. bone-in goat shoulder
+q guajillo 1 each | 1 dried guajillo chile
+q garlic 5 each | 5 cloves garlic, unpeeled
+q onion 1 each | 1 medium white onion
+q vinegar 0.25 cup | 1⁄4 cup cider vinegar
+q cumin 0.5 tsp | 1⁄2 tsp. ground cumin
+q oregano 2 tsp | 2 tsp. dried oregano
+q cinnamon 0.5 tsp | 1⁄2 tsp. ground cinnamon
+q broth 2.5 cup | 1 cup boiling water … 1 1⁄2 cups chicken stock
+q stove 2 h | until goat is tender, about 2 hours
+c meat goat | 3 lb. bone-in goat shoulder
+c brown first | until browned, 18–20 minutes
+c where stove | simmer, covered and stirring occasionally, until goat is tender
+c toast yes | cook, flipping once, until lightly toasted, 3–4 minutes
+c tom tomatillo | 8 tomatillos, husked and cored
+c serve stew | return to pan. Stir in cilantro; serve with tortillas and lime wedges
+x ginger | 1 (2") piece ginger
+@ saveurlamb | saveur-lamb | Lamb Birria Tatemada | Paola Briseño González, Saveur | en |
+q meat 2.5 lb | One 2½-lb. lamb shoulder roast
+q guajillo 4 each | 4 dried guajillo chiles
+q cascabel 3 each | 3 dried cascabel chiles
+q ancho 2 each | 2 dried ancho chiles
+q garlic 4 each | 4 garlic cloves
+q onion 1 each | 1 small white onion
+q vinegar 0.333 cup | ⅓ cup apple cider vinegar
+q cumin 1 tbsp | 1 Tbsp. cumin seeds
+q oregano 1 tbsp | 1 Tbsp. dried oregano
+q clove 2 each | 2 cloves
+q broth 2.5 cup | 2½ cups of water
+q oven 3.67 h | 3–3½ hours. Uncover and continue baking until a dark crust forms on the meat, 20–30 minutes more
+q temp 325 F | preheat to 325°F
+c meat lamb | One 2½-lb. lamb shoulder roast
+c brown last | Uncover and continue baking until a dark crust forms on the meat
+c where oven | Cover and bake
+c toast yes | toast the guajillo, cascabel, and ancho chiles until fragrant
+c serve plain | trades the usual consommé for a rich adobo sauce
+x ginger | One 2-in. piece fresh ginger
+@ foodxp | foodxp | Birria de Chivo Estilo Jalisco | The Food XP | en |
+q meat 4.5 lb | 4½ pounds Goat Leg
+q ancho 3 each | 3 Ancho Chile Peppers
+q garlic 4 each | 2 Garlic cloves (peeled)
+q tomato 2 lb | 2 pounds Plum Tomatoes
+q vinegar 1 cup | 1 cup White Vinegar
+q clove 5 each | 3 Whole Cloves … 2 Whole Cloves
+q broth 2 cup | 2 cups Water
+c meat goat | 4½ pounds Goat Leg
+c marinate unclear | Now marinate your goat leg
+c where oven | Once done, bake it in the oven
+x ginger | 1 Ginger Root
+@ grupoanimal | grupoanimal | Birria de res estilo Jalisco | Grupo Animal | es |
+q meat 1 kg | 1 kg de carne de res
+q guajillo 5 each | 5 chiles guajillo
+q garlic 5 each | 5 dientes de ajo
+q onion 1 each | 1 cebolla grande
+q vinegar 0.25 cup | 1/4 de taza de vinagre
+q cumin 1 tbsp | 1 cucharada de comino en polvo
+q oregano 2 tsp | 2 cucharaditas de orégano
+q stove 4 h | Cocina durante 4 horas
+c meat beef | 1 kg de carne de res
+c marinate short | Deja reposar durante 30 minutos
+c where stove | calienta a fuego bajo
+c tom tomato | 2 tazas de caldillo de tomate
+c serve either | servir la birria con su caldo caliente o escurrir la carne y hacer taquitos
+@ animalcruda | grupoanimal-cruda | Birria de res | Azucena Pacheco, Animal Gourmet | es |
+q meat 1 kg | 1 kilo de carne de res
+q guajillo 2 each | 2 chiles guajillo
+q ancho 2 each | 2 chiles anchos
+q garlic 5 each | 5 dientes de ajo grandes
+q onion 1 each | 1 cebolla blanca
+q tomato 0.5 kg | ½ kilo de jitomate
+q vinegar 0.5 cup | ½ taza de vinagre blanco
+q cumin 0.5 tbsp | ½ cucharada de comino en polvo
+q oregano 1 tsp | 1 cucharadita de orégano en polvo
+q clove 2 each | 2 de clavos de olor
+q stove 4 h | cocinar durante 4 horas a fuego bajo
+c meat beef | 1 kilo de carne de res
+c marinate short | Dejar reposar media hora
+c where stove | cocinar durante 4 horas a fuego bajo
+c serve stew | Servir la birria de res con su caldo caliente
+@ excelsior | excelsior | Birria de res estilo Jalisco | Excélsior | es |
+q meat 1.75 kg | 1.5–2 kg de carne de res
+q guajillo 5 each | 5 chiles guajillo secos
+q ancho 4 each | 4 chiles anchos secos
+q pasilla 3 each | 3 chiles pasilla
+q garlic 5 each | 5 dientes de ajo
+q onion 1 each | 1 cebolla blanca grande
+q vinegar 0.25 cup | ¼ taza de vinagre blanco
+q cumin 1 tsp | 1 cucharadita de comino molido
+q oregano 1 tsp | 1 cucharadita de orégano mexicano
+q cinnamon 0.5 tsp | ½ cucharadita de canela molida
+q bay 2.5 each | Hojas de laurel (2–3 hojas)
+q stove 3.5 h | cocina a fuego lento durante 3–4 horas
+c meat beef | 1.5–2 kg de carne de res
+c marinate long | Refrigera por al menos 4 horas o toda la noche
+c warm both | ½ cucharadita de canela molida ½ cucharadita de clavo de olor molido
+c where stove | cocina a fuego lento durante 3–4 horas
+c strain either | cuela la salsa si prefieres una textura más fina
+c serve stew | Sirve la birria de res caliente con tortillas
+@ luznoticias | luznoticias | Birria de res estilo Jalisco | Eduardo Osuna, Luz Noticias | es |
+q meat 3 kg | 2 kg de carne de res sin grasa … 1 kg de costilla de res
+q guajillo 4 each | 4 unidades de chile guajillo
+q pasilla 4 each | 4 unidades de chile pasilla
+q garlic 6 each | 2 dientes de ajo … 4 unidades de dientes de ajo
+q onion 2 each | 1 cebolla blanca grande … 1 cebolla blanca
+q tomato 10 each | 10 jitomates
+q vinegar 0.25 cup | 1/4 de taza de vinagre
+q cumin 1 tsp | 1 cucharadita de cominos
+q clove 1 each | 1 clavo de olor
+q oven 2 h | Hornea durante aproximadamente 2 horas
+q temp 390 F | 2 horas a 200°C
+c meat beef | 2 kg de carne de res sin grasa
+c marinate long | Deja marinar toda la noche en el refrigerador
+c where oven | Hornea durante aproximadamente 2 horas
+c serve stew | Sirve la birria caliente acompañada de cebolla, cilantro, limón
+x beer | 1 cerveza clara de 355 ml
+x bouillon | 4 unidades de cubos de consomé de pollo
+x avocado leaves | Agrega hojas de aguacate
+@ directo | directo | Tacos de birria de res | Directo al Paladar | es |
+q garlic 4 each | 4 Dientes de ajo
+q tomato 2 each | 2 Tomate
+q vinegar 3 tbsp | 45ml Vinagre
+q cumin 1 tsp | 1teaspoon Comino molido
+q cinnamon 1 tsp | 1teaspoon Canela en polvo
+q arbol 1 each | 1g Chile de árbol
+q stove 2 h | En olla normal suele tardar unas 2 horas
+c meat beef | 2 Ossobuco 400 Aguja de ternera
+c brown first | marca la carne en otra olla con un poco de aceite hasta que quede bien dorada
+c where stove | En olla normal suele tardar unas 2 horas
+c chiles open | 1g Chile ancho 2g Chile mulato 2g Chile pasilla
+c toast yes | después tostarlos ligeramente en una sartén
+c strain yes | Yo recomiendo colarla después
+c serve tacos | se usa para dorar las tortillas
+@ meteored | meteored | Birria jalisciense | Meteored México | es |
+q meat 1 kg | 1 kilo de pierna o espaldilla de chivo
+q guajillo 3 each | 3 chiles guajillos
+q ancho 2 each | 2 chiles ancho
+q pasilla 2 each | 2 chiles pasilla
+q garlic 3 each | 2 dientes de ajo … Un diente de ajo
+q onion 0.75 each | 1/2 cebolla … Un cuarto de cebolla
+q vinegar 0.5 cup | 1/2 taza de vinagre blanco
+q stove 3 h | En olla tradicional tardará aproximadamente tres horas
+c meat goat | 1 kilo de pierna o espaldilla de chivo
+c marinate long | Una noche antes … Untar todo el adobo en la carne
+c where either | En olla express … Para olla de cocción lenta … En olla tradicional
+c hot chip | 1 chile morita
+c serve either | formar los tacos; decorar con cebolla y cilantro
+@ mexdesconocido | mexdesconocido | Birria | México Desconocido | es |
+q meat 1.25 kg | 1/2 kilo de carne maciza de chivo o ternera … 1/4 kilo de chamorro … 1/2 kilo de costilla
+q guajillo 5 each | 5 chiles de árbol, 5 juajillo, 5 pasilla y 3 chiles anchos
+q ancho 3 each | 5 chiles de árbol, 5 juajillo, 5 pasilla y 3 chiles anchos
+q pasilla 5 each | 5 chiles de árbol, 5 juajillo, 5 pasilla y 3 chiles anchos
+q arbol 5 each | 5 chiles de árbol, 5 juajillo, 5 pasilla y 3 chiles anchos
+q garlic 3 each | 3 dientes de ajo
+q onion 2 each | 2 cebollas
+q tomato 1 kg | 1 kg de jitomate asado
+q vinegar 1 cup | 1 taza de vinagre
+c meat either | carne maciza de chivo o ternera
+c marinate long | se deja reposar de un día para otro
+c brown last | métela en una charola al horno durante 10 minutos para que se dore
+c where stove | se pone a cocer la carne con el adobo y la mejorana hasta que esté blanda
+c toast yes | todos secos tostados y sin semillas
+c strain yes | Se cuela y se añade sal al gusto
+c serve either | La presentación es a gusto del comensal
+x ginger | Jengibre
+x orange juice | 2 naranjas agrias
+@ ecured | ecured | Birria casera | EcuRed | es |
+q meat 2 kg | 2 kilos de carne de res para birria
+q guajillo 8 each | 8 chiles guajillo
+q pasilla 8 each | 8 chiles pasilla
+q garlic 2 each | 2 dientes de ajo
+q onion 0.5 each | 0.5 cebolla
+q cumin 1 tsp | 1 cucharadita de comino
+q oregano 1 tbsp | 1 cucharada de orégano
+q clove 1 each | 1 clavo de olor
+q broth 3 l | tres litros de agua
+q stove 3 h | Cocinar a fuego medio durante tres horas
+c meat beef | 2 kilos de carne de res para birria
+c marinate long | Marinar la carne en la salsa durante mínimo, cuatro horas
+c where stove | Cocinar a fuego medio durante tres horas
+c serve stew | Sirve con un poco de cebolla picada
+@ vice | vice | Birria | Munchies, VICE | es |
+q meat 2 kg | 2 kg de lobo de cordero
+q ancho 2 each | 2 chiles anchos
+q pasilla 3 each | 3 chiles pasilla
+q cascabel 4 each | 4 chiles cascabel
+q garlic 5 each | 5 dientes de ajo
+q tomato 0.5 kg | 1/2 kg de jitomates
+q vinegar 0.333 cup | 1/3 taza de vinagre de manzana
+q cumin 0.5 tbsp | 1/2 cda de semillas de comino
+q oregano 0.5 tbsp | 1/2 cda de orégano seco
+q clove 2 each | 2 clavos
+q salt 1.5 tbsp | 1 cda de sal kosher … 1/2 cucharada de sal kosher
+q oven 4.5 h | aproximadamente de 4 a 5 horas
+c meat lamb | 2 kg de lobo de cordero
+c marinate long | colócala en el refrigerador para marinar
+c where oven | Coloca la olla en el horno
+c toast yes | Voltea los chiles hasta que estén fragantes
+c serve stew | Sirve un montón de la carne con el caldo de birria en platos hondos
+@ downshiftology | downshiftology | Birria (Slow Cooker) | Downshiftology | en |
+q meat 4 lb | 4 pounds beef chuck roast
+q guajillo 10 each | 10 guajillo chiles
+q ancho 5 each | 5 ancho chilies
+q arbol 3 each | 3 arbol chilies
+q garlic 6 each | 6 garlic cloves
+q onion 1 each | 1 white onion
+q tomato 2 each | 2 Roma tomatoes
+q vinegar 2 tbsp | 2 tablespoons apple cider vinegar
+q cumin 1 tsp | 1 teaspoon ground cumin
+q oregano 1 tsp | 1 teaspoon dried Mexican oregano
+q cinnamon 0.5 tsp | ½ teaspoon ground cinnamon
+q salt 2 tsp | 2 teaspoons kosher salt
+q bay 3 each | 3 bay leaves
+q broth 3 cup | 2 cups low-sodium beef broth … 1 cup of the remaining water
+q slow 8.5 h | Cook on low for 8 to 9 hours
+c meat beef | 4 pounds beef chuck roast
+c warm both | ½ teaspoon ground cloves ½ teaspoon ground cinnamon
+c where slow | Cook on low for 8 to 9 hours
+c serve stew | transfer to bowls with the consommé for a traditional birria stew
+x ginger | ¼ teaspoon ground ginger
+@ patijinich | patijinich | Jalisco-style Birria | Pati Jinich | en | sbs-lamb
+q meat 4.5 lb | 4 to 5 pounds bone-in lamb shoulder
+q ancho 4 each | 4 dried ancho chiles
+q guajillo 4 each | 4 dried guajillo chiles
+q cascabel 4 each | 4 dried cascabel chiles
+q garlic 6 each | 6 garlic cloves
+q vinegar 0.333 cup | ⅓ cup white distilled vinegar
+q cumin 1 tsp | 1 teaspoon cumin seeds
+q oregano 1 tbsp | 1 tablespoon dried oregano
+q clove 4 each | 4 whole cloves
+q salt 4 tsp | 4 teaspoons kosher salt
+q broth 4 cup | cover with 4 cups of water
+q oven 3.33 h | roast in the oven for 2½ to 3 hours. Uncover and continue roasting for another 35 minutes
+q temp 375 F | Preheat the oven to 375℉
+c meat lamb | 4 to 5 pounds bone-in lamb shoulder
+c marinate long | anywhere from 24 to 48 hours
+c brown last | Uncover and continue roasting for another 35 minutes
+c where oven | roast in the oven for 2½ to 3 hours
+c hot chip | 3 dried morita chipotle chiles
+c toast yes | Toast the dried chiles for a minute per side
+c serve either | you have many choices
+@ sbsgoat | sbs-goat | Slow-cooked goat (birria) | SBS Food | en |
+q meat 6 kg | 6 kg goat pieces, bone in
+q guajillo 10 each | 10 guajillo chillies
+q garlic 3 each | 2 garlic cloves … 1 garlic clove
+q tomato 12 each | 12 tomatoes
+q vinegar 2 tsp | 2 tsp white vinegar
+q cumin 3 tsp | 2 tsp cumin seeds … 1 tsp cumin seeds
+q oregano 3 tsp | 2 tsp Mexican oregano … 1 tsp Mexican oregano
+q clove 7 each | 4 cloves … 3 cloves
+q salt 5 tsp | 4–6 tsp salt
+q bay 3 each | 2 Mexican bay leaves … 1 Mexican bay leaf
+c meat goat | 6 kg goat pieces, bone in
+c brown last | Bake the goat, uncovered, for 1–2 hours or until coloured
+c where steam | Cook for 18–20 hours without removing the lid
+c strain yes | Pass the mixture through a fine sieve
+c serve stew | Ladle the broth over the meat
+@ honestfood | honestfood | Jalisco Style Birria | Hank Shaw, Hunter Angler Gardener Cook | en |
+q meat 4 lb | 4 pounds shoulder or neck roast
+q onion 1 each | 1 white onion
+q tomato 2 lb | 2 pounds Roma tomatoes
+q vinegar 0.25 cup | 1/4 cup pineapple or cider vinegar
+q cumin 2 tsp | 2 teaspoons cumin seeds
+q oregano 1 tbsp | 1 tablespoon dried Mexican oregano
+q clove 5 each | 4 to 6 whole cloves
+q salt 1 tbsp | 1 tablespoon salt
+q bay 3 each | 3 bay leaves
+q oven 4 h | Let it cook for at least 4 hours before checking
+q temp 275 F | preheat the oven to 275°F
+c meat either | 4 pounds shoulder or neck roast
+c marinate long | let it sit overnight, or at the very least an hour
+c where oven | put the pot in the oven
+c chiles either | 12 guajillo or ancho chiles
+c serve either | Let them make their own tacos as they wish
+x beer | 1 cup Mexican beer
+x banana leaf | Banana leaves
+@ nopalito | nopalito | Nopalito's Birria al Res | Gonzalo Guzmán, San Francisco Chronicle | en |
+q meat 8 lb | 8 pounds beef short ribs
+q ancho 22 each | 22 dried ancho chiles
+q cascabel 18 each | 18 dried cascabel chiles
+q garlic 17 each | 8 cloves garlic … 6 cloves garlic … 3 cloves garlic
+q onion 0.5 each | ½ medium white onion
+q tomato 4 lb | 8 cups (64 ounces) canned diced tomatoes
+q vinegar 0.25 cup | ¼ cup white vinegar
+q cumin 1 tsp | 1 teaspoon ground cumin
+q oregano 4.5 tsp | 1 tablespoon plus 1½ teaspoons dried oregano
+q bay 10 each | 7 bay leaves … 3 bay leaves
+q oven 3 h | Cook until very tender, about 3 hours
+q temp 325 F | preheat the oven to 325 degrees
+c meat beef | 8 pounds beef short ribs
+c marinate long | let it rest in the refrigerator overnight
+c brown first | the meat is golden brown on all sides
+c warm clove | 2 teaspoons whole cloves
+c where oven | transfer to the oven
+c serve stew | add the meat to the sauce
+x ginger | 1½ teaspoons ground ginger
+x beer | 1 cup dark Mexican beer
+x banana leaf | 1 large banana leaf (optional)
+@ cookscountry | cookscountry | Quesabirria Tacos | Cook's Country | en |
+q meat 3.5 lb | 3½ pounds boneless beef chuck roast or short ribs
+q guajillo 6 each | About 6 dried guajillo chiles
+q garlic 8 each | 8 garlic cloves
+q onion 1 each | 1 onion, quartered
+q oregano 1 tbsp | 1 tablespoon Mexican oregano
+q cinnamon 0.5 tsp | ½ teaspoon ground cinnamon
+q salt 4 tsp | 4 teaspoons table salt
+q bay 4 each | 4 bay leaves
+q broth 8 cup | 2 quarts water
+q stove 2.5 h | simmer until meat is tender, about 2½ hours
+c meat beef | 3½ pounds boneless beef chuck roast or short ribs
+c where stove | simmer until meat is tender
+c strain yes | Strain processed broth through fine-mesh strainer
+c serve tacos | Drag 1 side of 3 tortillas through reserved birria fat
+@ foodrepublic | foodrepublic | Saucy Birria Tacos | Food Republic | en |
+q meat 3.5 lb | 1 ½ pounds beef chuck roast … 2 pounds beef short ribs
+q guajillo 4 each | 4 dried guajillo chiles
+q garlic 4 each | 4 cloves of garlic
+q onion 1 each | 1 medium yellow onion
+q vinegar 0.25 cup | ¼ cup apple cider vinegar
+q cumin 1 tsp | 1 teaspoon cumin
+q oregano 2 tsp | 2 teaspoons Mexican oregano
+q salt 1 tbsp | 1 tablespoon kosher salt
+q bay 2 each | 2 bay leaves
+q broth 4 cup | 1 (32-ounce) carton beef stock
+q oven 3 h | cook for 3 hours, until the meat is tender
+q temp 300 F | Preheat oven to 300 F
+c meat beef | 1 ½ pounds beef chuck roast
+c marinate long | refrigerate for a minimum of 4 hours, or ideally overnight
+c warm cinnamon | 2 cinnamon sticks
+c where oven | Transfer to the oven
+c hot chip | chipotle peppers in adobo sauce
+c tom tomato | ½ cup crushed tomatoes
+c serve tacos | Dip a tortilla into the broth and add to the skillet
+@ wellseasoned | wellseasoned | Crispy & Cheesy Quesabirria Tacos | Well Seasoned Studio | en |
+q meat 5.5 lb | 3 lbs boneless beef chuck roast … 2-3 lbs bone-in beef short ribs
+q guajillo 8 each | 8 dried guajillo chili peppers
+q ancho 4 each | 4 dried ancho chili pepper
+q arbol 4 each | 4 dried chile de Arbol
+q garlic 6 each | 6 cloves garlic
+q onion 1 each | 1 large white onion
+q tomato 2 each | 2 large tomatoes
+q vinegar 2 tbsp | 2 Tbsp apple cider vinegar
+q cumin 1 tbsp | 1 Tbsp cumin seeds
+q oregano 1 tbsp | 1 Tbsp dried Mexican oregano
+q bay 3 each | 3 dried bay leaves
+q broth 4 cup | 4 cups beef broth
+q stove 4 h | simmer for 4 hours, or until the meat is very tender
+c meat beef | 3 lbs boneless beef chuck roast
+c brown first | Sear the meat on all sides
+c warm cinnamon | 1 cinnamon stick
+c where stove | simmer for 4 hours
+c strain yes | strain through a fine mesh sieve
+c serve tacos | Dip a corn tortilla into the braising liquid
+@ cookierookie | cookierookie | Birria Tacos | The Cookie Rookie | en |
+q meat 4.5 lb | 3 lbs. chuck roast … 1 ½ lbs. bone-in short ribs
+q guajillo 6 each | 6 dried guajillo chiles
+q ancho 4 each | 4 dried ancho chiles
+q garlic 8 each | 8 cloves garlic
+q onion 1 each | 1 white onion
+q tomato 3 each | 3 vine tomatoes
+q vinegar 0.25 cup | ¼ cup apple cider vinegar
+q cumin 2 tsp | 2 tsp ground cumin
+q oregano 2 tsp | 2 tsp dried oregano
+q broth 4 cup | 4 cups low-sodium beef broth
+q stove 3.5 h | cook for at least 3-4 hours
+c meat beef | 3 lbs. chuck roast
+c brown first | sear the roast on all sides
+c warm cinnamon | 1 cinnamon stick
+c where stove | reduce heat to medium-low, and cook for at least 3-4 hours
+c serve tacos | dip the tortilla in the reserved liquid
+x orange juice | ½ cup orange juice
+@ iheartnaptime | iheartnaptime | Birria Tacos | I Heart Naptime | en |
+q meat 3 lb | 2 pounds chuck roast … 1 pounds bone-in short ribs
+q guajillo 4 each | 4 dried guajillo chiles
+q onion 0.5 each | 1/2 large white onion
+q cumin 1 tsp | 1 teaspoon ground cumin
+q oregano 0.5 tsp | 1/2 teaspoon dried oregano
+q salt 1 tsp | 1 teaspoon Kosher salt
+q bay 3 each | 3 bay leaves
+q broth 5 cup | 5 cups hot water
+q stove 3.5 h | simmer 30 minutes … for 3 hours, or until the beef is tender
+c meat beef | 2 pounds chuck roast
+c where stove | Cover and simmer
+c strain either | Strain the pepper mixture if any peel remains
+c serve tacos | Dip 1 tortilla into the skimmed broth
+x bouillon | 1 1/2 Tablespoons chicken bouillon
+@ nasheats | nasheats | Beef Birria Tacos | House of Nash Eats | en |
+q meat 6.5 lb | 4-5 pounds chuck roast … 2 pounds bone-in beef short ribs
+q guajillo 8 each | 8 dried guajillo chilis
+q onion 1 each | 1 large white onion
+q cumin 1 tsp | 1 teaspoon ground cumin
+q oregano 2 tsp | 2 teaspoons Mexican oregano
+q salt 2 tsp | 2 teaspoons coarse kosher salt
+q bay 3 each | 3 bay leaves
+q broth 8 cup | 8 cups beef broth
+q stove 3.5 h | cook for 30 minutes … Cover and simmer for 3 hours
+c meat beef | 4-5 pounds chuck roast
+c brown first | sear the meat in the hot oil on all sides
+c where stove | Cover and simmer for 3 hours
+c strain yes | Strain and press through a fine mesh sieve
+c serve tacos | Dip each corn tortilla into the reserved grease
+@ platings | platings | Birria de Borrego | Platings & Pairings | en |
+q meat 2 lb | 2 pounds leg of lamb
+q onion 1 each | 1 large onion
+q cumin 2 tsp | 2 teaspoons cumin
+q oregano 2 tsp | 2 teaspoons oregano
+q broth 3.5 cup | 2 cups beef stock … 12 ounces light beer
+q stove 2.92 h | Cover and cook for 2 1/2 hours … additional 20-30 minutes
+c meat lamb | 2 pounds leg of lamb
+c brown first | Add half the lamb and brown
+c where stove | Cover and cook for 2 1/2 hours
+c chiles open | 2 chipotles in adobo sauce
+c hot chip | 2 chipotles in adobo sauce
+c tom tomato | 2 Tablespoons tomato paste
+c serve stew | Serve with rice, red onions, cilantro
+x beer | 12 ounces light beer
+@ cozymeal | cozymeal | Quesabirria Tacos | Cozymeal | en |
+q meat 4 lb | 3 lb beef chuck roast … 1 lb short ribs
+q guajillo 4 each | 4 dried guajillo chiles
+q ancho 3 each | 3 dried ancho chiles
+q arbol 2 each | 2 dried arbol chiles
+q garlic 6 each | 6 garlic cloves
+q onion 1 each | 1 large yellow onion
+q tomato 15 oz | 15 oz can of crushed tomatoes
+q vinegar 2 tbsp | 2 tbsp apple cider vinegar
+q cumin 1 tsp | 1 tsp ground cumin
+q oregano 1 tbsp | 1 tbsp dried oregano
+q bay 2 each | 2 bay leaves
+q broth 5 cup | 5 cup(s) low-sodium beef broth
+q temp 325 F | Preheat the oven to 325
+q oven 1.25 h | Cook until the beef is tender, cooked through and the sauce has thickened, about 1-1½ hours
+c meat beef | 3 lb beef chuck roast
+c brown first | searing all sides until golden brown
+c where oven | transfer the pot into the oven
+c strain yes | Use a large fine-mesh strainer
+c serve tacos | Dip a corn tortilla
+@ isabeleats | isabeleats | Beef Birria Tacos | Isabel Eats | en |
+q meat 4.5 lb | 4 to 5 pounds chuck roast
+q guajillo 12 each | 12 guajillo chiles
+q ancho 5 each | 5 ancho chiles
+q arbol 5 each | 5 árbol chiles
+q garlic 5 each | 5 cloves garlic
+q onion 0.5 each | ½ medium yellow onion
+q tomato 2 each | 2 large Roma tomatoes
+q vinegar 0.25 cup | ¼ cup distilled white vinegar
+q cumin 1 tsp | 1 teaspoon ground cumin
+q oregano 1 tsp | 1 teaspoon dried Mexican oregano
+q bay 3 each | 3 bay leaves
+q broth 3 cup | 1 cup of the chile-soaked cooking water … 2 cups beef broth
+q stove 3.25 h | simmer for 3 to 3 ½ hours
+c meat beef | 4 to 5 pounds chuck roast
+c brown first | sear on all sides until browned
+c warm both | 1 4-inch Mexican cinnamon stick … ½ teaspoon ground cloves
+c where stove | cover, and simmer for 3 to 3 ½ hours
+c strain yes | Strain the blended sauce through a fine mesh strainer
+c serve tacos | This is the oil you'll use to fry the tortillas

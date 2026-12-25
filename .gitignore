@@ -1,0 +1,4 @@
+data/*/raw/
+data/*/proposal.json
+.DS_Store
+__pycache__/

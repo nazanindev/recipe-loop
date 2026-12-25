@@ -1,0 +1,535 @@
+# @ id | page | title | who | lang | copies      q ingredient amount unit | exact words      c fork option | exact words      x extra | exact words
+@ sbs-lamb | sbs-dizi-lamb | Lamb and chickpea stew (dizi) | Feast magazine, SBS | en |
+q meat 3 shank | 3 lamb shanks
+q chickpea 180 g | 180 g (1 cup) dried chickpeas
+q bean 200 g | 200 g (1 cup) dried cannellini beans
+q onion 1 each | 1 onion, cut into 2 cm wedges
+q potato 3 each | 3 potatoes, peeled, roughly chopped
+q tomato 4 each | 4 tomatoes, peeled, chopped
+q paste 2 tbsp | 2 tbsp tomato paste
+q lime 2 each | 2 Persian dried limes
+q garlic 3 each | 3 garlic cloves, thinly sliced
+q turmeric 2 tsp | 2 tsp ground turmeric
+q water 2 l | Add 2 litres water
+c meat lamb | 3 lamb shanks
+c sear sear | cook, turning, for 6 minutes or until browned all over
+c frypaste straight | Add 2 litres water, tomato paste, onion, garlic
+c limetime early | tomato paste, onion, garlic, turmeric, dried limes and coriander roots. Bring to a simmer
+c salt early | Season lamb with salt and pepper, and cook
+c potato late | cover and cook for 2 hours or until lamb is just tender.Add potatoes
+x coriander root | 6 coriander roots, washed, finely chopped
+@ sbs-dizi | sbs-dizi | Dizi | SBS Food | en |
+q meat 2 oz | 2 oz boned lamb shoulder
+q chickpea 0.25 cup | ¼ cup dried chickpeas
+q bean 0.25 cup | ¼ cup dried white beans
+q onion 1 each | 1 brown onion
+q potato 6 small | 6 small potatoes
+q tomato 1 each | 1 tomato
+q turmeric 1 tsp | 1 tsp turmeric
+c meat lamb | 2 oz boned lamb shoulder
+c sear raw | arrange the lamb, the beans and the turmeric and a little cold water
+c salt late | The next morning, place one whole chat potato (skin on) into each container along with a quarter of an onion and one tomato wedge and add salt and pepper
+c potato late | The next morning, place one whole chat potato
+@ atk | atk-multicooker | Multicooker Abgoosht | America's Test Kitchen | en | atk-instantpot
+q meat 2 lb | 2 pounds lamb shoulder chops
+q chickpea 8 oz | 8 ounces (1¼ cups) dried chickpeas
+q onion 1 each | 1 yellow onion, quartered
+q potato 1 lb | 1 pound Yukon Gold potatoes
+q tomato 2 each | 2 tomatoes, cored and quartered
+q paste 1 tbsp | 1 tablespoon tomato paste
+q lime 2 each | 2 limu omani
+q garlic 2 each | 2 garlic cloves
+q turmeric 1 tsp | 1 teaspoon ground turmeric
+q cinnamon - - | ½ cinnamon stick
+q water 7 cup | 7 cups water
+c meat lamb | 2 pounds lamb shoulder chops
+c sear raw | Add chickpeas, 7 cups water, lamb, potatoes, tomatoes
+c frypaste straight | yellow onion, limu omani, tomato paste, garlic, salt
+c limetime early | yellow onion, limu omani, tomato paste, garlic, salt
+c salt early | garlic, salt, pepper, turmeric, and cinnamon stick to multicooker
+c potato start | Add chickpeas, 7 cups water, lamb, potatoes, tomatoes
+x saffron | Pinch saffron threads
+@ unicorns | unicorns | Abgoosht (Persian Lamb, Potato and Chickpea Stew) | Unicorns in the Kitchen | en |
+q meat 1.5 lb | 1 1/2 lb lamb shank
+q chickpea 1 can | 15 oz Canned chickpeas
+q bean 1 can | 15 oz Canned white beans
+q onion 2 each | 2 Onions (quartered)
+q potato 3 large | 3 large Potatoes
+q tomato 3 large | 3 large Tomatoes
+q paste 4 tbsp | 4 tbsp Tomato paste
+q lime 4 each | 4 Persian dried limes
+q turmeric 1 tsp | 1 tsp Turmeric
+q cinnamon - - | 1 Cinnamon stick
+q water 5.5 cup | Add 5-6 cups of water
+c meat lamb | 1 1/2 lb lamb shank
+c sear raw | Place the lamb in a heavy-bottomed pot or Dutch oven along with the onions, tomatoes
+c frypaste fried | Add the tomato paste and cook for about 5 minutes, stirring constantly
+c limetime late | Pierce the dried limes with a fork and add them to the pot. Cover and cook for an additional 10 minutes
+c potato late | Add the potatoes, chickpeas, and white beans. Simmer covered over medium heat for another 30 minutes
+@ proportional | proportional | Abgoosht (Persian Lamb & Bean Stew) | Candice Walker, Proportional Plate | en |
+q meat 2 lb | 2 lbs. lamb boneless
+q chickpea 4 oz | 4 oz. chickpeas
+q bean 4 oz | 2 oz. red kidney beans, 2 oz. white beans
+q onion 1 each | 1 yellow onion large
+q potato 1 lb | 1 lb. potatoes yukon gold or red
+q tomato 0.75 lb | ¾ lb. tomatoes roma or vine
+q paste 3 tbsp | 3 tbsp tomato paste
+q garlic 5 each | 5 garlic cloves sliced
+q turmeric 2 tsp | 2 tsp ground turmeric
+q cinnamon - - | 1 cinnamon stick
+c meat lamb | 2 lbs. lamb boneless
+c sear raw | Place the lamb in a large pot and cover it with water
+c frypaste straight | Stir in the tomato paste, diluting it with a bit of broth
+c salt early | spices (including 1 teaspoon of salt), and beans to the pot
+c potato late | Remove the cinnamon stick. Stir in the tomato paste, diluting it with a bit of broth before returning it to the pot. Add the potatoes
+x cumin | 2 tsp ground cumin
+@ dana-haeri | surfiran | Abgusht | Jila Dana-Haeri, New Persian Cooking (via Surfiran) | en |
+q meat 4 shank | 4 lamb shoulder shanks (or 3 leg shanks)
+q splitpea 100 g | 100 g/3½ oz split peas
+q bean 1 can | 200 g/7 oz canned red kidney beans
+q onion 1 large | 1 large onion
+q potato 3 each | 3 medium potatoes
+q paste 2 tsp | 2 heaped teaspoons tomato purée/tomato paste
+q lime 2 each | 2 dried limes, washed, dried and pierced
+q turmeric 2 tsp | 2 teaspoons turmeric
+q water 1 l | 1 litre/1¾ pints boiling water
+c meat lamb | 4 lamb shoulder shanks
+c sear sear | Add the lamb shanks and turn to seal on all sides. The meat should not be browned at this stage
+c frypaste straight | Drain and add the potatoes and the tomato purée/tomato paste to the pan and stir to mix
+c limetime early | Drain the split peas and add to the pan, then add the dried limes
+c salt late | until the potatoes are cooked, approximately 30 minutes. Season to taste
+c potato late | Drain and add the potatoes and the tomato purée/tomato paste to the pan
+x saffron | 2 tablespoons liquid saffron
+x lemon or verjuice | 3 tablespoons lemon juice
+@ foodcom | foodcom | Abgousht | Food.com | en |
+q meat 0.5 lb | 1/2 lb meat, with bones
+q chickpea 1 cup | 1 cup garbanzo beans
+q bean 1 cup | 1 cup dried white bean
+q onion 1 each | 1 medium onion, peeled
+q potato 1 each | 1 medium potato, peeled
+q tomato 1 each | 1 medium tomatoes
+q lime 2 each | 2 whole dried lemons
+q turmeric 1 tbsp | 1 tablespoon turmeric
+c meat open | 1/2 lb meat, with bones
+c sear raw | Wash the meat and put it in a medium size pot
+c salt early | add the beans, the onion, turmeric, salt and pepper and let it cook for 1-2 hours
+c potato late | Next, add the potato, rice, and the tomato
+x wheat or rice | 1/2 cup long grain rice
+x raw onion mashed in | While mashing the ingredients, you can also add finely chopped raw onions
+@ familyspice | familyspice | Instant Pot Abgoosht | Family Spice | en |
+q meat 4.25 lb | 4 to 4.5 lbs beef shank with bone
+q chickpea 4.5 oz | 4.5 oz dried garbanzo beans
+q bean 4.5 oz | 4.5 oz dried white beans
+q onion 2 each | 2 medium onions
+q potato 2 lb | 2 lbs russet potatoes
+q paste 1 tbsp | 1 tbsp tomato paste
+q lime 3 each | 3 large dried limes
+q turmeric 0.5 tsp | 1/2 tsp turmeric
+q water 4 cup | 4 cups beef broth
+c meat beef | 4 to 4.5 lbs beef shank with bone
+c sear sear | In batches brown the shanks on both sides
+c frypaste straight | Whisk together tomato past with beef broth then pour into the pot
+c limetime early | Pierce the dried limes all over with a sharp knife and press them into the pot
+c salt early | Season meat with 1 tsp kosher salt
+c potato start | Start adding the shanks, chopped potatoes and beans back into the pot
+@ crescent | crescent | Abgoosht (Meat Potato Soup) | The Delicious Crescent | en |
+q meat 2.5 lb | 2½ pounds lamb shanks
+q chickpea 0.5 cup | ½ cup dried chickpeas
+q bean 0.5 cup | ½ cup dried navy beans
+q onion 2 large | 2 yellow onions (large, peeled, quartered)
+q potato 1.5 lb | 1½ lb potatoes
+q tomato 1 lb | 1 lb tomatoes
+q paste 1 tbsp | 1 tablespoon tomato paste
+q lime 4 each | 4 dried limes
+q garlic 4 each | 4 cloves garlic
+q turmeric 1 tsp | 1 teaspoon turmeric
+q water 2 qt | 2 quarts water
+c meat lamb | 2½ pounds lamb shanks
+c sear raw | add meat, beans, onions, garlic, turmeric, salt, black pepper and water
+c frypaste straight | Add potatoes, tomatoes, tomato paste, advieh, dried limes
+c limetime late | Add potatoes, tomatoes, tomato paste, advieh, dried limes or lime juice and continue to simmer until the meat, beans and potatoes are fork tender, about 45 minutes
+c salt early | add meat, beans, onions, garlic, turmeric, salt, black pepper and water
+c potato late | Add potatoes, tomatoes, tomato paste, advieh
+x saffron | ½ teaspoon saffron
+@ caspianchef | caspianchef | Abgoosht | The Caspian Chef | en |
+q meat 2 lb | 2 lbs beef short ribs or shank
+q chickpea 1 cup | 1 cup garbanzo beans
+q bean 1 cup | 1 cup great northern or navy beans
+q onion 1 large | 1 large onion
+q potato 3 large | 3 large russet potatoes
+q tomato 4 each | 4 medium tomatoes
+q paste 2 tbsp | 2 tablespoons tomato paste
+q lime 2 each | 2 whole dried Limu-Omani
+q garlic 6 each | 6 cloves garlic
+q turmeric 1 tsp | 1 teaspoon turmeric
+q water 7 cup | 6-8 cups water
+c meat beef | 2 lbs beef short ribs or shank
+c sear raw | Place the meat, onions, garlic, water, beans and wheat and turmeric in a large, heavy pot
+c frypaste straight | Add the remaining ingredients. Keep covered
+c limetime late | Add the remaining ingredients. Keep covered and continue to simmer for another 45 to 60 minutes
+c salt late | Add the remaining ingredients. Keep covered
+c potato late | Add the remaining ingredients. Keep covered
+x wheat or rice | 1/2 cup wheat berries
+@ minette | squarespace-2012 | Abgoosht or abgusht, a water-meat story | cooking minette | en |
+q meat 3 lb | 2 pounds organic grass fed beef or veal shank (or lamb), 1 pound stew
+q chickpea 1 cupcooked | 1 cup (or slightly more) cooked garbanzo beans
+q bean 1 cupcooked | 1 cup (or more) cooked white beans
+q onion 2 each | 2 medium yellow onions
+q potato 3.5 each | 3-4 sm/medium potatoes
+q tomato 3 each | 3 ripe tomatoes
+q paste 2 tsp | 2 tsps tomato paste
+q lime 4.5 each | 4-5 whole (pierced) persian limes
+q garlic 2.5 each | 2-3 cloves of garlic
+q turmeric 2.5 tsp | 2-3 tsp turmeric
+q water 5.5 cup | at least 5-6 cups water
+c meat beef | 2 pounds organic grass fed beef or veal shank (or lamb)
+c sear sear | sprinkle with the turmeric, salt, and pepper, and brown on both sides
+c frypaste straight | add the pierced dried lemons, tomato paste and water
+c limetime early | add the pierced dried lemons, tomato paste and water. cover and simmer for about an hour
+c salt early | sprinkle with the turmeric, salt, and pepper, and brown on both sides
+c potato late | after simmering for an hour, add the cooked beans, potatoes, and eggplants
+x saffron | 1-2 tsp ground saffron
+x eggplant | 3-4 italian eggplants
+@ covent | coventmarket | Aab Ghoosht (Persian Beef Stew) | Polina Shadman, Covent Garden Market | en |
+q meat 1 lb | 1lb Shanks (Beef/Bison/lamb)
+q chickpea 2 can | 2 can chickpeas drained/rinsed
+q onion 1 large | 1 large or 2 medium onions
+q potato 3 large | 3 lg potatoes
+q tomato 4.5 each | 4-5 chopped tomatoes
+q paste 2.5 tbsp | 2-3 tbsp. tomatoes paste
+q lime 2.5 each | 2-3 dried lemons
+q turmeric 1 tbsp | 1 tbsp. turmeric
+c meat open | 1lb Shanks (Beef/Bison/lamb)
+c sear sear | Then add shanks and brown a bit
+c frypaste fried | Add tomato paste (sautee in some oil or dissolved in hot water)
+c limetime late | Add dried lemons
+c salt early | Lightly Sautee chopped onions in vegetable oil; add turmeric, salt
+c potato late | Add potatoes
+@ feedfeed | feedfeed | Abgoosht - Lamb Shank And Potato Stew | rmsoleymani, The Feedfeed | en |
+q meat 3 shank | 3 large lamb shanks
+q chickpea 1 can | 1 14oz can cooked chickpeas
+q onion 1 large | 1 large yellow onion, sliced
+q potato 5 large | 5 russet potatoes
+q tomato 5 small | 5 small tomatoes
+q paste 2 tbsp | 2 tbsp tomato paste
+q lime 3 each | 3 dried limes
+q garlic 5 each | 5 cloves of garlic
+q turmeric 2 tsp | 2 tsp turmeric
+c meat lamb | 3 large lamb shanks
+c sear sear | Add lamb shanks and brown, turning as needed
+c frypaste straight | Next add the potatoes, tomatoes, chickpeas, and tomato paste
+c limetime early | Add the dried limes and bring to a simmer. Cover and cook on low until the meat is falling off the bones
+c salt early | Add garlic, turmeric, salt and pepper
+c potato late | Next add the potatoes, tomatoes, chickpeas, and tomato paste
+@ hami | hamisharafi | Abgoosht aka Dizi | Hami Sharafi | en |
+q meat 80 g | 80g / 2.8oz lamb shoulder, shanks or ribs
+q chickpea 1 tbspheaped | 1 heaped tbsp chickpeas
+q bean 1 tbspheaped | 1 heaped tbsp beans
+q onion 0.25 each | 1/4 onion
+q potato 40 g | 1/2 medium size potato (40g)
+q tomato 40 g | 1/2 tomato (40g)
+q paste 1 tbsp | 1 tbsp tomato paste
+q lime 1 each | 1 dried lime (optional)
+q garlic 1 each | 1 garlic clove
+q turmeric 0.5 tsp | 1/2 tsp turmeric
+c meat lamb | 80g / 2.8oz lamb shoulder, shanks or ribs (you could also use beef)
+c sear raw | Transfer all the ingredients to the pan and add just enough water to cover them
+c frypaste straight | Transfer all the ingredients to the pan and add just enough water to cover them
+c limetime early | Transfer all the ingredients to the pan and add just enough water to cover them
+c salt early | Transfer all the ingredients to the pan and add just enough water to cover them
+c potato start | Transfer all the ingredients to the pan and add just enough water to cover them
+@ farhang | farhang | Dizi - Āb-gūšt | Chef Mojdeh Eghbal, Farhang Foundation | en |
+q meat 1.5 lb | 1.5 lbs. lamb shoulder and leg
+q fat 2 oz | 2 oz. lamb fat
+q chickpea 2 cup | 2 cups of chickpeas, soaked overnight
+q bean 1 cup | 1 cup of white beans, soaked overnight
+q onion 2 each | 2 cups of diced onions
+q potato 4 cup | 4 cups of diced potatoes
+q tomato 3 cup | 3 cups of diced fresh tomatoes
+q lime 4 each | 4 dried Persian limes
+q garlic 16 each | 1/2 cup of garlic
+q turmeric 1 tbsp | 1 tablespoon turmeric
+q water 1.5 l | 1.5 liters of water
+c meat lamb | 1.5 lbs. lamb shoulder and leg
+c fat in | 2 oz. lamb fat
+c sear raw | Place everything in a pot, and fill with water
+c limetime early | Place everything in a pot, and fill with water
+c salt early | Place everything in a pot, and fill with water
+c potato start | Place everything in a pot, and fill with water
+x saffron | 1/2 teaspoon saffron powder
+x apple and carrot | 1 small apple
+@ mehran | turmericsaffron | Dizi - Iranian Lamb & Chickpea Soup | Azita Mehran, Turmeric & Saffron | en |
+q meat 3 lb | 3 lamb shanks (about 3 pounds)
+q chickpea 1 cup | 1 cup chickpeas, rinsed, soaked overnight
+q bean 1 cup | 1 cup white beans, rinsed, soaked overnight
+q onion 2 large | 2 large onions
+q potato 4 each | 4 medium-sized potatoes
+q tomato 3 each | 3 medium-sized tomatoes
+q paste 1.5 tbsp | 1 1/2 tablespoons tomato paste
+q lime 3 each | 3 whole limoo amani
+q turmeric 1.5 tsp | 1/2 tablespoon turmeric
+q cinnamon - - | A pinch of cinnamon
+q water 8 cup | Water (8 cups)
+c meat lamb | 3 lamb shanks
+c sear raw | place the lamb shanks and add eight cups of water
+c frypaste fried | Sauté the tomato paste briefly to mellow its raw taste
+c limetime early | Add the turmeric, cinnamon, limoo amani, onions, chickpeas, beans, salt, and pepper
+c salt early | Add the turmeric, cinnamon, limoo amani, onions, chickpeas, beans, salt, and pepper
+c potato late | Add the sauteed tomato paste, tomatoes, and potatoes to the pot
+@ labsalliebe | labsalliebe | Dizi Sofali | Labsalliebe | en |
+q meat 1 shank | 1 lamb shank
+q fat 50 g | 50 g of lamb fat
+q chickpea 3 tbsp | 3 tbsp chickpeas
+q bean 3 tbsp | 3 tbsp white beans
+q onion 1 each | 1 onion (peeled and whole)
+q potato 1 each | 1 potato
+q tomato 1 each | 1 tomato
+q paste 1 tbsp | 1 tbsp tomato paste
+q lime 1 each | 1 dried lime
+q garlic 1 each | 1 clove garlic
+q turmeric 1 tsp | 1 tsp turmeric
+q cinnamon - - | 1 Ceylon cinnamon stick
+c meat lamb | 1 lamb shank
+c fat in | Place the piece of lamb fat in a bowl and mash it, adding some of the broth
+c sear raw | Place the lamb shank, lamb fat, white beans, and chickpeas into the clay pot
+c frypaste straight | skim off the foam and season with turmeric, pepper, cinnamon stick, and tomato paste
+c limetime late | After 1 ½ hours, add the tomato, potato, dried lime (Limoo Amani), and salt
+c salt late | After 1 ½ hours, add the tomato, potato, dried lime (Limoo Amani), and salt
+c potato late | After 1 ½ hours, add the tomato, potato
+@ eathealthy | eathealthy365 | Authentic Abgoosht (Dizi) | Eat Healthy 365 | en |
+q meat 2 lb | 2 lbs lamb shanks or lamb neck
+q chickpea 1 cup | 1 cup chickpeas, dried
+q bean 0.5 cup | 1/2 cup white beans
+q onion 1 large | 1 large yellow onion
+q potato 4 each | 4 medium potatoes
+q tomato 2 large | 2 large tomatoes
+q paste 3 tbsp | 3 tbsp tomato paste
+q lime 3 each | 3 dried limes
+q garlic 4 each | 4 cloves garlic
+q turmeric 1.5 tsp | 1.5 tsp turmeric powder
+q water 8 cup | 8 cups water
+c meat lamb | 2 lbs lamb shanks or lamb neck
+c sear sear | Sear the lamb on all sides until deeply browned
+c frypaste fried | cooking for another minute until the paste darkens slightly
+c limetime late | Add the pierced limes and the peeled potatoes to the pot
+c salt late | Now is the time to season generously with salt and black pepper
+c potato late | Add the pierced limes and the peeled potatoes to the pot
+@ eavar | eavartravel | Abgoosht recipe in 8 steps | Batul Iddi, Eavar Travel | en |
+q meat 2.5 lb | 2½ pounds bone-in lamb shank
+q chickpea 0.5 cup | ½ cup dried chickpeas
+q bean 0.5 cup | ½ cup dried white beans
+q onion 2 large | Two large yellow onions
+q potato 2 lb | Three large russet potatoes (about 2 pounds)
+q paste 4 tbsp | ¼ cup tomato paste
+q lime 6 each | 6 Omani (dried Persian) limes
+q turmeric 1 tsp | One teaspoon of ground turmeric
+q water 8 cup | 8 cups of water
+c meat lamb | 2½ pounds bone-in lamb shank
+c sear raw | Add the seasoned lamb, onions, tomato paste, and 8 cups of water
+c frypaste straight | stirring to dissolve the tomato paste
+c limetime late | Add the potatoes and Omani limes to the pot and continue simmering until the potatoes and meat are tender, which should take about 1 hour
+c salt early | The night before cooking, season the lamb with turmeric, salt, and pepper
+c potato late | Add the potatoes and Omani limes to the pot
+@ hamshahri-1 | fa-hamshahri-1 | آبگوشت سنتی ایرانی | Hamshahri (from Bartarinha) | fa | fa-taadol
+q meat 300 g | گوشت گوسفندی با استخوان و چربی ۳۰۰ گرم
+q chickpea 0.5 cup | نخود نصف پیمانه
+q bean 0.5 cup | لوبیا سفید نصف پیمانه
+q onion 1 large | پیاز یک عدد بزرگ
+q potato 2 each | سیب زمینی ۲ عدد
+q tomato 4 each | گوجه فرنگی ۴ عدد
+q paste 2 tbsp | رب گوجه فرنگی ۲ قاشق غذاخوری
+q lime 3 each | لیمو عمانی ۳ عدد
+q garlic 2 each | سیر ۲ حبه
+q turmeric - - | نمک، فلفل و زردچوبه به مقدار لازم
+q cinnamon - - | دارچین ۱ قاشق
+c meat lamb | گوشت گوسفندی با استخوان و چربی
+c fat mashed | در این مرحله دنبه را بیرون آورده و با گوشتکوب بکوبید و دوباره داخل قابلمه برگردانید
+c sear raw | اکنون در این مرحله گوشت، دنبه، لوبیا، گوجه فرنگی، نخود و سیر و پیازی که از وسط دو قسمت کردیم را داخل قابله بریزید
+c frypaste straight | پس از گذشت ۱۵ دقیقه رب گوجه فرنگی، نمک و دارچین را اضافه کنید
+c limetime late | لیمو عمانی باید در یک ساعت آخر مراحل پخت اضافه شود تا آبگوشت طعم تلخی نگیرد
+c salt late | پس از گذشت ۱۵ دقیقه رب گوجه فرنگی، نمک و دارچین را اضافه کنید
+c potato late | بعد از حدود دو تا سه ساعت نوبت به اضافه کردن سیب زمینی و لیمو عمانی‌ها می‌رسد
+@ hamshahri-2 | fa-hamshahri-2 | آبگوشت قهوه‌خانه‌ای دوپیازه | Hamshahri | fa | fa-fararu-dopiaze
+q meat 700 g | گوشت گوسفندی استخوان دار ۷۰۰ گرم
+q fat - - | دنبه به میزان دلخواه
+q chickpea 40 g | نخود ۴۰ گرم
+q bean 80 g | لوبیا سفید ۸۰ گرم
+q onion 2 each | پیاز متوسط ۲ عدد
+q potato 3 each | سیب زمینی ۳ عدد متوسط
+q tomato 3 large | گوجه فرنگی درشت ۳ عدد
+q lime 2 each | ۲ عدد لیمو عمانی سوراخ شده
+q garlic 4 each | سیر ۴ حبه
+q turmeric 1 tsp | زرد چوبه ۱ قاشق چای خوری
+c meat lamb | گوشت گوسفندی استخوان دار ۷۰۰ گرم
+c fat mashed | با گوشت کوب خوب بکوبید تا همه مواد مخصوصا پیاز خام و دنبه کاملا له شوند. سپس مجددا داخل آبگوشت بریزید
+c sear raw | وقتی آب جوش آمد دنبه و گوشت را نیز به آبگوشت اضافه کنید
+c limetime late | روی آنها کمی زردچوبه، نمک، فلفل سیاه، پرک لیمو عمانی و مرزه خشک بپاشید
+c salt late | روی آنها کمی زردچوبه، نمک، فلفل سیاه، پرک لیمو عمانی و مرزه خشک بپاشید
+c potato late | سیب زمینی ها را نیز پوست بکنید و داخل آبگوشت بیاندازید تا بپزد
+x raw onion mashed in | یک عدد پیاز خام را نیز خرد کنید و داخل کاسه بریزید
+x savory (marzeh) | سبزی مرزه خشک یک قاشق غذاخوری
+@ digikala-dizi | fa-digikala-dizi | آبگوشت مجلسی (دیزی سنتی) | Digikala Mag | fa |
+q meat 800 g | گوشت گوسفندی با استخوان: 800 گرم
+q fat 60 g | دمبه: 60 گرم
+q chickpea 0.5 cup | نخود: نصف پیمانه
+q bean 0.5 cup | لوبیا سفید: نصف پیمانه
+q onion 1 large | پیاز: 1 عدد بزرگ
+q potato 3 each | سیب زمینی: 3 عدد متوسط
+q tomato 3 each | گوجه فرنگی: 3 عدد
+q paste - - | رب گوجه فرنگی را به آن اضافه کنید
+q lime 3 each | لیمو عمانی: 3 عدد
+q turmeric - - | زردچوبه، چوب دارچین و پودر دارچین به میزان لازم
+q cinnamon - - | زردچوبه، چوب دارچین و پودر دارچین به میزان لازم
+q water 1.5 l | لیتر آب جوش به قابلمه اضافه کنید
+c meat lamb | گوشت گوسفندی با استخوان: 800 گرم
+c fat in | دمبه را از قابلمه خارج کنید، در یک تابه روی حرارت قرار دهید
+c sear raw | تکه‌های گوشت، دمبه، پیاز و گوجه فرنگی را همراه دارچین به حبوبات درون قابلمه اضافه کنید
+c frypaste fried | پس از این که دمبه و رب را کمی با هم تفت دادید
+c salt late | در آخر نمک غذا را اندازه کنید
+c potato late | وقتی گوشت و حبوبات کاملا پختند، سیب زمینی‌ها را خرد و به قابلمه اضافه کنید
+@ digikala-simple | fa-digikala-dizi | آبگوشت ساده خانگی | Digikala Mag | fa |
+q meat 300 g | گوشت گوسفندی با استخوان ۳۰۰ گرم
+q chickpea 0.5 cup | نخود و لوبیا هر کدام یک‌دوم پیمانه
+q bean 0.5 cup | نخود و لوبیا هر کدام یک‌دوم پیمانه
+q onion 2 each | پیاز متوسط ۲ عدد
+q potato 2 each | سیب‌زمینی متوسط ۲ عدد
+q tomato 2 each | گوجه‌فرنگی (به دلخواه) ۲ عدد
+q paste 1 tbsp | رب گوجه‌فرنگی ۱ قاشق غذاخوری
+q turmeric - - | نمک، فلفل، زردچوبه و چوب دارچین
+q cinnamon - - | نمک، فلفل، زردچوبه و چوب دارچین
+q water 6 cup | آب ۶ پیمانه
+c meat lamb | گوشت گوسفندی با استخوان ۳۰۰ گرم
+c sear sear | مواد را با حرارت ملایم تفت دهید. پس از تغییر رنگ گوشت
+c frypaste fried | مقداری رب گوجه‌فرنگی را تفت دهید و به آبگوشت اضافه کنید
+c salt late | بعد از پخته شدن تمام مواد نمک، فلفل و دارچین را به آبگوشت اضافه کنید
+c potato late | پس از ۲ الی ۳ ساعت و پخته‌شدن حبوبات پوست سیب‌زمینی‌ها را بگیرید و به آبگوشت اضافه کنید
+@ digikala-loab | fa-digikala-loab | آبگوشت لعابدار به روش ساده خانگی | Noora Shirdel, Digikala Mag | fa |
+q meat 500 g | گوشت آبگوشتی ۵۰۰ گرم
+q chickpea 0.5 cup | نخود نصف لیوان
+q onion 2 each | پیاز ۲ عدد متوسط
+q potato 2 each | سیب زمینی ۲ عدد متوسط
+q tomato 2 each | گوجه فرنگی ۲ عدد
+q paste 2 tbsp | رب گوجه فرنگی ۲ قاشق غذاخوری
+q turmeric - - | زردچوبه به اندازه کافی
+q water 8 cup | ۸ لیوان آب جوش
+c meat open | گوشت آبگوشتی ۵۰۰ گرم
+c fat mashed | اگر دنبه یا چربی در قابلمه است، از قابلمه خارج کنیم، همراه پیاز باقیمانده بکوبیم
+c sear sear | گوشت را به خوبی تفت داده تا جایی که رنگ آن تغییر کند
+c frypaste fried | رب گوجه را در یک تابه جدا به خوبی تفت داده تا سرخ شود
+c salt late | سپس مقداری با نمک و فلفل سیاه به قابلمه اضافه می‌کنیم
+c potato late | زمانی که مطمئن شدیم گوشت کمی پخته، سیب زمینی‌ها را پوست گرفته و به غذا اضافه می‌کنیم
+x raw onion mashed in | همراه پیاز باقیمانده بکوبیم تا کاملا له شوند
+@ shah-abbasi | fa-fararu-abbasi | آبگوشت شاه عباسی | Fararu | fa |
+q meat - - | دنبالچه گوسفندی: 2 تکه
+q chickpea - - | ترکیب نخود و لوبیا سفید: 2 مشت
+q bean - - | ترکیب نخود و لوبیا سفید: 2 مشت
+q onion 1 each | پیاز سفید: 1 عدد
+q potato 2.5 small | سیب زمینی کوچک: 2 تا 3 عدد
+q tomato - - | گوجه گیلاسی: 7 تا 8 عدد
+q paste 1 tbsp | رب گوجه فرنگی: 1 قاشق غذاخوری
+q turmeric - - | نمک، فلفل و زردچوبه: به میزان لازم
+c meat lamb | دنبالچه گوسفندی: 2 تکه
+c sear raw | دنبالچه‌های گوسفندی را داخل قوری بیندازید
+c frypaste straight | یک ساعت بعد گوجه گیلاسی و رب گوجه فرنگی را همراه با سیب زمینی درسته اضافه کنید
+c salt early | پیاز پوست گرفته، نمک، فلفل و زردچوبه را اضافه کنید و دو لیوان آب جوش بریزید
+c potato late | یک ساعت بعد گوجه گیلاسی و رب گوجه فرنگی را همراه با سیب زمینی درسته اضافه کنید
+x savory (marzeh) | مرزه خشک: 1 قاشق غذاخوری
+x eggplant | بادمجان سرخ شده: 3 تکه
+@ namnak-abgoosht | fa-namnak-abgoosht | آبگوشت خوشمزه و مجلسی | Namnak | fa |
+q meat 500 g | گوشتنیم کیلو
+q fat 100 g | دنبه100 گرم
+q chickpea 0.5 cup | نخودنصف پیمانه
+q bean 0.5 cup | لوبیا سفیدنصف پیمانه
+q onion 2 each | پیاز متوسطدو عدد
+q potato 2 each | سیب زمینی متوسطدو عدد
+q tomato 3 each | گوجه3 عدد
+q paste 2 tbsp | رب2 قاشق غذاخوری
+q lime 3 each | لیمو عمانی3 عدد
+q garlic 2 each | ۲ حبه سیر
+q turmeric - - | نمک، فلفل سیاه، زردچوبه
+q cinnamon - - | چوب دارچین1 عدد
+c meat lamb | طرز تهیه آبگوشت گوسفندی اصیل
+c fat mashed | دنبه را کاملاً له کرده و دوباره به درون آبگوشت برگردانید
+c sear sear | تفت دهید تا گوشت با روغن طبیعی خودش کمی سرخ شده
+c frypaste straight | رب گوجه‌فرنگی را اضافه کرده و هم بزنید
+c limetime late | لیموها را با چنگال سوراخ کرده و به قابلمه اضافه کنید
+c salt early | ادویه آبگوشت (زردچوبه، نمک و فلفل سیاه) را به گوشت و حبوبات اضافه کنید
+c potato late | نیم ساعت مانده به اتمام پختن آبگوشت
+@ namnak-dizi | fa-namnak-dizi | دیزی خوشمزه رستورانی غلیظ | Namnak | fa |
+q meat 500 g | گوشت گوسفند با استخوان و چربینیم کیلو
+q fat 50 g | دنبهٔ تمیز و تازه گوسفندی50 گرم در صورت تمایل
+q chickpea 0.5 cup | نخودنصف پیمانه
+q bean 0.5 cup | لوبیا سفیدنصف پیمانه
+q onion 3 each | پیاز 3 عدد متوسط
+q potato 4.5 each | سیب زمینی4 الی 5 عدد متوسط
+q tomato 2 large | گوجه فرنگی2 عدد بزرگ
+q paste 1 tbsp | رب گوجه فرنگی1 قاشق غذاخوری
+q lime 7 each | لیمو عمانی6 الی 8 عدد
+q garlic 1 each | سیر (در صورت تمایل)1 حبه
+q turmeric - - | نمک و فلفل و زردچوبهبه میزان لازم
+q cinnamon - - | دارچین و زعفرانبه میزان لازم
+c meat lamb | گوشت گوسفند با استخوان و چربینیم کیلو
+c fat mashed | یک عدد پیاز نپخته را رنده کنید و همراه با چربی خارج‌شده از دیزی بکوبید و دوباره داخل دیزی بریزید
+c sear sear | گوشت را به همراه دنبه، چربی و استخوان‌ها داخل قابلمه تفت دهید
+c frypaste fried | رب گوجه‌فرنگی را کمی در روغن تفت دهید
+c salt late | همراه با مقداری نمک، فلفل و دارچین به دیزی اضافه کنید
+c potato late | سیب‌زمینی‌ها را خوب بشویید و با پوست داخل دیزی قرار دهید تا بپزند
+x raw onion mashed in | یک عدد پیاز نپخته را رنده کنید
+x saffron | دارچین و زعفرانبه میزان لازم
+x lemon or verjuice | آبغوره یا آبلیموبه میزان لازم
+x green chili | فلفل سبز تازه2 الی 3 عدد
+@ delgarm | fa-delgarm | آبگوشت | Niloofar Goli Foroushani, Delgarm | fa |
+q meat 250 g | 250 گرم گوشت گوسفندی
+q fat 75 g | 50 الی 100 گرم دنبه
+q chickpea 0.5 cup | یک دوم پیمانه نخود
+q bean 0.5 cup | یک دوم پیمانه لوبیا
+q onion 1 each | 1 عدد پیاز
+q potato 2 each | 2 عدد سیب زمینی متوسط
+q tomato 3.5 each | 3 الی 4 عدد گوجه فرنگی
+q paste 2 tbsp | 2 قاشق غذاخوری رب گوجه فرنگی
+q lime 2.5 each | 2 الی 3 عدد لیمو عمانی در صورت تمایل
+q garlic 3 each | 3 حبه سیر خام
+q turmeric - - | نمک، فلفل و زرچوبه به مقدار لازم
+q cinnamon - - | یک دوم قاشق مرباخوری دارچین در صورت تمایل
+c meat lamb | 250 گرم گوشت گوسفندی
+c fat mashed | در آخر دنبه ها را خارج کنید و آن ها را با گوشتکوب بکوبید و دوباره به آبگوشت اضافه کنید
+c sear raw | حالا گوشت، دنبه، گوجه فرنگی، نخود، لوبیا، سیرها
+c frypaste straight | رب گوجه فرنگی و نمک را هم اضافه کنید
+c limetime late | اگر لیمو عمانی بیشتر از یک ساعت در آبگوشت بماند ممکن است تلخ شود
+c salt late | به هیچ وجه نمک را در مرحله اول اضافه نکنید
+c potato late | بعد از 2 الی 3 ساعت که مواد با هم پخته شدند، سیب زمینی ها را بشویید
+x raw onion mashed in | با نمک و پیاز بکوبید و به آبگوشت اضافه کنید
+@ kojaro | fa-kojaro | دیزی سنگی | Kojaro | fa |
+q meat 500 g | ۵۰۰ گرم گوشت گوسفند با استخوان و چربی
+q fat - - | دنبه و گوجه را از آبگوشت خارج کنید
+q chickpea 0.5 cup | ۱ لیوان نخود و لوبیای سفید
+q bean 0.5 cup | ۱ لیوان نخود و لوبیای سفید
+q onion 1 each | یک عدد پیاز متوسط
+q potato 5 each | ۵ عدد سیب‌زمینی
+q tomato 2 large | ۲ عدد گوجه‌فرنگی بزرگ
+q paste 1 tbsp | ۱ قاشق غذا خوری رب گوجه‌فرنگی
+q lime 2 each | ۲ عدد لیمو امانی
+c meat lamb | ۵۰۰ گرم گوشت گوسفند با استخوان و چربی
+c fat mashed | دنبه و گوجه را از آبگوشت خارج کنید؛ با هم بکوبید و در آبگوشت بریزید
+c sear raw | گوشت را با چربی و استخوان به‌همراه نخود و لوبیا، پیاز درسته و گوجه‌فرنگی در دیزی سنگی مناسبی بریزید
+c frypaste fried | رب گوجه‌فرنگی را در کمی روغن در ماهیتابه سرخ کنید
+c limetime late | حدودا دو ساعت بعد، سیب‌زمینی ها را با پوست داخل آبگوشت بریزید. لیمو امانی را نیز اضافه کنید
+c salt late | در زمان پخت گوشت از ابتدا به آن نمک و ادویه نزنید؛ زیرا باعث دیرپز شدن گوشت می شود
+c potato late | حدودا دو ساعت بعد، سیب‌زمینی ها را با پوست داخل آبگوشت بریزید
+@ basalam | fa-basalam | دیزی سنگی | Basalam | fa |
+q meat 400 g | گوشت گوسفندی با استخوان پر چرب: ۴۰۰ گرم
+q chickpea 1 cup | نخود: یک پیمانه
+q bean 0.5 cup | لوبیای سفید: نصف پیمانه
+q onion 1 large | پیاز: یک عدد بزرگ
+q potato 2 each | سیب‌زمینی: دو عدد متوسط
+q tomato 2 each | گوجه‌فرنگی: دو عدد
+q paste 3.5 tbsp | رب گوجه‌فرنگی خانگی: سه تا چهار قاشق غذاخوری
+q lime 2 each | لیموی عمانی: دو عدد
+q turmeric 1 tbsp | زردچوبه: یک قاشق غذاخوری
+q cinnamon - - | چوب دارچین: یک عدد متوسط
+c meat lamb | گوشت گوسفندی با استخوان پر چرب: ۴۰۰ گرم
+c fat mashed | اگر از دنبه در دیزی استفاده کرده‌اید، نیم بیشتر دنبه را بکوبید و به آبگوشت اضافه کنید
+c sear raw | گوشت، نخود، لوبیا و زردچوبه و پیاز چهارقاچ شده را در دیگ سنگی بریزید و آب را اضافه کنید
+c frypaste straight | رب‌گوجه، گوجه، نمک و فلفل سیاه را اضافه کنید
+c salt late | وقتی نخود و لوبیا کاملاً پخته شد رب‌گوجه، گوجه، نمک و فلفل سیاه را اضافه کنید
+c potato late | نیم‌ساعت قبل از اتمام پخت، سیب‌زمینی‌ها را پوست بکنید و داخل دیزی بیندازید
