@@ -6,28 +6,21 @@ Look up any dish and you get 30 recipes that disagree. This lines them up, shows
 
 ## Make one for your dish
 
-You need Python 3, and an AI that can read web pages and write files. I used Claude Code.
+You need Python 3 and [Claude Code](https://claude.com/claude-code). Clone this repo, open Claude Code in it, and type:
 
-1. Make a folder, `data/your-dish/`, and list the recipe pages in `urls.txt`, one `id url` per line. 20 to 30 is a good number. Include recipes in the dish's own language if you can.
-2. Download them:
+    /dish ghormeh sabzi
 
-       python3 -I fetch.py data/your-dish
+It finds the recipes, reads them, writes the questions, builds the page and opens it. In a test with that dish it took about 10 minutes and used 43 recipes, 14 of them in Persian.
 
-3. Have the AI read the pages and write two files. `recipes.txt` holds what each recipe says, with the exact words next to every value. `def.json` holds the questions, ingredients and method steps. `data/birria/` is a finished example to copy the format from.
-4. Check the quotes, count everything and build the page:
-
-       python3 -I analyze.py data/your-dish
-       python3 -I build.py data/your-dish
-
-5. Open `data/your-dish/index.html`.
+The instructions it follows are in `.claude/skills/dish/SKILL.md`. They're plain text, so another AI that can search the web, write files and run Python should be able to follow them too. I've only tried Claude. `data/birria/` is a finished example.
 
 ## Why not just ask an AI for a recipe
 
 You'd get one answer and no sign of what it left out. Here the AI only reads. Code does the counting and works out the amounts, and the build stops if a quote isn't on the page it came from. Click any dot to see what that recipe says. Explanations are marked as coming from the recipes, as something the sources disagree on, or as a guess.
 
-## Changing it after you cook
+## After you cook
 
-`loop.py` keeps versions of your recipe, with at most two changes at a time and a reason for each. The comment at the top of the file has the commands. Your versions stay on your computer, because git ignores them.
+Tell Claude how it came out. It suggests one or two changes, and saves a new version if you agree. Your versions stay on your computer, because git ignores them.
 
 ## Limits
 

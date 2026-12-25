@@ -6,6 +6,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 MASS={"g":1,"lb":453.6,"oz":28.35}; VOL={"l":1000,"qt":946,"cup":240}; SPOON={"tsp":1,"tbsp":3,"cup":48}
+UNIT={"min":"minutes","h":"hours","F":"°F","in":"inches"}
 sq=lambda s: re.sub(r"\s+"," ",html.unescape(s)).strip()
 
 def norm(D,k,a,u):
@@ -14,7 +15,10 @@ def norm(D,k,a,u):
     table={"mass":MASS,"vol":VOL,"spoon":SPOON,"count":{"each":1},"dial":{}}[D["kinds"][k]]
     if u in own: return float(a)*own[u]
     if u in table: return float(a)*table[u]
-    if D["kinds"][k] in("count","dial"): return float(a)
+    if D["kinds"][k]=="dial":                      # a time or temperature has to be in the unit its dial shows
+        want={x["k"]:x["unit"] for x in D.get("dials",[])}.get(k)
+        if want is None or UNIT.get(u,u)==want: return float(a)
+        sys.exit(f"{k} is in {u}, but its dial is in {want}")
     sys.exit(f"no weight for {k} in {u}")
 
 def load(d,D):
@@ -75,12 +79,12 @@ def main(d):
     off={r for r,n in Counter(f[0] for f in flags).items() if n>=3}   # odd on 3+ ingredients = the base weight is the odd one
     typical={}
     for k,v in ratios.items():
-        a=sorted(x for x,r in v if r not in off)
+        a=sorted(x for x,r in v if r not in off or D["kinds"][k]=="dial")
         qs=st.quantiles(a,n=4) if len(a)>3 else [a[0],st.median(a),a[-1]]
         typical[k]=dict(low=round(qs[0],2),mid=round(st.median(a),2),high=round(qs[2],2),n=len(a))
     for i in D["show"]:                            # an amount can depend on a choice: butter in an all-butter crust, say
         if "by" in i:
-            for o in {r["c"].get(i["by"],{}).get("o") for r in rs}-{None}:
+            for o in sorted({r["c"].get(i["by"],{}).get("o") for r in rs}-{None}):
                 a=sorted(r["q"][i["k"]]["per"] for r in rs if r["c"].get(i["by"],{}).get("o")==o and "per" in r["q"].get(i["k"],{}) and r["id"] not in off)
                 if a:
                     qs=st.quantiles(a,n=4) if len(a)>3 else [a[0],0,a[-1]]

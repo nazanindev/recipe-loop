@@ -3522,18 +3522,6 @@
    "high": 2.0,
    "n": 6
   },
-  "guajillo@ga": {
-   "low": 1.29,
-   "mid": 1.6,
-   "high": 2.48,
-   "n": 9
-  },
-  "guajillo@gp": {
-   "low": 1.05,
-   "mid": 1.5,
-   "high": 2.0,
-   "n": 5
-  },
   "guajillo@casc": {
    "low": 0.98,
    "mid": 1.37,
@@ -3546,11 +3534,23 @@
    "high": 1.89,
    "n": 7
   },
-  "ancho@open": {
-   "low": 0.73,
-   "mid": 0.73,
-   "high": 0.73,
-   "n": 1
+  "guajillo@ga": {
+   "low": 1.29,
+   "mid": 1.6,
+   "high": 2.48,
+   "n": 9
+  },
+  "guajillo@gp": {
+   "low": 1.05,
+   "mid": 1.5,
+   "high": 2.0,
+   "n": 5
+  },
+  "ancho@casc": {
+   "low": 0.59,
+   "mid": 0.93,
+   "high": 2.52,
+   "n": 4
   },
   "ancho@ga": {
    "low": 0.81,
@@ -3564,23 +3564,23 @@
    "high": 1.2,
    "n": 3
   },
-  "ancho@casc": {
-   "low": 0.59,
-   "mid": 0.93,
-   "high": 2.52,
-   "n": 4
-  },
-  "pasilla@gp": {
-   "low": 0.77,
-   "mid": 1.0,
-   "high": 2.0,
-   "n": 5
+  "ancho@open": {
+   "low": 0.73,
+   "mid": 0.73,
+   "high": 0.73,
+   "n": 1
   },
   "pasilla@casc": {
    "low": 0.75,
    "mid": 0.75,
    "high": 0.75,
    "n": 1
+  },
+  "pasilla@gp": {
+   "low": 0.77,
+   "mid": 1.0,
+   "high": 2.0,
+   "n": 5
   }
  },
  "flags": [

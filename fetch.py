@@ -55,7 +55,7 @@ def download(jobs):
         time.sleep(1)
 
 def main(d):
-    raw=d/"raw"
+    raw=d/"raw"; raw.mkdir(exist_ok=True)
     rows=[l.split(None,1) for l in (d/"urls.txt").read_text().splitlines() if l.strip() and not l.startswith("#")]
     hosts=defaultdict(list)
     for id,url in rows:
