@@ -129,6 +129,11 @@ def main(d):
     print("left out of medians:",sorted(off))
     for f in D["forks"]:
         for lang in D["langs"]: print(f"{f['k']:9} {lang}",dict(Counter(r["c"].get(f["k"],{"o":"unclear"})["o"] for r in rs if r["lang"]==lang)))
-    print("extras",Counter(x for r in rs for x in r["x"]).most_common()); print(json.dumps(typical))
+    pk={x for g in D.get("picks",[]) for x in g["o"]}   # rows you switch on one by one: a recipe has one if it lists it as an amount or as an x
+    for g in D.get("picks",[]):
+        n={x:sum(x in r["x"] or x in r["q"] for r in rs) for x in g["o"]}
+        if not all(n.values()): sys.exit("no recipe has: "+", ".join(x for x in n if not n[x]))
+        print("pick  ",g["q"],dict(sorted(n.items(),key=lambda a:-a[1])))
+    print("extras",Counter(x for r in rs for x in r["x"] if x not in pk).most_common()); print(json.dumps(typical))
     (d/"dish.json").write_text(json.dumps(dict(recipes=rs,typical=typical,flags=flags,off=sorted(off)),ensure_ascii=False,indent=1))
 main(Path(sys.argv[1]))

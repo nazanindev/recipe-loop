@@ -12,7 +12,8 @@ def die(m): sys.exit("REFUSED: "+m)
 cmd,d=sys.argv[1],Path(sys.argv[2])
 F=json.loads((d/"def.json").read_text()); D=json.loads((d/"dish.json").read_text()); R=D["recipes"]; T=D["typical"]
 forks={f["k"]:f for f in F["forks"]}; dials={x["k"]:x for x in F.get("dials",[])}; items={i["k"]:i for i in F["show"] if "k" in i}
-extras={x for r in R for x in r["x"]}
+picks={x:l for g in F.get("picks",[]) for x,l in g["o"].items()}; hasx=lambda r,x: x in r["x"] or x in r["q"]
+extras={x for r in R for x in r["x"]}|{x for x in picks if any(hasx(r,x) for r in R)}
 hp,pp=d/"history.json",d/"proposal.json"; H=json.loads(hp.read_text()) if hp.exists() else []
 of=lambda n,m,w: f"{n} of {m} recipes {w}"
 
@@ -71,7 +72,7 @@ def apply(s,c):
         return items[k]["name"].capitalize(),"1x",f"{to}x",of(sum(x<=new if to<1 else x>=new for x in v),len(v),"use this "+("little" if to<1 else "much")+" or "+("less" if to<1 else "more"))
     if kind=="extra":
         if k not in extras or (k in s["x"])==bool(to): die(f"bad extra: {k}")
-        s["x"]=sorted(set(s["x"])^{k}); return k.capitalize(),"no" if to else "yes","yes" if to else "no",of(sum(k in r["x"] for r in fit),len(fit),"do this")
+        s["x"]=sorted(set(s["x"])^{k}); return picks.get(k,k.capitalize()),"no" if to else "yes","yes" if to else "no",of(sum(hasx(r,k) for r in fit),len(fit),"do this")
     if kind=="note":
         if not str(to).strip(): die("empty note")
         s["notes"].append(str(to)); return "Note","none",str(to),"Not from the recipes."
