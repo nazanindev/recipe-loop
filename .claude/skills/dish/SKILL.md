@@ -29,19 +29,26 @@ Picking a name on the page uses that group's own amounts, from its recipes that 
 
 `restrictions.txt` has one per line, from this list: `vegan`, `vegetarian`, `no dairy`, `no eggs`, `no gluten`, `no beef`, `no pork`. It stays in force until they change it, so don't ask about it for each dish. If they want one that isn't on the list, or mention an allergy, say this can't do that. Never say a recipe is safe for an allergy.
 
-The page then uses only recipes that already fit. Never swap ingredients in one that doesn't.
+The page uses recipes that already fit, plus good ones that only need an easy swap. Don't throw out a good recipe over a topping.
 
-1. Search for recipes that fit, in English and in the dish's own language: "vegan birria", "birria vegana", and the usual stand-ins, like "birria de setas". The 20 to 30 recipes you're after should all fit. If there aren't that many, keep what you find and say so. Include a few of the best-known ordinary versions too, so you know what the dish is, and tag them the same way.
+A swap is easy when all of these are true:
+- There's a common stand-in that goes in the same way, like gluten-free breadcrumbs for breadcrumbs, tamari for soy sauce, or oil for the butter you brown something in.
+- The rest of the recipe stays the same: same steps, same times, same amounts of everything else.
+- It's still the same dish. The thing you're swapping isn't the main ingredient and isn't holding the dish together.
+
+Flour in a cake, eggs in a custard, cheese in a cheese sauce and the meat in a stew are not easy swaps. A recipe that needs one of those doesn't fit. If you aren't sure, it isn't easy.
+
+1. Search for recipes that fit, in English and in the dish's own language: "vegan birria", "birria vegana", and the usual stand-ins, like "birria de setas". The 20 to 30 recipes you're after should all fit, as written or with an easy swap. If there aren't that many, keep what you find and say so. Include a few of the best-known ordinary versions too, so you know what the dish is, and tag them the same way.
 2. Read ingredient lists, not titles. Some "vegan" recipes list cheese, and plenty of recipes fit without saying so.
-3. Tag every recipe in `recipes.txt` with what it contains: `has dairy | 2 cups shredded cheese`. The tags are `meat` (any meat or poultry except beef and pork, or its broth), `beef`, `pork`, `fish`, `dairy`, `eggs`, `gluten` and `honey`. Use `side dairy | ¾ cup sour cream` if it's only in a part you can leave off, or the recipe offers a version without it. If it has none of them, write `has nothing |`. Beef broth in a lamb recipe is beef. Beer, soy sauce and Worcestershire sauce count too.
+3. Tag every recipe in `recipes.txt` with what it contains: `has dairy | 2 cups shredded cheese`. The tags are `meat` (any meat or poultry except beef and pork, or its broth), `beef`, `pork`, `fish`, `dairy`, `eggs`, `gluten` and `honey`. Use `side dairy | ¾ cup sour cream` if it's only in a part you can leave off, the recipe offers a version without it, or it's an easy swap. `has` means the recipe can't be used, so save it for things you can't swap. If a recipe has the same thing in two places and only one is an easy swap, use `has`. If it has none of them, write `has nothing |`. Beef broth in a lamb recipe is beef. Beer, soy sauce and Worcestershire sauce count too.
 4. In `def.json`, `diets` lists the restrictions you tagged for, without the "no": `["vegan","dairy"]`. It has to cover everything in `restrictions.txt`, or the build stops.
-5. `has` says which options and extras break one: `{"meat":{"beef":["beef"]},"x":{"beer":["gluten"]}}`. The page leaves those out.
-6. Check every `show` line and step for ingredients that break one. `"when":{"free":["dairy"]}` shows a piece only if dairy is allowed, and `"ban":["dairy"]` only if it isn't.
+5. `has` says which options and extras break one: `{"meat":{"beef":["beef"]},"x":{"beer":["gluten"]}}`. The page leaves those out. Don't list an option or extra that an easy swap fixes, or the page hides it.
+6. Check every `show` line and step for ingredients that break one. `"when":{"free":["dairy"]}` shows a piece only if dairy is allowed, and `"ban":["dairy"]` only if it isn't. For an easy swap, write the `show` line twice, once with `free` for the ordinary ingredient and once with `ban` for the stand-in by name, like "gluten-free breadcrumbs". Use a word in `words` to do the same in the steps. Where a brand can go either way, like sausages or stock, have the `ban` line say to check the label. If the stand-in needs a different amount, or no recipe gives one, say so in `amounts_note`.
 7. If some recipes are made differently, like mushrooms in place of meat, make that an option on the main question and keep its amounts apart: `"pool":{"k":"meat","apart":["mushroom","jackfruit"],"dials":["veg"],"grams":800,"start":"the most common choices with meat"}`. `dials` are the ones only those recipes use, and `grams` is the weight they usually start from.
 
 If the user names a dish that's already here, or their restrictions changed, `build.py` may stop and say the dish hasn't been checked for one, or that nothing fits. Then tag its recipes, search for more that fit, and build again.
 
-With restrictions set, the user's page is `mine.html`, not `index.html`. `analyze.py` prints `CHECK` when an ingredient list mentions something you didn't tag, and names the pages it couldn't scan. Look at each one. In step 6, say how many recipes fit. If it's fewer than five, say the amounts are rough.
+With restrictions set, the user's page is `mine.html`, not `index.html`. `analyze.py` prints `CHECK` when an ingredient list mentions something you didn't tag, and names the pages it couldn't scan. Look at each one. In step 6, say how many recipes fit as written, how many need a swap, and what the swap is. If fewer than five fit in all, say the amounts are rough.
 
 ## 1. Find the recipes
 
