@@ -1,5 +1,6 @@
 """usage: python3 -I check.py data/<dish>   opens the built page in headless Chrome, clicks every dot, tries 1,000
-random sets of choices, and prints the default recipe. Does the same for each restriction the dish is tagged for. Exits 1 if anything breaks, 2 if Chrome isn't installed."""
+random sets of choices, and prints the default recipe. Does the same for each restriction the dish is tagged for. Lists any fresh ingredient
+the Prep steps never mention. Exits 1 if anything breaks, 2 if Chrome isn't installed."""
 import html, json, re, shutil, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -29,6 +30,16 @@ def run(names):
     m=re.search(r'<pre id="res">(.*?)</pre>',out,re.S)
     if not m: return ["the page's own script crashed, so it would show up blank or half empty"],""
     errs,_,recipe=html.unescape(m[1]).partition("\n"); return json.loads(errs),recipe
+# fresh things you'd have to cut that no Prep step mentions. Only a warning: some go in whole, and sprigs and bay leaves are skipped
+CUT=r"onion|shallot|scallion|leek|garlic|ginger|carrot|celery|parsnip|potato|turnip|radish|cabbage|mushroom|pepper(?!corn)s?(?= *$|,)|chile|tomato|cucumber|zucchini|eggplant|squash|apple|pear|orange|lemon|lime|parsley|cilantro|basil|mint|dill|bacon|sausage|rib|beef|pork|lamb|chicken|duck|steak"
+SKIP=r"sprig|canned|dried|ground|powder|paste|sauce|stock|broth|juice|vinegar|oil|flakes|black pepper|white pepper|mashed|frozen|bouillon|\bfat$|tied together"
+def unprepped(F):
+    words={**F.get("lists",{}),**F.get("words",{})}
+    def full(t,n=0): return re.sub(r"\{(\w+)\}",lambda m:" ".join(full(i[0],n+1) for i in words.get(m[1],[])) if n<4 else "",t)
+    prep=" ".join(full(p[0]) for s in F["steps"] if isinstance(s,dict) and s.get("part")=="Prep" for p in s["do"]).lower()
+    label=F["base"]["label"]; names=[i["name"] for i in F["show"]]+([p[0] for p in label] if isinstance(label,list) and not F["base"].get("pans") else [])
+    return [n for n in dict.fromkeys(names) if not re.search(SKIP,n.lower()) and (m:=re.search(rf"\b({CUT})",n.lower())) and m[1] not in prep]
 with ThreadPoolExecutor(3) as p: res=list(p.map(run,runs))
 print(res[runs.index(mine)][1]); bad=[f"{', '.join(n) or 'no restrictions'}: {e}" for n,(es,_) in zip(runs,res) for e in es]
+for n in unprepped(F): print("NO PREP STEP:",n)
 print("\nproblems:","\n".join(bad) or "none"); sys.exit(bool(bad))

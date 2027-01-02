@@ -104,6 +104,14 @@ A piece of text shows only when its `when` fits. `{"meat":["beef"]}` means that 
 
 `source` is `recipe id | exact words` or `guess`. Each step needs one, and so does every piece with a number typed in it. A number that comes from a dial is already covered. The quote has to be one unbroken stretch: ` … ` only works in `recipes.txt`. Check that the quote really says what the step says, including the number. If the step gives a time that changes with a choice, use a dial.
 
+Start `steps` with a part called `Prep` that says how to get every fresh ingredient ready: what to peel, trim or wash, the cut, and its size, like "Peel the carrots and cut them into ½ inch pieces." Give each ingredient its own piece with its own `when`, so only the picked ones show.
+- Look for the cut in the ingredient lists as well as the methods, and quote it. If the pages only say "chopped", pick a size and mark it `guess`. Put the quoted part and the guessed part in separate pieces.
+- The size has to suit the cooking step: small enough to be done in the time given, big enough not to fall apart.
+- If another choice changes the best cut, give each side its own piece. Vegetables that get strained out are cut small, and ones you eat after a long braise are cut big.
+- For meat, say what to trim and what size to cut, and which way to cut across the grain if that affects how tender it is.
+- Say so when something goes in whole, or is cut but kept apart for later.
+- If recipes split on a cut and it changes the dish, like how thick the apples are in a pie, make it a question.
+
 Write for someone at the stove: short sentences, plain words. If something needs a safety step the recipes skip, like boiling raw kidney beans hard for 10 minutes, add it and mark it `guess`. Read each step for every side of every question and make sure it still makes sense.
 
 ## 5. Build and check
@@ -114,7 +122,7 @@ Write for someone at the stove: short sentences, plain words. If something needs
 
 `analyze.py` stops on any quote that isn't on its page. Go back to the page and fix the quote or drop the value. Never reword a quote until it happens to pass. Look at each `ODD QUANTITY`: it's either a real outlier or a unit you got wrong.
 
-`check.py` prints the default recipe. Read it as a cook. Are the amounts sane for that much food? Does any step use something that isn't on the list, or list something no step uses? Fix the cause, then run all three again.
+`check.py` prints the default recipe. Read it as a cook. Are the amounts sane for that much food? Does any step use something that isn't on the list, or list something no step uses? Look at each `NO PREP STEP`: add the missing prep, or leave it if the ingredient really needs none. Fix the cause, then run all three again.
 
 ## 6. Tell the user
 
